@@ -2,6 +2,8 @@
 
 ### From Verses to Laws through Hierarchical Philosophical Knowledge Discovery in the Bhagavad Gita
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24965559.svg)](https://doi.org/10.5281/zenodo.24965559)
+
 ## Overview
 
 GitaLawCorpus is a structured, hierarchical, and verse-grounded philosophical knowledge resource constructed from the Bhagavad Gita.
@@ -82,7 +84,15 @@ Publication status: Manuscript in preparation.
 
 ## Citation
 
-Citation details will be updated following the formal release of the dataset and publication of the associated research paper.
+If you use GitaLawCorpus, please cite the dataset:
+
+> Paul, A., Chattopadhyay, A., & Banerjee, A. (2026). *GitaLawCorpus: From
+> Verses to Laws through Hierarchical Philosophical Knowledge Discovery in the
+> Bhagavad Gita* (v1.0.1) [Data set]. Zenodo.
+> https://doi.org/10.5281/zenodo.24965559
+
+The associated research paper is in preparation; this section will be updated
+with its reference once it is published.
 
 ## License
 
