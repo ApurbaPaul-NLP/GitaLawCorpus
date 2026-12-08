@@ -9,6 +9,17 @@ authors:
     given-names: "Apurba"
     orcid: "https://orcid.org/0009-0007-4780-7783"
     affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management, Kolkata, India"
+authors:
+  - family-names: "Paul"
+    given-names: "Apurba"
+    orcid: "https://orcid.org/0009-0007-4780-7783"
+    affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management, Kolkata, India"
+  - family-names: "Chattopadhyay"
+    given-names: "Ayan"
+    affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management, Kolkata, India"
+  - family-names: "Banerjee"
+    given-names: "Avash"
+    affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management, Kolkata, India"
 license: CC-BY-4.0
 repository-code: "https://github.com/ApurbaPaul-NLP/GitaLawCorpus"
 abstract: "A corpus of 858 fine-grained and 200 canonical philosophical laws from the Bhagavad Gita, with 866 hierarchical associations and CRE-based annotations."
