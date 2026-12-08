@@ -1,0 +1,1220 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 5,
+    "Statistics": {
+        "Total_FGLs": 44,
+        "Total_CPLs": 9,
+        "Total_Mappings": 44,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 0,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 48,
+        "CPL_Verse_Associations": 29,
+        "Distinct_Supporting_Verses": 28
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH05_001",
+            "Chapter": 5,
+            "Candidate_Law": "Renunciation of work and work in devotional service are both paths toward liberation.",
+            "Condition_C": "When a person considers renunciation of work and work performed in devotion as spiritual paths",
+            "Relation_R": "Both practices can contribute to liberation",
+            "Effect_E": "Each is recognized as beneficial for liberation",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_05_002"
+            ],
+            "Supporting_Text": "TEXT 2: The Personality of Godhead replied: The renunciation of work and work in devotion are both good for liberation. But, of the two, work in devotional service is better than renunciation of work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_002",
+            "Chapter": 5,
+            "Candidate_Law": "Work performed in devotional service is superior to renunciation of work alone.",
+            "Condition_C": "When renunciation of work is compared with work performed in devotional service",
+            "Relation_R": "Devotional engagement provides a more beneficial path than renunciation by itself",
+            "Effect_E": "Work in devotional service is the superior path toward liberation",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_05_002"
+            ],
+            "Supporting_Text": "TEXT 2: The Personality of Godhead replied: The renunciation of work and work in devotion are both good for liberation. But, of the two, work in devotional service is better than renunciation of work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_003",
+            "Chapter": 5,
+            "Candidate_Law": "A person who neither desires nor hates the fruits of action is truly renounced.",
+            "Condition_C": "When a person neither desires nor hates the fruits of activities",
+            "Relation_R": "Freedom from attraction and aversion constitutes genuine renunciation",
+            "Effect_E": "The person is recognized as continually renounced",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_05_003"
+            ],
+            "Supporting_Text": "TEXT 3: One who neither hates nor desires the fruits of his activities is known to be always renounced. Such a person, free from all dualities, easily overcomes material bondage and is completely liberated, O mighty-armed Arjuna.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_004",
+            "Chapter": 5,
+            "Candidate_Law": "Freedom from the dualities of desire and aversion enables a person to overcome material bondage.",
+            "Condition_C": "When a person becomes free from the dualities associated with desire and aversion",
+            "Relation_R": "Inner freedom from these opposing tendencies weakens material attachment",
+            "Effect_E": "The person easily overcomes material bondage and becomes liberated",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_05_003"
+            ],
+            "Supporting_Text": "TEXT 3: One who neither hates nor desires the fruits of his activities is known to be always renounced. Such a person, free from all dualities, easily overcomes material bondage and is completely liberated, O mighty-armed Arjuna.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_005",
+            "Chapter": 5,
+            "Candidate_Law": "Devotional service and analytical study can lead to the same spiritual results.",
+            "Condition_C": "When a person properly applies himself or herself to either devotional service or analytical study",
+            "Relation_R": "Both paths can lead to equivalent spiritual attainments",
+            "Effect_E": "The results of the two paths can be realized through either path",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_05_004"
+            ],
+            "Supporting_Text": "TEXT 4: Only the ignorant speak of devotional service [karma-yoga] as being different from the analytical study of the material world [Sāṅkhya]. Those who are actually learned say that he who applies himself well to one of these paths achieves the results of both.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_006",
+            "Chapter": 5,
+            "Candidate_Law": "Recognizing the spiritual equivalence of analytical study and devotional service reflects true understanding.",
+            "Condition_C": "When a person understands that the result attained through analytical study can also be attained through devotional service",
+            "Relation_R": "Recognition of their equivalent spiritual destination produces a correct understanding of the paths",
+            "Effect_E": "The person sees things as they are",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_05_005"
+            ],
+            "Supporting_Text": "TEXT 5: One who knows that the position reached by means of analytical study can also be attained by devotional service, and who therefore sees analytical study and devotional service to be on the same level, sees things as they are.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_007",
+            "Chapter": 5,
+            "Candidate_Law": "Renunciation without devotional engagement does not ensure happiness.",
+            "Condition_C": "When a person renounces activities but does not engage in devotional service",
+            "Relation_R": "Mere withdrawal from activity does not provide the spiritual fulfillment associated with devotion",
+            "Effect_E": "The person cannot attain happiness through renunciation alone",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_05_006"
+            ],
+            "Supporting_Text": "TEXT 6: Merely renouncing all activities yet not engaging in the devotional service of the Lord cannot make one happy. But a thoughtful person engaged in devotional service can achieve the Supreme without delay.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_008",
+            "Chapter": 5,
+            "Candidate_Law": "A thoughtful person engaged in devotional service can attain the Supreme without delay.",
+            "Condition_C": "When a thoughtful person engages in devotional service",
+            "Relation_R": "Devotional engagement provides a direct means of spiritual attainment",
+            "Effect_E": "The person can attain the Supreme without delay",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_05_006"
+            ],
+            "Supporting_Text": "TEXT 6: Merely renouncing all activities yet not engaging in the devotional service of the Lord cannot make one happy. But a thoughtful person engaged in devotional service can achieve the Supreme without delay.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_009",
+            "Chapter": 5,
+            "Candidate_Law": "Purity of soul and control of mind and senses make a person who works in devotion dear to others.",
+            "Condition_C": "When a person works in devotion as a pure soul while controlling the mind and senses",
+            "Relation_R": "Self-discipline and devotional conduct establish harmonious relations with others",
+            "Effect_E": "The person becomes dear to everyone, and everyone becomes dear to that person",
+            "Relation_Nature": "Causal",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_05_007"
+            ],
+            "Supporting_Text": "TEXT 7: One who works in devotion, who is a pure soul, and who controls his mind and senses is dear to everyone, and everyone is dear to him. Though always working, such a man is never entangled.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_010",
+            "Chapter": 5,
+            "Candidate_Law": "A person established in devotional work remains unentangled despite continuous activity.",
+            "Condition_C": "When a person continuously performs work while established in devotional service",
+            "Relation_R": "Devotional orientation prevents activity from producing material entanglement",
+            "Effect_E": "The person remains unentangled while working",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_05_007"
+            ],
+            "Supporting_Text": "TEXT 7: One who works in devotion, who is a pure soul, and who controls his mind and senses is dear to everyone, and everyone is dear to him. Though always working, such a man is never entangled.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_011",
+            "Chapter": 5,
+            "Candidate_Law": "A person established in divine consciousness understands that bodily sensory activities do not constitute the action of the self.",
+            "Condition_C": "When a person in divine consciousness engages in seeing, hearing, touching, smelling, eating, moving, sleeping, or breathing",
+            "Relation_R": "The person distinguishes the self from the activities performed through the material senses",
+            "Effect_E": "The person understands that the self is not the actual performer of these sensory functions",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 8-9",
+            "Supporting_Verse_IDs": [
+                "BG_05_008",
+                "BG_05_009"
+            ],
+            "Supporting_Text": "TEXTS 8-9: A person in the divine consciousness, although engaged in seeing, hearing, touching, smelling, eating, moving about, sleeping and breathing, always knows within himself that he actually does nothing at all. Because while speaking, evacuating, receiving, or opening or closing his eyes, he always knows that only the material senses are engaged with their objects and that he is aloof from them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_012",
+            "Chapter": 5,
+            "Candidate_Law": "The material senses interact with their objects while the spiritually aware self remains aloof from those interactions.",
+            "Condition_C": "When bodily activities such as speaking, receiving, evacuating, and opening or closing the eyes take place",
+            "Relation_R": "The senses engage with their respective objects independently of the self's spiritual identity",
+            "Effect_E": "The self remains understood as distinct from sensory activity",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 8-9",
+            "Supporting_Verse_IDs": [
+                "BG_05_008",
+                "BG_05_009"
+            ],
+            "Supporting_Text": "TEXTS 8-9: A person in the divine consciousness, although engaged in seeing, hearing, touching, smelling, eating, moving about, sleeping and breathing, always knows within himself that he actually does nothing at all. Because while speaking, evacuating, receiving, or opening or closing his eyes, he always knows that only the material senses are engaged with their objects and that he is aloof from them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_013",
+            "Chapter": 5,
+            "Candidate_Law": "Performing duty without attachment and surrendering its results to the Supreme protects a person from sinful reactions.",
+            "Condition_C": "When a person performs prescribed duty without attachment and surrenders its results to the Supreme Lord",
+            "Relation_R": "Detachment and surrender prevent the work from binding the person through sinful consequences",
+            "Effect_E": "The person remains unaffected by sinful action",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_05_010"
+            ],
+            "Supporting_Text": "TEXT 10: One who performs his duty without attachment, surrendering the results unto the Supreme Lord, is unaffected by sinful action, as the lotus leaf is untouched by water.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_014",
+            "Chapter": 5,
+            "Candidate_Law": "Yogīs use bodily, mental, intellectual, and sensory activities for the purpose of purification.",
+            "Condition_C": "When yogīs abandon attachment while engaging their body, mind, intelligence, and senses",
+            "Relation_R": "Their activities are directed toward purification rather than material enjoyment",
+            "Effect_E": "Work becomes an instrument of purification",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_05_011"
+            ],
+            "Supporting_Text": "TEXT 11: The yogīs, abandoning attachment, act with body, mind, intelligence and even with the senses, only for the purpose of purification.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_015",
+            "Chapter": 5,
+            "Candidate_Law": "Offering the results of all activities to the Supreme leads to unadulterated peace.",
+            "Condition_C": "When a steadily devoted person offers the results of all activities to the Supreme",
+            "Relation_R": "Consecration of action removes attachment to its fruits",
+            "Effect_E": "The person attains unadulterated peace",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_05_012"
+            ],
+            "Supporting_Text": "TEXT 12: The steadily devoted soul attains unadulterated peace because he offers the result of all activities to Me; whereas a person who is not in union with the Divine, who is greedy for the fruits of his labor, becomes entangled.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_016",
+            "Chapter": 5,
+            "Candidate_Law": "Greed for the fruits of work causes entanglement.",
+            "Condition_C": "When a person is not united with the Divine and remains greedy for the fruits of labour",
+            "Relation_R": "Attachment to the results of work produces binding consequences",
+            "Effect_E": "The person becomes entangled",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_05_012"
+            ],
+            "Supporting_Text": "TEXT 12: The steadily devoted soul attains unadulterated peace because he offers the result of all activities to Me; whereas a person who is not in union with the Divine, who is greedy for the fruits of his labor, becomes entangled.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_017",
+            "Chapter": 5,
+            "Candidate_Law": "Mental renunciation of actions allows the embodied being to reside peacefully in the body.",
+            "Condition_C": "When an embodied living being controls its nature and mentally renounces all actions",
+            "Relation_R": "Mental renunciation separates the self from the assumption of material agency",
+            "Effect_E": "The person resides happily in the body, described as the city of nine gates",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_05_013"
+            ],
+            "Supporting_Text": "TEXT 13: When the embodied living being controls his nature and mentally renounces all actions, he resides happily in the city of nine gates [the material body], neither working nor causing work to be done.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_018",
+            "Chapter": 5,
+            "Candidate_Law": "The embodied spirit does not independently create activities or their fruits.",
+            "Condition_C": "When the embodied spirit is considered in relation to bodily activities and their consequences",
+            "Relation_R": "The spirit is not the independent originator of activities, the agents who perform them, or their results",
+            "Effect_E": "The embodied spirit is not the creator of these activities or fruits",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_05_014"
+            ],
+            "Supporting_Text": "TEXT 14: The embodied spirit, master of the city of his body, does not create activities, nor does he induce people to act, nor does he create the fruits of action. All this is enacted by the modes of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_019",
+            "Chapter": 5,
+            "Candidate_Law": "The modes of material nature enact activities and their resulting processes.",
+            "Condition_C": "When activities and their consequences occur within material existence",
+            "Relation_R": "The modes of material nature are responsible for the enactment of these processes",
+            "Effect_E": "Activities are carried out through the operation of material nature",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_05_014"
+            ],
+            "Supporting_Text": "TEXT 14: The embodied spirit, master of the city of his body, does not create activities, nor does he induce people to act, nor does he create the fruits of action. All this is enacted by the modes of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_020",
+            "Chapter": 5,
+            "Candidate_Law": "The Supreme Lord does not assume the sinful or pious activities of embodied beings.",
+            "Condition_C": "When embodied beings perform sinful or pious activities",
+            "Relation_R": "The Lord does not appropriate or assume their moral actions",
+            "Effect_E": "The actions remain associated with the embodied beings rather than being assumed by the Supreme Lord",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_05_015"
+            ],
+            "Supporting_Text": "TEXT 15: Nor does the Supreme Lord assume anyone’s sinful or pious activities. Embodied beings, however, are bewildered because of the ignorance which covers their real knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_021",
+            "Chapter": 5,
+            "Candidate_Law": "Ignorance covering real knowledge causes embodied beings to become bewildered.",
+            "Condition_C": "When ignorance covers the real knowledge of embodied beings",
+            "Relation_R": "The obscuring of knowledge produces misunderstanding and confusion",
+            "Effect_E": "Embodied beings become bewildered",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_05_015"
+            ],
+            "Supporting_Text": "TEXT 15: Nor does the Supreme Lord assume anyone’s sinful or pious activities. Embodied beings, however, are bewildered because of the ignorance which covers their real knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_022",
+            "Chapter": 5,
+            "Candidate_Law": "Enlightenment through knowledge destroys ignorance and reveals reality.",
+            "Condition_C": "When a person becomes enlightened by knowledge that destroys nescience",
+            "Relation_R": "Knowledge removes the obstruction created by ignorance and illuminates what was previously obscured",
+            "Effect_E": "The person gains clear understanding, just as the sun illuminates objects",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_05_016"
+            ],
+            "Supporting_Text": "TEXT 16: When, however, one is enlightened with the knowledge by which nescience is destroyed, then his knowledge reveals everything, as the sun lights up everything in the daytime.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_023",
+            "Chapter": 5,
+            "Candidate_Law": "Fixing intelligence, mind, faith, and refuge in the Supreme purifies a person through complete knowledge.",
+            "Condition_C": "When a person's intelligence, mind, faith, and refuge are all fixed in the Supreme",
+            "Relation_R": "Complete knowledge removes misgivings and purifies the person's understanding",
+            "Effect_E": "The person becomes fully cleansed of doubts and misgivings",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_05_017"
+            ],
+            "Supporting_Text": "TEXT 17: When one’s intelligence, mind, faith and refuge are all fixed in the Supreme, then one becomes fully cleansed of misgivings through complete knowledge and thus proceeds straight on the path of liberation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_024",
+            "Chapter": 5,
+            "Candidate_Law": "Complete knowledge directed toward the Supreme places a person on the path of liberation.",
+            "Condition_C": "When a person fixes intelligence, mind, faith, and refuge in the Supreme and becomes purified through complete knowledge",
+            "Relation_R": "Spiritual orientation and purified understanding direct the person toward liberation",
+            "Effect_E": "The person proceeds directly along the path of liberation",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_05_017"
+            ],
+            "Supporting_Text": "TEXT 17: When one’s intelligence, mind, faith and refuge are all fixed in the Supreme, then one becomes fully cleansed of misgivings through complete knowledge and thus proceeds straight on the path of liberation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_025",
+            "Chapter": 5,
+            "Candidate_Law": "True knowledge enables sages to perceive living beings with equal vision despite differences in their outward forms and social positions.",
+            "Condition_C": "When humble sages possess true knowledge",
+            "Relation_R": "Knowledge enables them to perceive the underlying spiritual equality of a learned brāhmaṇa, a cow, an elephant, a dog, and a dog-eater",
+            "Effect_E": "The sages see these different beings with equal vision",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_05_018"
+            ],
+            "Supporting_Text": "TEXT 18: The humble sages, by virtue of true knowledge, see with equal vision a learned and gentle brāhmaṇa, a cow, an elephant, a dog and a dog-eater [outcaste].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_026",
+            "Chapter": 5,
+            "Candidate_Law": "A mind established in sameness and equanimity transcends the conditions of birth and death.",
+            "Condition_C": "When a person's mind is firmly established in sameness and equanimity",
+            "Relation_R": "Equanimity places the person beyond the influence of material dualities associated with embodied existence",
+            "Effect_E": "The person is understood to have conquered the conditions of birth and death",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_05_019"
+            ],
+            "Supporting_Text": "TEXT 19: Those whose minds are established in sameness and equanimity have already conquered the conditions of birth and death. They are flawless like Brahman, and thus they are already situated in Brahman.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_027",
+            "Chapter": 5,
+            "Candidate_Law": "A person established in equanimity is situated in Brahman and is flawless like Brahman.",
+            "Condition_C": "When a person's mind is established in sameness and equanimity",
+            "Relation_R": "This state is associated with the spiritual nature and flawlessness of Brahman",
+            "Effect_E": "The person is situated in Brahman and described as flawless like Brahman",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_05_019"
+            ],
+            "Supporting_Text": "TEXT 19: Those whose minds are established in sameness and equanimity have already conquered the conditions of birth and death. They are flawless like Brahman, and thus they are already situated in Brahman.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_028",
+            "Chapter": 5,
+            "Candidate_Law": "Equanimity toward pleasant and unpleasant experiences indicates a person's establishment in transcendence.",
+            "Condition_C": "When a person neither rejoices at pleasant experiences nor laments over unpleasant ones and remains self-intelligent and unbewildered",
+            "Relation_R": "Steadiness toward opposing experiences reflects transcendental understanding",
+            "Effect_E": "The person is situated in transcendence",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_05_020"
+            ],
+            "Supporting_Text": "TEXT 20: A person who neither rejoices upon achieving something pleasant nor laments upon obtaining something unpleasant, who is self-intelligent, who is unbewildered, and who knows the science of God is already situated in transcendence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_029",
+            "Chapter": 5,
+            "Candidate_Law": "Knowledge of the science of God supports freedom from bewilderment and transcendental stability.",
+            "Condition_C": "When a person is self-intelligent, unbewildered, and knows the science of God",
+            "Relation_R": "Knowledge of the Supreme supports a stable understanding beyond material reactions",
+            "Effect_E": "The person is established in transcendence",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_05_020"
+            ],
+            "Supporting_Text": "TEXT 20: A person who neither rejoices upon achieving something pleasant nor laments upon obtaining something unpleasant, who is self-intelligent, who is unbewildered, and who knows the science of God is already situated in transcendence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_030",
+            "Chapter": 5,
+            "Candidate_Law": "A self-realized person finds happiness within rather than in material sense pleasure.",
+            "Condition_C": "When a liberated person is no longer attracted to material sense pleasure and concentrates on the Supreme",
+            "Relation_R": "Inward spiritual absorption provides a source of happiness independent of external sensory stimulation",
+            "Effect_E": "The person experiences unlimited inner happiness",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_05_021"
+            ],
+            "Supporting_Text": "TEXT 21: Such a liberated person is not attracted to material sense pleasure but is always in trance, enjoying the pleasure within. In this way the self-realized person enjoys unlimited happiness, for he concentrates on the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_031",
+            "Chapter": 5,
+            "Candidate_Law": "Concentration on the Supreme enables the self-realized person to experience unlimited happiness.",
+            "Condition_C": "When a self-realized person concentrates on the Supreme",
+            "Relation_R": "Spiritual concentration provides access to inner pleasure beyond material sense enjoyment",
+            "Effect_E": "The person enjoys unlimited happiness",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_05_021"
+            ],
+            "Supporting_Text": "TEXT 21: Such a liberated person is not attracted to material sense pleasure but is always in trance, enjoying the pleasure within. In this way the self-realized person enjoys unlimited happiness, for he concentrates on the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_032",
+            "Chapter": 5,
+            "Candidate_Law": "Material sense pleasures are sources of misery because they are temporary.",
+            "Condition_C": "When a person encounters pleasures arising from contact between the senses and their objects",
+            "Relation_R": "Such pleasures have a beginning and an end and therefore cannot provide lasting fulfillment",
+            "Effect_E": "They are sources of misery and are not worthy of the wise person's attachment",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_05_022"
+            ],
+            "Supporting_Text": "TEXT 22: An intelligent person does not take part in the sources of misery, which are due to contact with the material senses. O son of Kuntī, such pleasures have a beginning and an end, and so the wise man does not delight in them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_033",
+            "Chapter": 5,
+            "Candidate_Law": "An intelligent person avoids temporary sensory pleasures because they lead to misery.",
+            "Condition_C": "When an intelligent person recognizes that sensory pleasures are temporary and sources of misery",
+            "Relation_R": "Understanding their impermanent nature discourages indulgence",
+            "Effect_E": "The wise person does not delight in them",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_05_022"
+            ],
+            "Supporting_Text": "TEXT 22: An intelligent person does not take part in the sources of misery, which are due to contact with the material senses. O son of Kuntī, such pleasures have a beginning and an end, and so the wise man does not delight in them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_034",
+            "Chapter": 5,
+            "Candidate_Law": "Tolerating the urges of the senses and controlling desire and anger before death enables happiness in this world.",
+            "Condition_C": "When a person can tolerate sensory urges and restrain desire and anger before leaving the present body",
+            "Relation_R": "Self-restraint prevents these impulses from controlling conduct and disturbing inner stability",
+            "Effect_E": "The person becomes well situated and happy in this world",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_05_023"
+            ],
+            "Supporting_Text": "TEXT 23: Before giving up this present body, if one is able to tolerate the urges of the material senses and check the force of desire and anger, he is well situated and is happy in this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_035",
+            "Chapter": 5,
+            "Candidate_Law": "Inward happiness and inward activity characterize the perfect mystic.",
+            "Condition_C": "When a person finds happiness within, is active and joyful within, and directs the aim inward",
+            "Relation_R": "The inward orientation distinguishes spiritual realization from dependence on external gratification",
+            "Effect_E": "The person is recognized as a perfect mystic",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_05_024"
+            ],
+            "Supporting_Text": "TEXT 24: One whose happiness is within, who is active and rejoices within, and whose aim is inward is actually the perfect mystic. He is liberated in the Supreme, and ultimately he attains the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_036",
+            "Chapter": 5,
+            "Candidate_Law": "Inwardly realized happiness leads to liberation in the Supreme and ultimately to attainment of the Supreme.",
+            "Condition_C": "When a person is inwardly happy, active, joyful, and directed toward the inner spiritual goal",
+            "Relation_R": "Inward realization establishes the person in the Supreme",
+            "Effect_E": "The person becomes liberated in the Supreme and ultimately attains the Supreme",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_05_024"
+            ],
+            "Supporting_Text": "TEXT 24: One whose happiness is within, who is active and rejoices within, and whose aim is inward is actually the perfect mystic. He is liberated in the Supreme, and ultimately he attains the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_037",
+            "Chapter": 5,
+            "Candidate_Law": "Freedom from doubt and material dualities, together with inward engagement, supports liberation.",
+            "Condition_C": "When a person's mind is engaged within and the person is beyond dualities arising from doubts",
+            "Relation_R": "Inner spiritual orientation and freedom from doubt remove obstacles to liberation",
+            "Effect_E": "The person becomes eligible for liberation in the Supreme",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_05_025"
+            ],
+            "Supporting_Text": "TEXT 25: Those who are beyond the dualities that arise from doubts, whose minds are engaged within, who are always busy working for the welfare of all living beings and who are free from all sins achieve liberation in the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_038",
+            "Chapter": 5,
+            "Candidate_Law": "Working for the welfare of all living beings is associated with liberation.",
+            "Condition_C": "When a person continually works for the welfare of all living beings while remaining free from sin and inwardly engaged",
+            "Relation_R": "Universal welfare-oriented action forms part of the person's spiritual discipline",
+            "Effect_E": "The person achieves liberation in the Supreme",
+            "Relation_Nature": "Conditional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_05_025"
+            ],
+            "Supporting_Text": "TEXT 25: Those who are beyond the dualities that arise from doubts, whose minds are engaged within, who are always busy working for the welfare of all living beings and who are free from all sins achieve liberation in the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_039",
+            "Chapter": 5,
+            "Candidate_Law": "Freedom from anger and material desires, together with self-realization and self-discipline, leads toward liberation.",
+            "Condition_C": "When a person is free from anger and material desires, is self-realized and self-disciplined, and continually strives for perfection",
+            "Relation_R": "These qualities establish the person in a state conducive to spiritual liberation",
+            "Effect_E": "The person is assured of liberation in the Supreme in the near future",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_05_026"
+            ],
+            "Supporting_Text": "TEXT 26: Those who are free from anger and all material desires, who are self-realized, self-disciplined and constantly endeavoring for perfection, are assured of liberation in the Supreme in the very near future.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_040",
+            "Chapter": 5,
+            "Candidate_Law": "Regulation of the senses, breath, mind, and intelligence supports freedom from desire, fear, and anger.",
+            "Condition_C": "When a transcendentalist withdraws the senses from external objects, concentrates vision, regulates breathing, and controls mind, senses, and intelligence",
+            "Relation_R": "Integrated bodily and mental discipline restrains the impulses that generate material disturbance",
+            "Effect_E": "The transcendentalist becomes free from desire, fear, and anger",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 27-28",
+            "Supporting_Verse_IDs": [
+                "BG_05_027",
+                "BG_05_028"
+            ],
+            "Supporting_Text": "TEXTS 27-28: Shutting out all external sense objects, keeping the eyes and vision concentrated between the two eyebrows, suspending the inward and outward breaths within the nostrils, and thus controlling the mind, senses and intelligence, the transcendentalist aiming at liberation becomes free from desire, fear and anger. One who is always in this state is certainly liberated.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_041",
+            "Chapter": 5,
+            "Candidate_Law": "Constant establishment in disciplined transcendental practice leads to liberation.",
+            "Condition_C": "When a person remains constantly in the state of sensory, respiratory, mental, and intellectual control",
+            "Relation_R": "Continuous practice stabilizes the transcendental condition",
+            "Effect_E": "The person is certainly liberated",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 27-28",
+            "Supporting_Verse_IDs": [
+                "BG_05_027",
+                "BG_05_028"
+            ],
+            "Supporting_Text": "TEXTS 27-28: Shutting out all external sense objects, keeping the eyes and vision concentrated between the two eyebrows, suspending the inward and outward breaths within the nostrils, and thus controlling the mind, senses and intelligence, the transcendentalist aiming at liberation becomes free from desire, fear and anger. One who is always in this state is certainly liberated.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_042",
+            "Chapter": 5,
+            "Candidate_Law": "Recognizing the Supreme as the ultimate beneficiary of sacrifices and austerities contributes to spiritual peace.",
+            "Condition_C": "When a person understands the Supreme as the ultimate beneficiary of all sacrifices and austerities",
+            "Relation_R": "Recognition of the Supreme's central position removes the misconception that such acts are independently directed toward material beneficiaries",
+            "Effect_E": "The person attains peace from material miseries",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_05_029"
+            ],
+            "Supporting_Text": "TEXT 29: A person in full consciousness of Me, knowing Me to be the ultimate beneficiary of all sacrifices and austerities, the Supreme Lord of all planets and demigods, and the benefactor and well-wisher of all living entities, attains peace from the pangs of material miseries.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_043",
+            "Chapter": 5,
+            "Candidate_Law": "Recognizing the Supreme as the Lord of all planets and demigods supports freedom from material distress.",
+            "Condition_C": "When a person understands the Supreme as the Lord of all planets and demigods",
+            "Relation_R": "Recognition of divine sovereignty establishes the proper understanding of the Supreme's position",
+            "Effect_E": "The person attains peace from the pangs of material miseries",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_05_029"
+            ],
+            "Supporting_Text": "TEXT 29: A person in full consciousness of Me, knowing Me to be the ultimate beneficiary of all sacrifices and austerities, the Supreme Lord of all planets and demigods, and the benefactor and well-wisher of all living entities, attains peace from the pangs of material miseries.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH05_044",
+            "Chapter": 5,
+            "Candidate_Law": "Understanding the Supreme as the benefactor and well-wisher of all living beings leads to peace.",
+            "Condition_C": "When a person recognizes the Supreme as the benefactor and well-wisher of all living entities",
+            "Relation_R": "Knowledge of the Supreme's benevolent relationship with all beings provides the basis for spiritual peace",
+            "Effect_E": "The person attains peace from material miseries",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_05_029"
+            ],
+            "Supporting_Text": "TEXT 29: A person in full consciousness of Me, knowing Me to be the ultimate beneficiary of all sacrifices and austerities, the Supreme Lord of all planets and demigods, and the benefactor and well-wisher of all living entities, attains peace from the pangs of material miseries.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH05_09"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH05_01",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of the Complementarity and Superiority of Devotional Action",
+            "Description": "Renunciation and devotional action can both lead toward liberation, and analytical study and devotional service can yield equivalent spiritual results. However, devotional engagement is superior to renunciation without devotional practice, and a thoughtful person engaged in devotion can attain the Supreme directly.",
+            "Constituent_FGLs": [
+                "FGL_CH05_001",
+                "FGL_CH05_002",
+                "FGL_CH05_003",
+                "FGL_CH05_004",
+                "FGL_CH05_005",
+                "FGL_CH05_006",
+                "FGL_CH05_007",
+                "FGL_CH05_008"
+            ],
+            "Constituent_Count": 8,
+            "Supporting_Verse_IDs": [
+                "BG_05_002",
+                "BG_05_003",
+                "BG_05_004",
+                "BG_05_005",
+                "BG_05_006"
+            ],
+            "Supporting_Text": "TEXT 2: The Personality of Godhead replied: The renunciation of work and work in devotion are both good for liberation. But, of the two, work in devotional service is better than renunciation of work.\nTEXT 3: One who neither hates nor desires the fruits of his activities is known to be always renounced. Such a person, free from all dualities, easily overcomes material bondage and is completely liberated, O mighty-armed Arjuna.\nTEXT 4: Only the ignorant speak of devotional service [karma-yoga] as being different from the analytical study of the material world [Sāṅkhya]. Those who are actually learned say that he who applies himself well to one of these paths achieves the results of both.\nTEXT 5: One who knows that the position reached by means of analytical study can also be attained by devotional service, and who therefore sees analytical study and devotional service to be on the same level, sees things as they are.\nTEXT 6: Merely renouncing all activities yet not engaging in the devotional service of the Lord cannot make one happy. But a thoughtful person engaged in devotional service can achieve the Supreme without delay."
+        },
+        {
+            "CPL_ID": "CPL_CH05_02",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of Non-Attached Devotional Action and Purification",
+            "Description": "Devotional work performed with purity, self-control, detachment, and surrender of results enables a person to remain unentangled, develop harmonious relations, purify the self, and attain peace. Greed for the fruits of work, by contrast, produces entanglement.",
+            "Constituent_FGLs": [
+                "FGL_CH05_009",
+                "FGL_CH05_010",
+                "FGL_CH05_013",
+                "FGL_CH05_014",
+                "FGL_CH05_015",
+                "FGL_CH05_016",
+                "FGL_CH05_017"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_05_007",
+                "BG_05_010",
+                "BG_05_011",
+                "BG_05_012",
+                "BG_05_013"
+            ],
+            "Supporting_Text": "TEXT 7: One who works in devotion, who is a pure soul, and who controls his mind and senses is dear to everyone, and everyone is dear to him. Though always working, such a man is never entangled.\nTEXT 10: One who performs his duty without attachment, surrendering the results unto the Supreme Lord, is unaffected by sinful action, as the lotus leaf is untouched by water.\nTEXT 11: The yogīs, abandoning attachment, act with body, mind, intelligence and even with the senses, only for the purpose of purification.\nTEXT 12: The steadily devoted soul attains unadulterated peace because he offers the result of all activities to Me; whereas a person who is not in union with the Divine, who is greedy for the fruits of his labor, becomes entangled.\nTEXT 13: When the embodied living being controls his nature and mentally renounces all actions, he resides happily in the city of nine gates [the material body], neither working nor causing work to be done."
+        },
+        {
+            "CPL_ID": "CPL_CH05_03",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of the Distinction between the Self and Material Agency",
+            "Description": "The self is distinct from the activities of the material senses and is not the independent creator of bodily activities or their fruits. Material activities are enacted through the modes of nature, while the Supreme does not assume the sinful or pious actions of embodied beings.",
+            "Constituent_FGLs": [
+                "FGL_CH05_011",
+                "FGL_CH05_012",
+                "FGL_CH05_018",
+                "FGL_CH05_019",
+                "FGL_CH05_020"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_05_008",
+                "BG_05_009",
+                "BG_05_014",
+                "BG_05_015"
+            ],
+            "Supporting_Text": "TEXTS 8-9: A person in the divine consciousness, although engaged in seeing, hearing, touching, smelling, eating, moving about, sleeping and breathing, always knows within himself that he actually does nothing at all. Because while speaking, evacuating, receiving, or opening or closing his eyes, he always knows that only the material senses are engaged with their objects and that he is aloof from them.\nTEXT 14: The embodied spirit, master of the city of his body, does not create activities, nor does he induce people to act, nor does he create the fruits of action. All this is enacted by the modes of material nature.\nTEXT 15: Nor does the Supreme Lord assume anyone’s sinful or pious activities. Embodied beings, however, are bewildered because of the ignorance which covers their real knowledge."
+        },
+        {
+            "CPL_ID": "CPL_CH05_04",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of the Removal of Ignorance through Transcendental Knowledge",
+            "Description": "Ignorance obscures real knowledge and causes bewilderment. Enlightenment destroys ignorance, while fixing the mind, intelligence, faith, and refuge in the Supreme purifies understanding and directs the person toward liberation.",
+            "Constituent_FGLs": [
+                "FGL_CH05_021",
+                "FGL_CH05_022",
+                "FGL_CH05_023",
+                "FGL_CH05_024"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_05_015",
+                "BG_05_016",
+                "BG_05_017"
+            ],
+            "Supporting_Text": "TEXT 15: Nor does the Supreme Lord assume anyone’s sinful or pious activities. Embodied beings, however, are bewildered because of the ignorance which covers their real knowledge.\nTEXT 16: When, however, one is enlightened with the knowledge by which nescience is destroyed, then his knowledge reveals everything, as the sun lights up everything in the daytime.\nTEXT 17: When one’s intelligence, mind, faith and refuge are all fixed in the Supreme, then one becomes fully cleansed of misgivings through complete knowledge and thus proceeds straight on the path of liberation."
+        },
+        {
+            "CPL_ID": "CPL_CH05_05",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of Equal Vision and Equanimity in Spiritual Realization",
+            "Description": "True knowledge enables sages to perceive different living beings with equal vision. A mind established in sameness and equanimity transcends the conditions of birth and death and becomes situated in Brahman; steadiness toward pleasant and unpleasant experiences reflects transcendental understanding.",
+            "Constituent_FGLs": [
+                "FGL_CH05_025",
+                "FGL_CH05_026",
+                "FGL_CH05_027",
+                "FGL_CH05_028",
+                "FGL_CH05_029"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_05_018",
+                "BG_05_019",
+                "BG_05_020"
+            ],
+            "Supporting_Text": "TEXT 18: The humble sages, by virtue of true knowledge, see with equal vision a learned and gentle brāhmaṇa, a cow, an elephant, a dog and a dog-eater [outcaste].\nTEXT 19: Those whose minds are established in sameness and equanimity have already conquered the conditions of birth and death. They are flawless like Brahman, and thus they are already situated in Brahman.\nTEXT 20: A person who neither rejoices upon achieving something pleasant nor laments upon obtaining something unpleasant, who is self-intelligent, who is unbewildered, and who knows the science of God is already situated in transcendence."
+        },
+        {
+            "CPL_ID": "CPL_CH05_06",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of Inward Happiness and Freedom from Material Sense Pleasure",
+            "Description": "The self-realized person finds happiness through inward spiritual absorption rather than temporary sensory pleasure. Recognizing the impermanent and distress-producing nature of sense pleasures, tolerating sensory urges, and directing one's aim inward support mystic realization and liberation in the Supreme.",
+            "Constituent_FGLs": [
+                "FGL_CH05_030",
+                "FGL_CH05_031",
+                "FGL_CH05_032",
+                "FGL_CH05_033",
+                "FGL_CH05_034",
+                "FGL_CH05_035",
+                "FGL_CH05_036"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_05_021",
+                "BG_05_022",
+                "BG_05_023",
+                "BG_05_024"
+            ],
+            "Supporting_Text": "TEXT 21: Such a liberated person is not attracted to material sense pleasure but is always in trance, enjoying the pleasure within. In this way the self-realized person enjoys unlimited happiness, for he concentrates on the Supreme.\nTEXT 22: An intelligent person does not take part in the sources of misery, which are due to contact with the material senses. O son of Kuntī, such pleasures have a beginning and an end, and so the wise man does not delight in them.\nTEXT 23: Before giving up this present body, if one is able to tolerate the urges of the material senses and check the force of desire and anger, he is well situated and is happy in this world.\nTEXT 24: One whose happiness is within, who is active and rejoices within, and whose aim is inward is actually the perfect mystic. He is liberated in the Supreme, and ultimately he attains the Supreme."
+        },
+        {
+            "CPL_ID": "CPL_CH05_07",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of Liberation through Universal Welfare and Self-Discipline",
+            "Description": "Freedom from doubt, material dualities, anger, and material desires, together with inward engagement, self-realization, self-discipline, and work for the welfare of all living beings, supports liberation in the Supreme.",
+            "Constituent_FGLs": [
+                "FGL_CH05_037",
+                "FGL_CH05_038",
+                "FGL_CH05_039"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_05_025",
+                "BG_05_026"
+            ],
+            "Supporting_Text": "TEXT 25: Those who are beyond the dualities that arise from doubts, whose minds are engaged within, who are always busy working for the welfare of all living beings and who are free from all sins achieve liberation in the Supreme.\nTEXT 26: Those who are free from anger and all material desires, who are self-realized, self-disciplined and constantly endeavoring for perfection, are assured of liberation in the Supreme in the very near future."
+        },
+        {
+            "CPL_ID": "CPL_CH05_08",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of Liberation through Integrated Yogic Regulation",
+            "Description": "Withdrawal from external sensory objects and regulation of vision, breathing, mind, senses, and intelligence restrain desire, fear, and anger. Sustained establishment in this disciplined state leads to liberation.",
+            "Constituent_FGLs": [
+                "FGL_CH05_040",
+                "FGL_CH05_041"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_05_027",
+                "BG_05_028"
+            ],
+            "Supporting_Text": "TEXTS 27-28: Shutting out all external sense objects, keeping the eyes and vision concentrated between the two eyebrows, suspending the inward and outward breaths within the nostrils, and thus controlling the mind, senses and intelligence, the transcendentalist aiming at liberation becomes free from desire, fear and anger. One who is always in this state is certainly liberated."
+        },
+        {
+            "CPL_ID": "CPL_CH05_09",
+            "Chapter": 5,
+            "Canonical_Philosophical_Law": "Law of Peace through Knowledge of the Supreme's Universal Position",
+            "Description": "Recognizing the Supreme as the beneficiary of sacrifice and austerity, the sovereign Lord of all planets and demigods, and the benefactor and well-wisher of all living beings establishes the understanding through which a person attains peace from material miseries.",
+            "Constituent_FGLs": [
+                "FGL_CH05_042",
+                "FGL_CH05_043",
+                "FGL_CH05_044"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_05_029"
+            ],
+            "Supporting_Text": "TEXT 29: A person in full consciousness of Me, knowing Me to be the ultimate beneficiary of all sacrifices and austerities, the Supreme Lord of all planets and demigods, and the benefactor and well-wisher of all living entities, attains peace from the pangs of material miseries."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH05_001",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_002",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_003",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_004",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_005",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_006",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_007",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_008",
+            "CPL_ID": "CPL_CH05_01"
+        },
+        {
+            "FGL_ID": "FGL_CH05_009",
+            "CPL_ID": "CPL_CH05_02"
+        },
+        {
+            "FGL_ID": "FGL_CH05_010",
+            "CPL_ID": "CPL_CH05_02"
+        },
+        {
+            "FGL_ID": "FGL_CH05_011",
+            "CPL_ID": "CPL_CH05_03"
+        },
+        {
+            "FGL_ID": "FGL_CH05_012",
+            "CPL_ID": "CPL_CH05_03"
+        },
+        {
+            "FGL_ID": "FGL_CH05_013",
+            "CPL_ID": "CPL_CH05_02"
+        },
+        {
+            "FGL_ID": "FGL_CH05_014",
+            "CPL_ID": "CPL_CH05_02"
+        },
+        {
+            "FGL_ID": "FGL_CH05_015",
+            "CPL_ID": "CPL_CH05_02"
+        },
+        {
+            "FGL_ID": "FGL_CH05_016",
+            "CPL_ID": "CPL_CH05_02"
+        },
+        {
+            "FGL_ID": "FGL_CH05_017",
+            "CPL_ID": "CPL_CH05_02"
+        },
+        {
+            "FGL_ID": "FGL_CH05_018",
+            "CPL_ID": "CPL_CH05_03"
+        },
+        {
+            "FGL_ID": "FGL_CH05_019",
+            "CPL_ID": "CPL_CH05_03"
+        },
+        {
+            "FGL_ID": "FGL_CH05_020",
+            "CPL_ID": "CPL_CH05_03"
+        },
+        {
+            "FGL_ID": "FGL_CH05_021",
+            "CPL_ID": "CPL_CH05_04"
+        },
+        {
+            "FGL_ID": "FGL_CH05_022",
+            "CPL_ID": "CPL_CH05_04"
+        },
+        {
+            "FGL_ID": "FGL_CH05_023",
+            "CPL_ID": "CPL_CH05_04"
+        },
+        {
+            "FGL_ID": "FGL_CH05_024",
+            "CPL_ID": "CPL_CH05_04"
+        },
+        {
+            "FGL_ID": "FGL_CH05_025",
+            "CPL_ID": "CPL_CH05_05"
+        },
+        {
+            "FGL_ID": "FGL_CH05_026",
+            "CPL_ID": "CPL_CH05_05"
+        },
+        {
+            "FGL_ID": "FGL_CH05_027",
+            "CPL_ID": "CPL_CH05_05"
+        },
+        {
+            "FGL_ID": "FGL_CH05_028",
+            "CPL_ID": "CPL_CH05_05"
+        },
+        {
+            "FGL_ID": "FGL_CH05_029",
+            "CPL_ID": "CPL_CH05_05"
+        },
+        {
+            "FGL_ID": "FGL_CH05_030",
+            "CPL_ID": "CPL_CH05_06"
+        },
+        {
+            "FGL_ID": "FGL_CH05_031",
+            "CPL_ID": "CPL_CH05_06"
+        },
+        {
+            "FGL_ID": "FGL_CH05_032",
+            "CPL_ID": "CPL_CH05_06"
+        },
+        {
+            "FGL_ID": "FGL_CH05_033",
+            "CPL_ID": "CPL_CH05_06"
+        },
+        {
+            "FGL_ID": "FGL_CH05_034",
+            "CPL_ID": "CPL_CH05_06"
+        },
+        {
+            "FGL_ID": "FGL_CH05_035",
+            "CPL_ID": "CPL_CH05_06"
+        },
+        {
+            "FGL_ID": "FGL_CH05_036",
+            "CPL_ID": "CPL_CH05_06"
+        },
+        {
+            "FGL_ID": "FGL_CH05_037",
+            "CPL_ID": "CPL_CH05_07"
+        },
+        {
+            "FGL_ID": "FGL_CH05_038",
+            "CPL_ID": "CPL_CH05_07"
+        },
+        {
+            "FGL_ID": "FGL_CH05_039",
+            "CPL_ID": "CPL_CH05_07"
+        },
+        {
+            "FGL_ID": "FGL_CH05_040",
+            "CPL_ID": "CPL_CH05_08"
+        },
+        {
+            "FGL_ID": "FGL_CH05_041",
+            "CPL_ID": "CPL_CH05_08"
+        },
+        {
+            "FGL_ID": "FGL_CH05_042",
+            "CPL_ID": "CPL_CH05_09"
+        },
+        {
+            "FGL_ID": "FGL_CH05_043",
+            "CPL_ID": "CPL_CH05_09"
+        },
+        {
+            "FGL_ID": "FGL_CH05_044",
+            "CPL_ID": "CPL_CH05_09"
+        }
+    ]
+}

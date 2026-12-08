@@ -1,0 +1,1257 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 11,
+    "Statistics": {
+        "Total_FGLs": 41,
+        "Total_CPLs": 13,
+        "Total_Mappings": 41,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 3,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 74,
+        "CPL_Verse_Associations": 61,
+        "Distinct_Supporting_Verses": 53
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH11_001",
+            "Chapter": 11,
+            "Candidate_Law": "Spiritual knowledge received through divine instruction dispels illusion.",
+            "Condition_C": "When an individual attentively receives confidential spiritual knowledge from the Supreme Lord.",
+            "Relation_R": "Authentic spiritual instruction removes misconceptions by revealing the deeper nature of existence and divinity.",
+            "Effect_E": "The recipient's illusion is dispelled and spiritual understanding is enhanced.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_11_001"
+            ],
+            "Supporting_Text": "TEXT 1: Arjuna said: By my hearing the instructions You have kindly given me about these most confidential spiritual subjects, my illusion has now been dispelled.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_002",
+            "Chapter": 11,
+            "Candidate_Law": "Knowledge of the appearance and disappearance of living beings reveals the inexhaustible glories of the Supreme Lord.",
+            "Condition_C": "When the processes of appearance and disappearance of living entities are understood through divine instruction.",
+            "Relation_R": "Recognition of the cosmic processes of manifestation and dissolution reveals the enduring and inexhaustible nature of divine opulence.",
+            "Effect_E": "The knower develops an understanding of the Supreme Lord's inexhaustible glories.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_11_002"
+            ],
+            "Supporting_Text": "TEXT 2: O lotus-eyed one, I have heard from You in detail about the appearance and disappearance of every living entity and have realized Your inexhaustible glories.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_003",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord possesses a universal form that encompasses the cosmic manifestation.",
+            "Condition_C": "When the Supreme Lord's relationship with the manifested universe is considered.",
+            "Relation_R": "The Supreme Lord's universal form incorporates the cosmic manifestation within His own divine existence.",
+            "Effect_E": "The entire cosmic manifestation is understood as contained within the universal form.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3,TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_11_003",
+                "BG_11_007"
+            ],
+            "Supporting_Text": "TEXT 3: O greatest of all personalities, O supreme form, though I see You here before me in Your actual position, as You have described Yourself, I wish to see how You have entered into this cosmic manifestation. I want to see that form of Yours.\nTEXT 7: O Arjuna, whatever you wish to see, behold at once in this body of Mine! This universal form can show you whatever you now desire to see and whatever you may want to see in the future. Everything – moving and nonmoving – is here completely, in one place.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_004",
+            "Chapter": 11,
+            "Candidate_Law": "Perception of the universal form is subject to the capacity of the observer and requires divine empowerment.",
+            "Condition_C": "When an individual attempts to perceive the Supreme Lord's universal form using ordinary sensory faculties.",
+            "Relation_R": "Ordinary material vision is insufficient to perceive the universal form, and divine empowerment is necessary for its direct perception.",
+            "Effect_E": "The observer receives transcendental vision through divine grace.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4,TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_11_004",
+                "BG_11_008"
+            ],
+            "Supporting_Text": "TEXT 4: If You think that I am able to behold Your cosmic form, O my Lord, O master of all mystic power, then kindly show me that unlimited universal Self.\nTEXT 8: But you cannot see Me with your present eyes. Therefore I give you divine eyes. Behold My mystic opulence!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_005",
+            "Chapter": 11,
+            "Candidate_Law": "The universal form encompasses an unlimited diversity of divine manifestations.",
+            "Condition_C": "When the Supreme Lord reveals His universal form.",
+            "Relation_R": "The universal form incorporates innumerable divine manifestations, including diverse forms and manifestations of cosmic powers.",
+            "Effect_E": "The observer encounters the extraordinary diversity of divine opulence.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 5,TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_11_005",
+                "BG_11_006"
+            ],
+            "Supporting_Text": "TEXT 5: The Supreme Personality of Godhead said: My dear Arjuna, O son of Pṛthā, see now My opulences, hundreds of thousands of varied divine and multicolored forms.\nTEXT 6: O best of the Bhāratas, see here the different manifestations of Ādityas, Vasus, Rudras, Aśvinī-kumāras and all the other demigods. Behold the many wonderful things which no one has ever seen or heard of before.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_006",
+            "Chapter": 11,
+            "Candidate_Law": "The universal form contains all moving and nonmoving entities and their manifestations across time.",
+            "Condition_C": "When the totality of existing and potential cosmic manifestations is considered within the universal form.",
+            "Relation_R": "The universal form simultaneously encompasses moving and nonmoving entities and what exists in the present or may exist in the future.",
+            "Effect_E": "All cosmic entities and manifestations are understood as contained within one universal divine form.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_11_007"
+            ],
+            "Supporting_Text": "TEXT 7: O Arjuna, whatever you wish to see, behold at once in this body of Mine! This universal form can show you whatever you now desire to see and whatever you may want to see in the future. Everything – moving and nonmoving – is here completely, in one place.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_007",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord can reveal His universal form through His divine mystic power.",
+            "Condition_C": "When the Supreme Lord chooses to reveal His universal form to a qualified observer.",
+            "Relation_R": "The Supreme Lord manifests His universal form through His own mystic power rather than through ordinary material processes.",
+            "Effect_E": "The observer is granted direct perception of the universal manifestation.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_11_009"
+            ],
+            "Supporting_Text": "TEXT 9: Sañjaya said: O King, having spoken thus, the Supreme Lord of all mystic power, the Personality of Godhead, displayed His universal form to Arjuna.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_008",
+            "Chapter": 11,
+            "Candidate_Law": "The universal form possesses immeasurable multiplicity of features and divine attributes.",
+            "Condition_C": "When the universal form is directly manifested.",
+            "Relation_R": "Its innumerable mouths, eyes, ornaments, weapons, garments, and other attributes express its unlimited and all-expanding nature.",
+            "Effect_E": "The universal form is perceived as an extraordinary manifestation of divine multiplicity and splendor.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 10-11",
+            "Supporting_Verse_IDs": [
+                "BG_11_010",
+                "BG_11_011"
+            ],
+            "Supporting_Text": "TEXTS 10-11: Arjuna saw in that universal form unlimited mouths, unlimited eyes, unlimited wonderful visions. The form was decorated with many celestial ornaments and bore many divine upraised weapons. He wore celestial garlands and garments, and many divine scents were smeared over His body. All was wondrous, brilliant, unlimited, all-expanding.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_009",
+            "Chapter": 11,
+            "Candidate_Law": "The radiance of the universal form surpasses ordinary measures of luminosity.",
+            "Condition_C": "When the effulgence of the universal form is compared with the greatest conceivable sources of material light.",
+            "Relation_R": "The divine radiance exceeds ordinary cosmic luminosity and can only be approximated through the comparison of numerous suns rising simultaneously.",
+            "Effect_E": "The universal form is recognized as possessing immeasurable brilliance.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_11_012"
+            ],
+            "Supporting_Text": "TEXT 12: If hundreds of thousands of suns were to rise at once into the sky, their radiance might resemble the effulgence of the Supreme Person in that universal form.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_010",
+            "Chapter": 11,
+            "Candidate_Law": "The universal form contains the innumerable expansions of the universe within one divine manifestation.",
+            "Condition_C": "When the observer perceives the universal form through divine vision.",
+            "Relation_R": "The Supreme Lord's universal form accommodates multiple cosmic expansions simultaneously within a single divine manifestation.",
+            "Effect_E": "The observer perceives the plurality of universes as situated together within the universal form.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_11_013"
+            ],
+            "Supporting_Text": "TEXT 13: At that time Arjuna could see in the universal form of the Lord the unlimited expansions of the universe situated in one place although divided into many, many thousands.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_011",
+            "Chapter": 11,
+            "Candidate_Law": "Direct perception of overwhelming divine majesty evokes astonishment, humility, and reverential surrender.",
+            "Condition_C": "When an individual directly encounters the extraordinary universal form of the Supreme Lord.",
+            "Relation_R": "The overwhelming manifestation of divine greatness produces profound astonishment and recognition of the observer's subordinate position.",
+            "Effect_E": "The observer bows before the Supreme Lord with reverence and offers prayers.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_11_014"
+            ],
+            "Supporting_Text": "TEXT 14: Then, bewildered and astonished, his hair standing on end, Arjuna bowed his head to offer obeisances and with folded hands began to pray to the Supreme Lord.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_012",
+            "Chapter": 11,
+            "Candidate_Law": "The universal form encompasses all categories of divine beings and living entities.",
+            "Condition_C": "When the universal form is perceived in its comprehensive manifestation.",
+            "Relation_R": "The Supreme Lord's body contains the various divine beings, sages, and other living entities within a unified cosmic reality.",
+            "Effect_E": "All categories of beings are recognized as situated within the universal form.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_11_015"
+            ],
+            "Supporting_Text": "TEXT 15: Arjuna said: My dear Lord Kṛṣṇa, I see assembled in Your body all the demigods and various other living entities. I see Brahmā sitting on the lotus flower, as well as Lord Śiva and all the sages and divine serpents.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_013",
+            "Chapter": 11,
+            "Candidate_Law": "The universal form is unlimited and has no discernible beginning, middle, or end.",
+            "Condition_C": "When the Supreme Lord's universal form is perceived in its entirety.",
+            "Relation_R": "Its immeasurable extension transcends finite spatial and structural boundaries.",
+            "Effect_E": "The universal form is recognized as beginningless, endless, and unlimited.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 16,TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_11_016",
+                "BG_11_019"
+            ],
+            "Supporting_Text": "TEXT 16: O Lord of the universe, O universal form, I see in Your body many, many arms, bellies, mouths and eyes, expanded everywhere, without limit. I see in You no end, no middle and no beginning.\nTEXT 19: You are without origin, middle or end. Your glory is unlimited. You have numberless arms, and the sun and moon are Your eyes. I see You with blazing fire coming forth from Your mouth, burning this entire universe by Your own radiance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_014",
+            "Chapter": 11,
+            "Candidate_Law": "The universal form is difficult to behold because of its overwhelming divine effulgence.",
+            "Condition_C": "When an observer attempts to perceive the universal form directly.",
+            "Relation_R": "Its intense and immeasurable brilliance exceeds ordinary visual capacity.",
+            "Effect_E": "The observer experiences difficulty in comprehending and visually apprehending the divine manifestation.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_11_017"
+            ],
+            "Supporting_Text": "TEXT 17: Your form is difficult to see because of its glaring effulgence, spreading on all sides, like blazing fire or the immeasurable radiance of the sun. Yet I see this glowing form everywhere, adorned with various crowns, clubs and discs.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_015",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord is the primordial objective, ultimate refuge, and inexhaustible foundation of the universe.",
+            "Condition_C": "When considering the origin, support, and ultimate destination of the manifested universe.",
+            "Relation_R": "The Supreme Lord constitutes the primordial reality and enduring foundation upon which the universe depends.",
+            "Effect_E": "All cosmic existence is understood as ultimately resting upon the Supreme Lord.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18,TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_11_018",
+                "BG_11_038"
+            ],
+            "Supporting_Text": "TEXT 18: You are the supreme primal objective. You are the ultimate resting place of all this universe. You are inexhaustible, and You are the oldest. You are the maintainer of the eternal religion, the Personality of Godhead. This is my opinion.\nTEXT 38: You are the original Personality of Godhead, the oldest, the ultimate sanctuary of this manifested cosmic world. You are the knower of everything, and You are all that is knowable. You are the supreme refuge, above the material modes. O limitless form! This whole cosmic manifestation is pervaded by You!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_016",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord maintains the eternal principles of spiritual and religious existence.",
+            "Condition_C": "When considering the preservation and continuity of eternal spiritual principles.",
+            "Relation_R": "The Supreme Lord is the maintainer and embodiment of eternal religion.",
+            "Effect_E": "Eternal spiritual and religious order is understood as grounded in the Supreme Lord.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_11_018"
+            ],
+            "Supporting_Text": "TEXT 18: You are the supreme primal objective. You are the ultimate resting place of all this universe. You are inexhaustible, and You are the oldest. You are the maintainer of the eternal religion, the Personality of Godhead. This is my opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_017",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord's universal form encompasses the fundamental cosmic powers and elements.",
+            "Condition_C": "When considering the principal natural and cosmic forces that constitute and regulate existence.",
+            "Relation_R": "The Supreme Lord is identified with the sun, moon, fire, air, water, and other fundamental cosmic powers.",
+            "Effect_E": "All such cosmic forces are recognized as manifestations of divine presence and authority.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19,TEXT 39",
+            "Supporting_Verse_IDs": [
+                "BG_11_019",
+                "BG_11_039"
+            ],
+            "Supporting_Text": "TEXT 19: You are without origin, middle or end. Your glory is unlimited. You have numberless arms, and the sun and moon are Your eyes. I see You with blazing fire coming forth from Your mouth, burning this entire universe by Your own radiance.\nTEXT 39: You are air, and You are the supreme controller! You are fire, You are water, and You are the moon! You are Brahmā, the first living creature, and You are the great-grandfather. I therefore offer my respectful obeisances unto You a thousand times, and again and yet again!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_018",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord's universal presence extends throughout the cosmos despite His unity.",
+            "Condition_C": "When considering the relationship between the Supreme Lord's singular divine identity and the spatially extensive universe.",
+            "Relation_R": "The Supreme Lord remains one while pervading the sky, planets, and intervening cosmic space.",
+            "Effect_E": "Divine unity and universal pervasion coexist without contradiction.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 20,TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_11_020",
+                "BG_11_040"
+            ],
+            "Supporting_Text": "TEXT 20: Although You are one, You spread throughout the sky and the planets and all space between. O great one, seeing this wondrous and terrible form, all the planetary systems are perturbed.\nTEXT 40: Obeisances to You from the front, from behind and from all sides! O unbounded power, You are the master of limitless might! You are all-pervading, and thus You are everything!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_019",
+            "Chapter": 11,
+            "Candidate_Law": "The manifestation of the universal form produces awe, fear, and disturbance among beings who perceive it.",
+            "Condition_C": "When living beings encounter the overwhelming and terrible aspects of the universal form.",
+            "Relation_R": "The immense power, radiance, and destructive appearance of the universal form exceed ordinary emotional and cognitive capacities.",
+            "Effect_E": "Observers experience fear, disturbance, astonishment, or reverential submission.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 20,TEXT 21,TEXT 22,TEXT 23,TEXT 24,TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_11_020",
+                "BG_11_021",
+                "BG_11_022",
+                "BG_11_023",
+                "BG_11_024",
+                "BG_11_025"
+            ],
+            "Supporting_Text": "TEXT 20: Although You are one, You spread throughout the sky and the planets and all space between. O great one, seeing this wondrous and terrible form, all the planetary systems are perturbed.\nTEXT 21: All the hosts of demigods are surrendering before You and entering into You. Some of them, very much afraid, are offering prayers with folded hands. Hosts of great sages and perfected beings, crying “All peace!” are praying to You by singing the Vedic hymns.\nTEXT 22: All the various manifestations of Lord Śiva, the Ādityas, the Vasus, the Sādhyas, the Viśvedevas, the two Aśvīs, the Maruts, the forefathers, the Gandharvas, the Yakṣas, the Asuras and the perfected demigods are beholding You in wonder.\nTEXT 23: O mighty-armed one, all the planets with their demigods are disturbed at seeing Your great form, with its many faces, eyes, arms, thighs, legs and bellies and Your many terrible teeth; and as they are disturbed, so am I.\nTEXT 24: O all-pervading Viṣṇu, seeing You with Your many radiant colors touching the sky, Your gaping mouths, and Your great glowing eyes, my mind is perturbed by fear. I can no longer maintain my steadiness or equilibrium of mind.\nTEXT 25: O Lord of lords, O refuge of the worlds, please be gracious to me. I cannot keep my balance seeing thus Your blazing deathlike faces and awful teeth. In all directions I am bewildered.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_020",
+            "Chapter": 11,
+            "Candidate_Law": "The divine universal form is recognized and approached differently by beings according to their disposition.",
+            "Condition_C": "When different categories of beings encounter the universal manifestation.",
+            "Relation_R": "Devoted and perfected beings respond with reverence and prayer, while hostile or demonic beings respond with fear and avoidance.",
+            "Effect_E": "The universal form produces differentiated responses according to the disposition of the observer.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 21,TEXT 22,TEXT 36",
+            "Supporting_Verse_IDs": [
+                "BG_11_021",
+                "BG_11_022",
+                "BG_11_036"
+            ],
+            "Supporting_Text": "TEXT 21: All the hosts of demigods are surrendering before You and entering into You. Some of them, very much afraid, are offering prayers with folded hands. Hosts of great sages and perfected beings, crying “All peace!” are praying to You by singing the Vedic hymns.\nTEXT 22: All the various manifestations of Lord Śiva, the Ādityas, the Vasus, the Sādhyas, the Viśvedevas, the two Aśvīs, the Maruts, the forefathers, the Gandharvas, the Yakṣas, the Asuras and the perfected demigods are beholding You in wonder.\nTEXT 36: Arjuna said: O master of the senses, the world becomes joyful upon hearing Your name, and thus everyone becomes attached to You. Although the perfected beings offer You their respectful homage, the demons are afraid, and they flee here and there. All this is rightly done.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_021",
+            "Chapter": 11,
+            "Candidate_Law": "All cosmic beings and powerful warriors are subject to the destructive operation of the universal form.",
+            "Condition_C": "When the universal form manifests its destructive aspect.",
+            "Relation_R": "The Supreme Lord's universal form incorporates and executes the process of destruction through which beings and cosmic participants enter their final dissolution.",
+            "Effect_E": "All embodied beings subject to this process are ultimately consumed by divine destructive power.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 26-27,TEXT 28,TEXT 29,TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_11_026",
+                "BG_11_027",
+                "BG_11_028",
+                "BG_11_029",
+                "BG_11_030"
+            ],
+            "Supporting_Text": "TEXTS 26-27: All the sons of Dhṛtarāṣṭra, along with their allied kings, and Bhīṣma, Droṇa, Karṇa – and our chief soldiers also – are rushing into Your fearful mouths. And some I see trapped with heads smashed between Your teeth.\nTEXT 28: As the many waves of the rivers flow into the ocean, so do all these great warriors enter blazing into Your mouths.\nTEXT 29: I see all people rushing full speed into Your mouths, as moths dash to destruction in a blazing fire.\nTEXT 30: O Viṣṇu, I see You devouring all people from all sides with Your flaming mouths. Covering all the universe with Your effulgence, You are manifest with terrible, scorching rays.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_022",
+            "Chapter": 11,
+            "Candidate_Law": "All finite embodied beings move toward destruction as inevitably as rivers flow into the ocean or moths approach a flame.",
+            "Condition_C": "When finite living beings exist within the temporal and destructive order of the cosmos.",
+            "Relation_R": "The movement of finite existence toward destruction is analogous to the unavoidable convergence of rivers into the ocean and moths into fire.",
+            "Effect_E": "All embodied beings eventually encounter the destructive culmination of material existence.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 28,TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_11_028",
+                "BG_11_029"
+            ],
+            "Supporting_Text": "TEXT 28: As the many waves of the rivers flow into the ocean, so do all these great warriors enter blazing into Your mouths.\nTEXT 29: I see all people rushing full speed into Your mouths, as moths dash to destruction in a blazing fire.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_023",
+            "Chapter": 11,
+            "Candidate_Law": "Time is the great destructive principle responsible for the dissolution of the manifested worlds.",
+            "Condition_C": "When the temporal order of the universe reaches its destructive operation.",
+            "Relation_R": "The Supreme Lord manifests as time, which brings about the destruction of worlds and their inhabitants.",
+            "Effect_E": "The manifested cosmic order undergoes inevitable destruction through the operation of time.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_11_032"
+            ],
+            "Supporting_Text": "TEXT 32: The Supreme Personality of Godhead said: Time I am, the great destroyer of the worlds, and I have come here to destroy all people. With the exception of you [the Pāṇḍavas], all the soldiers here on both sides will be slain.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_024",
+            "Chapter": 11,
+            "Candidate_Law": "Divine determination establishes the outcome of events even before human participation in them.",
+            "Condition_C": "When the Supreme Lord has already determined the destruction of particular warriors through His divine arrangement.",
+            "Relation_R": "The outcome of the relevant events is already established within divine determination, while human participation occurs within that predetermined order.",
+            "Effect_E": "The destined destruction is not independently determined by the human agent who participates in the event.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 32,TEXT 33,TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_11_032",
+                "BG_11_033",
+                "BG_11_034"
+            ],
+            "Supporting_Text": "TEXT 32: The Supreme Personality of Godhead said: Time I am, the great destroyer of the worlds, and I have come here to destroy all people. With the exception of you [the Pāṇḍavas], all the soldiers here on both sides will be slain.\nTEXT 33: Therefore get up. Prepare to fight and win glory. Conquer your enemies and enjoy a flourishing kingdom. They are already put to death by My arrangement, and you, O Savyasācī, can be but an instrument in the fight.\nTEXT 34: Droṇa, Bhīṣma, Jayadratha, Karṇa and the other great warriors have already been destroyed by Me. Therefore, kill them and do not be disturbed. Simply fight, and you will vanquish your enemies in battle.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_025",
+            "Chapter": 11,
+            "Candidate_Law": "Human beings can function as instruments through which divine purposes are accomplished.",
+            "Condition_C": "When an individual participates in an action whose outcome has already been established through divine arrangement.",
+            "Relation_R": "The Supreme Lord assigns the human participant an instrumental role in the execution of His purpose.",
+            "Effect_E": "The individual becomes an agent through whom the divinely determined outcome is manifested.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_11_033"
+            ],
+            "Supporting_Text": "TEXT 33: Therefore get up. Prepare to fight and win glory. Conquer your enemies and enjoy a flourishing kingdom. They are already put to death by My arrangement, and you, O Savyasācī, can be but an instrument in the fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_026",
+            "Chapter": 11,
+            "Candidate_Law": "One should perform one's prescribed action without becoming disturbed by outcomes established through divine arrangement.",
+            "Condition_C": "When an individual is required to act despite the prior divine determination of the outcome.",
+            "Relation_R": "The recognition of divine arrangement provides the basis for disciplined action without excessive disturbance over the result.",
+            "Effect_E": "The individual proceeds with the required action and fulfills the assigned responsibility.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 33,TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_11_033",
+                "BG_11_034"
+            ],
+            "Supporting_Text": "TEXT 33: Therefore get up. Prepare to fight and win glory. Conquer your enemies and enjoy a flourishing kingdom. They are already put to death by My arrangement, and you, O Savyasācī, can be but an instrument in the fight.\nTEXT 34: Droṇa, Bhīṣma, Jayadratha, Karṇa and the other great warriors have already been destroyed by Me. Therefore, kill them and do not be disturbed. Simply fight, and you will vanquish your enemies in battle.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_027",
+            "Chapter": 11,
+            "Candidate_Law": "Divine supremacy warrants reverence and submission from all categories of living beings.",
+            "Condition_C": "When the Supreme Lord is recognized as the original creator, the cause of all causes, and the ultimate refuge of the universe.",
+            "Relation_R": "His absolute superiority establishes the grounds for universal reverence and worship.",
+            "Effect_E": "All beings are appropriately expected to offer respectful obeisances to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 36,TEXT 37,TEXT 43,TEXT 44",
+            "Supporting_Verse_IDs": [
+                "BG_11_036",
+                "BG_11_037",
+                "BG_11_043",
+                "BG_11_044"
+            ],
+            "Supporting_Text": "TEXT 36: Arjuna said: O master of the senses, the world becomes joyful upon hearing Your name, and thus everyone becomes attached to You. Although the perfected beings offer You their respectful homage, the demons are afraid, and they flee here and there. All this is rightly done.\nTEXT 37: O great one, greater even than Brahmā, You are the original creator. Why then should they not offer their respectful obeisances unto You? O limitless one, God of gods, refuge of the universe! You are the invincible source, the cause of all causes, transcendental to this material manifestation.\nTEXT 43: You are the father of this complete cosmic manifestation, of the moving and the nonmoving. You are its worshipable chief, the supreme spiritual master. No one is greater than You, nor can anyone be one with You. How then could there be anyone greater than You within the three worlds, O Lord of immeasurable power?\nTEXT 44: You are the Supreme Lord, to be worshiped by every living being. Thus I fall down to offer You my respectful obeisances and ask Your mercy. As a father tolerates the impudence of his son, a friend the impertinence of a friend, or a husband the familiarity of his wife, please tolerate the wrongs I may have done You.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_028",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord transcends material manifestation while pervading the entire cosmic existence.",
+            "Condition_C": "When considering the relationship between the Supreme Lord and the manifested material universe.",
+            "Relation_R": "The Supreme Lord pervades the cosmic manifestation without being confined by or subordinate to material nature.",
+            "Effect_E": "He remains transcendent while sustaining and encompassing the material universe.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 37,TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_11_037",
+                "BG_11_038"
+            ],
+            "Supporting_Text": "TEXT 37: O great one, greater even than Brahmā, You are the original creator. Why then should they not offer their respectful obeisances unto You? O limitless one, God of gods, refuge of the universe! You are the invincible source, the cause of all causes, transcendental to this material manifestation.\nTEXT 38: You are the original Personality of Godhead, the oldest, the ultimate sanctuary of this manifested cosmic world. You are the knower of everything, and You are all that is knowable. You are the supreme refuge, above the material modes. O limitless form! This whole cosmic manifestation is pervaded by You!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_029",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord is simultaneously the knower of everything and the ultimate object of knowledge.",
+            "Condition_C": "When considering the relationship between the ultimate knower and the totality of knowable existence.",
+            "Relation_R": "The Supreme Lord possesses complete knowledge and constitutes the ultimate reality toward which knowledge is directed.",
+            "Effect_E": "All knowledge and its ultimate object are grounded in the Supreme Lord.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_11_038"
+            ],
+            "Supporting_Text": "TEXT 38: You are the original Personality of Godhead, the oldest, the ultimate sanctuary of this manifested cosmic world. You are the knower of everything, and You are all that is knowable. You are the supreme refuge, above the material modes. O limitless form! This whole cosmic manifestation is pervaded by You!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_030",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord is the father and spiritual master of all moving and nonmoving beings.",
+            "Condition_C": "When considering the origin, guidance, and spiritual authority governing all living and nonliving existence.",
+            "Relation_R": "The Supreme Lord is the universal progenitor and supreme spiritual authority, possessing a position beyond comparison with any other being.",
+            "Effect_E": "All existence is subordinate to His universal parenthood and spiritual supremacy.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 43",
+            "Supporting_Verse_IDs": [
+                "BG_11_043"
+            ],
+            "Supporting_Text": "TEXT 43: You are the father of this complete cosmic manifestation, of the moving and the nonmoving. You are its worshipable chief, the supreme spiritual master. No one is greater than You, nor can anyone be one with You. How then could there be anyone greater than You within the three worlds, O Lord of immeasurable power?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_031",
+            "Chapter": 11,
+            "Candidate_Law": "Intimate familiarity with the Supreme Lord does not eliminate the need to recognize His transcendental greatness.",
+            "Condition_C": "When a devotee relates to the Supreme Lord through personal friendship and familiar interaction without fully recognizing His divine majesty.",
+            "Relation_R": "Failure to appreciate the Supreme Lord's greatness can lead to inappropriate familiarity and unintended offenses.",
+            "Effect_E": "The devotee recognizes the need for humility and seeks forgiveness for such conduct.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 41-42",
+            "Supporting_Verse_IDs": [
+                "BG_11_041",
+                "BG_11_042"
+            ],
+            "Supporting_Text": "TEXTS 41-42: Thinking of You as my friend, I have rashly addressed You “O Kṛṣṇa,” “O Yādava,” “O my friend,” not knowing Your glories. Please forgive whatever I may have done in madness or in love. I have dishonored You many times, jesting as we relaxed, lay on the same bed, or sat or ate together, sometimes alone and sometimes in front of many friends. O infallible one, please excuse me for all those offenses.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_032",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord's mercy includes forgiveness of offenses committed through excessive familiarity or ignorance.",
+            "Condition_C": "When a devotee acknowledges previous offenses and sincerely seeks divine forgiveness.",
+            "Relation_R": "The Supreme Lord is approached through the principle of merciful tolerance, analogous to forgiveness within intimate human relationships.",
+            "Effect_E": "The devotee may seek reconciliation and restoration of a respectful relationship with the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 44",
+            "Supporting_Verse_IDs": [
+                "BG_11_044"
+            ],
+            "Supporting_Text": "TEXT 44: You are the Supreme Lord, to be worshiped by every living being. Thus I fall down to offer You my respectful obeisances and ask Your mercy. As a father tolerates the impudence of his son, a friend the impertinence of a friend, or a husband the familiarity of his wife, please tolerate the wrongs I may have done You.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_033",
+            "Chapter": 11,
+            "Candidate_Law": "Perception of the universal form can simultaneously produce spiritual joy and psychological fear.",
+            "Condition_C": "When an individual encounters the extraordinary universal form of the Supreme Lord.",
+            "Relation_R": "The manifestation of divine majesty evokes admiration and spiritual exhilaration while its terrifying aspects generate psychological disturbance.",
+            "Effect_E": "The observer experiences simultaneous joy, fear, and a desire for divine reassurance.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 45",
+            "Supporting_Verse_IDs": [
+                "BG_11_045"
+            ],
+            "Supporting_Text": "TEXT 45: After seeing this universal form, which I have never seen before, I am gladdened, but at the same time my mind is disturbed with fear. Therefore please bestow Your grace upon me and reveal again Your form as the Personality of Godhead, O Lord of lords, O abode of the universe.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_034",
+            "Chapter": 11,
+            "Candidate_Law": "The Supreme Lord can reveal different forms of Himself according to divine will and the recipient's desire.",
+            "Condition_C": "When a devotee seeks a particular manifestation of the Supreme Lord after encountering an overwhelming universal form.",
+            "Relation_R": "The Supreme Lord can withdraw or transform the manifested form and reveal another divine form through His own power.",
+            "Effect_E": "The devotee receives the desired manifestation and experiences reassurance.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 46,TEXT 47,TEXT 49,TEXT 50",
+            "Supporting_Verse_IDs": [
+                "BG_11_046",
+                "BG_11_047",
+                "BG_11_049",
+                "BG_11_050"
+            ],
+            "Supporting_Text": "TEXT 46: O universal form, O thousand-armed Lord, I wish to see You in Your four-armed form, with helmeted head and with club, wheel, conch and lotus flower in Your hands. I long to see You in that form.\nTEXT 47: The Supreme Personality of Godhead said: My dear Arjuna, happily have I shown you, by My internal potency, this supreme universal form within the material world. No one before you has ever seen this primal form, unlimited and full of glaring effulgence.\nTEXT 49: You have been perturbed and bewildered by seeing this horrible feature of Mine. Now let it be finished. My devotee, be free again from all disturbances. With a peaceful mind you can now see the form you desire.\nTEXT 50: Sañjaya said to Dhṛtarāṣṭra: The Supreme Personality of Godhead, Kṛṣṇa, having spoken thus to Arjuna, displayed His real four-armed form and at last showed His two-armed form, thus encouraging the fearful Arjuna.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_035",
+            "Chapter": 11,
+            "Candidate_Law": "Ritual, scriptural study, charity, austerity, and pious activities alone are insufficient to realize the Supreme Lord's universal or personal form.",
+            "Condition_C": "When a person attempts to perceive or understand the Supreme Lord exclusively through ritualistic, intellectual, charitable, or ascetic practices.",
+            "Relation_R": "These practices, although spiritually significant, do not independently provide the direct realization of the Supreme Lord's transcendental form.",
+            "Effect_E": "The direct perception of the Supreme Lord cannot be attained through these means alone.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 48,TEXT 53",
+            "Supporting_Verse_IDs": [
+                "BG_11_048",
+                "BG_11_053"
+            ],
+            "Supporting_Text": "TEXT 48: O best of the Kuru warriors, no one before you has ever seen this universal form of Mine, for neither by studying the Vedas, nor by performing sacrifices, nor by charity, nor by pious activities, nor by severe penances can I be seen in this form in the material world.\nTEXT 53: The form you are seeing with your transcendental eyes cannot be understood simply by studying the Vedas, nor by undergoing serious penances, nor by charity, nor by worship. It is not by these means that one can see Me as I am.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_036",
+            "Chapter": 11,
+            "Candidate_Law": "Undivided devotional service enables direct realization of the Supreme Lord and entry into the mystery of His nature.",
+            "Condition_C": "When an individual engages in exclusive and undivided devotional service to the Supreme Lord.",
+            "Relation_R": "Pure devotion establishes the necessary spiritual relationship through which the Supreme Lord becomes directly knowable.",
+            "Effect_E": "The devotee attains direct understanding and perception of the Supreme Lord.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 54",
+            "Supporting_Verse_IDs": [
+                "BG_11_054"
+            ],
+            "Supporting_Text": "TEXT 54: My dear Arjuna, only by undivided devotional service can I be understood as I am, standing before you, and can thus be seen directly. Only in this way can you enter into the mysteries of My understanding.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_037",
+            "Chapter": 11,
+            "Candidate_Law": "Pure devotional service requires freedom from fruitive attachment and speculative mental activity.",
+            "Condition_C": "When an individual seeks genuine devotional realization of the Supreme Lord.",
+            "Relation_R": "Devotional service is purified by freedom from fruitive motivations and independent mental speculation, together with the orientation of work toward the Supreme Lord.",
+            "Effect_E": "The individual develops an undivided devotional orientation directed toward divine realization.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 55",
+            "Supporting_Verse_IDs": [
+                "BG_11_055"
+            ],
+            "Supporting_Text": "TEXT 55: My dear Arjuna, he who engages in My pure devotional service, free from the contaminations of fruitive activities and mental speculation, he who works for Me, who makes Me the supreme goal of his life, and who is friendly to every living being – he certainly comes to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_038",
+            "Chapter": 11,
+            "Candidate_Law": "Devotion to the Supreme Lord is compatible with universal friendliness toward all living beings.",
+            "Condition_C": "When a devotee performs work for the Supreme Lord and makes Him the supreme goal of life.",
+            "Relation_R": "Pure devotion is expressed not only through divine service but also through a benevolent disposition toward all living entities.",
+            "Effect_E": "The devotee combines exclusive devotion to the Supreme Lord with universal friendliness.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 55",
+            "Supporting_Verse_IDs": [
+                "BG_11_055"
+            ],
+            "Supporting_Text": "TEXT 55: My dear Arjuna, he who engages in My pure devotional service, free from the contaminations of fruitive activities and mental speculation, he who works for Me, who makes Me the supreme goal of his life, and who is friendly to every living being – he certainly comes to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_039",
+            "Chapter": 11,
+            "Candidate_Law": "Pure devotional service directed toward the Supreme Lord leads the devotee to attain Him.",
+            "Condition_C": "When an individual performs pure devotional service, works for the Supreme Lord, and makes Him the supreme goal of life.",
+            "Relation_R": "Exclusive devotional commitment establishes the relationship through which the devotee reaches the Supreme Lord.",
+            "Effect_E": "The devotee ultimately attains the Supreme Lord.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 55",
+            "Supporting_Verse_IDs": [
+                "BG_11_055"
+            ],
+            "Supporting_Text": "TEXT 55: My dear Arjuna, he who engages in My pure devotional service, free from the contaminations of fruitive activities and mental speculation, he who works for Me, who makes Me the supreme goal of his life, and who is friendly to every living being – he certainly comes to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_040",
+            "Chapter": 11,
+            "Candidate_Law": "Seeing the Supreme Lord in His original personal form restores mental composure after the disturbance caused by the universal form.",
+            "Condition_C": "When an individual who has become fearful and mentally disturbed by the universal manifestation sees the Supreme Lord in His beautiful personal form.",
+            "Relation_R": "The familiar personal manifestation replaces the overwhelming perception of the universal form with a reassuring divine appearance.",
+            "Effect_E": "The observer regains mental stability and returns to a composed state.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 50,TEXT 51",
+            "Supporting_Verse_IDs": [
+                "BG_11_050",
+                "BG_11_051"
+            ],
+            "Supporting_Text": "TEXT 50: Sañjaya said to Dhṛtarāṣṭra: The Supreme Personality of Godhead, Kṛṣṇa, having spoken thus to Arjuna, displayed His real four-armed form and at last showed His two-armed form, thus encouraging the fearful Arjuna.\nTEXT 51: When Arjuna thus saw Kṛṣṇa in His original form, he said: O Janārdana, seeing this humanlike form, so very beautiful, I am now composed in mind, and I am restored to my original nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH11_041",
+            "Chapter": 11,
+            "Candidate_Law": "The original personal form of the Supreme Lord is exceptionally difficult to behold even for the demigods.",
+            "Condition_C": "When considering the accessibility of the Supreme Lord's personal manifestation.",
+            "Relation_R": "The exceptional spiritual nature of this form makes its direct vision rare and highly sought after even among celestial beings.",
+            "Effect_E": "The personal form is recognized as an extraordinary and difficult-to-attain divine manifestation.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 52",
+            "Supporting_Verse_IDs": [
+                "BG_11_052"
+            ],
+            "Supporting_Text": "TEXT 52: The Supreme Personality of Godhead said: My dear Arjuna, this form of Mine you are now seeing is very difficult to behold. Even the demigods are ever seeking the opportunity to see this form, which is so dear.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH11_04"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH11_01",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of the Universal Form as the Totality of Cosmic Existence",
+            "Description": "The Supreme Lord's universal form encompasses the complete cosmic manifestation, including all moving and nonmoving entities, divine beings, natural categories, and multiple cosmic expansions. The universal form represents the unity within which the diversity of existence is situated.",
+            "Constituent_FGLs": [
+                "FGL_CH11_002",
+                "FGL_CH11_003",
+                "FGL_CH11_005",
+                "FGL_CH11_006",
+                "FGL_CH11_010",
+                "FGL_CH11_012"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_11_002",
+                "BG_11_003",
+                "BG_11_005",
+                "BG_11_006",
+                "BG_11_007",
+                "BG_11_013",
+                "BG_11_015"
+            ],
+            "Supporting_Text": "TEXT 2: O lotus-eyed one, I have heard from You in detail about the appearance and disappearance of every living entity and have realized Your inexhaustible glories.\nTEXT 3: O greatest of all personalities, O supreme form, though I see You here before me in Your actual position, as You have described Yourself, I wish to see how You have entered into this cosmic manifestation. I want to see that form of Yours.\nTEXT 5: The Supreme Personality of Godhead said: My dear Arjuna, O son of Pṛthā, see now My opulences, hundreds of thousands of varied divine and multicolored forms.\nTEXT 6: O best of the Bhāratas, see here the different manifestations of Ādityas, Vasus, Rudras, Aśvinī-kumāras and all the other demigods. Behold the many wonderful things which no one has ever seen or heard of before.\nTEXT 7: O Arjuna, whatever you wish to see, behold at once in this body of Mine! This universal form can show you whatever you now desire to see and whatever you may want to see in the future. Everything – moving and nonmoving – is here completely, in one place.\nTEXT 13: At that time Arjuna could see in the universal form of the Lord the unlimited expansions of the universe situated in one place although divided into many, many thousands.\nTEXT 15: Arjuna said: My dear Lord Kṛṣṇa, I see assembled in Your body all the demigods and various other living entities. I see Brahmā sitting on the lotus flower, as well as Lord Śiva and all the sages and divine serpents."
+        },
+        {
+            "CPL_ID": "CPL_CH11_02",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of the Infinite and Transcendent Nature of the Supreme Lord",
+            "Description": "The Supreme Lord is without beginning, middle, or end, possesses unlimited divine glory, and transcends material limitations. He is the primordial objective, ultimate refuge, inexhaustible foundation, and maintainer of eternal spiritual order.",
+            "Constituent_FGLs": [
+                "FGL_CH11_013",
+                "FGL_CH11_015",
+                "FGL_CH11_016",
+                "FGL_CH11_028",
+                "FGL_CH11_029",
+                "FGL_CH11_030"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_11_016",
+                "BG_11_018",
+                "BG_11_019",
+                "BG_11_037",
+                "BG_11_038",
+                "BG_11_043"
+            ],
+            "Supporting_Text": "TEXT 16: O Lord of the universe, O universal form, I see in Your body many, many arms, bellies, mouths and eyes, expanded everywhere, without limit. I see in You no end, no middle and no beginning.\nTEXT 18: You are the supreme primal objective. You are the ultimate resting place of all this universe. You are inexhaustible, and You are the oldest. You are the maintainer of the eternal religion, the Personality of Godhead. This is my opinion.\nTEXT 19: You are without origin, middle or end. Your glory is unlimited. You have numberless arms, and the sun and moon are Your eyes. I see You with blazing fire coming forth from Your mouth, burning this entire universe by Your own radiance.\nTEXT 37: O great one, greater even than Brahmā, You are the original creator. Why then should they not offer their respectful obeisances unto You? O limitless one, God of gods, refuge of the universe! You are the invincible source, the cause of all causes, transcendental to this material manifestation.\nTEXT 38: You are the original Personality of Godhead, the oldest, the ultimate sanctuary of this manifested cosmic world. You are the knower of everything, and You are all that is knowable. You are the supreme refuge, above the material modes. O limitless form! This whole cosmic manifestation is pervaded by You!\nTEXT 43: You are the father of this complete cosmic manifestation, of the moving and the nonmoving. You are its worshipable chief, the supreme spiritual master. No one is greater than You, nor can anyone be one with You. How then could there be anyone greater than You within the three worlds, O Lord of immeasurable power?"
+        },
+        {
+            "CPL_ID": "CPL_CH11_03",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Divine Pervasion and Cosmic Manifestation",
+            "Description": "The Supreme Lord remains one while pervading the entire cosmic manifestation and expressing Himself through diverse divine, natural, and elemental powers. His universal presence encompasses the cosmic elements and forces without diminishing His transcendental identity.",
+            "Constituent_FGLs": [
+                "FGL_CH11_017",
+                "FGL_CH11_018"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_11_019",
+                "BG_11_020",
+                "BG_11_039",
+                "BG_11_040"
+            ],
+            "Supporting_Text": "TEXT 19: You are without origin, middle or end. Your glory is unlimited. You have numberless arms, and the sun and moon are Your eyes. I see You with blazing fire coming forth from Your mouth, burning this entire universe by Your own radiance.\nTEXT 20: Although You are one, You spread throughout the sky and the planets and all space between. O great one, seeing this wondrous and terrible form, all the planetary systems are perturbed.\nTEXT 39: You are air, and You are the supreme controller! You are fire, You are water, and You are the moon! You are Brahmā, the first living creature, and You are the great-grandfather. I therefore offer my respectful obeisances unto You a thousand times, and again and yet again!\nTEXT 40: Obeisances to You from the front, from behind and from all sides! O unbounded power, You are the master of limitless might! You are all-pervading, and thus You are everything!"
+        },
+        {
+            "CPL_ID": "CPL_CH11_04",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of the Supreme Lord's Unlimited Divine Radiance and Opulence",
+            "Description": "The universal form manifests immeasurable brilliance, innumerable divine features, and extraordinary manifestations that exceed ordinary material measures of perception. Its magnificence expresses the unlimited splendor of the Supreme Lord.",
+            "Constituent_FGLs": [
+                "FGL_CH11_008",
+                "FGL_CH11_009",
+                "FGL_CH11_014",
+                "FGL_CH11_041"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_11_010",
+                "BG_11_011",
+                "BG_11_012",
+                "BG_11_017",
+                "BG_11_052"
+            ],
+            "Supporting_Text": "TEXTS 10-11: Arjuna saw in that universal form unlimited mouths, unlimited eyes, unlimited wonderful visions. The form was decorated with many celestial ornaments and bore many divine upraised weapons. He wore celestial garlands and garments, and many divine scents were smeared over His body. All was wondrous, brilliant, unlimited, all-expanding.\nTEXT 12: If hundreds of thousands of suns were to rise at once into the sky, their radiance might resemble the effulgence of the Supreme Person in that universal form.\nTEXT 17: Your form is difficult to see because of its glaring effulgence, spreading on all sides, like blazing fire or the immeasurable radiance of the sun. Yet I see this glowing form everywhere, adorned with various crowns, clubs and discs.\nTEXT 52: The Supreme Personality of Godhead said: My dear Arjuna, this form of Mine you are now seeing is very difficult to behold. Even the demigods are ever seeking the opportunity to see this form, which is so dear."
+        },
+        {
+            "CPL_ID": "CPL_CH11_05",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Divine Vision and Grace-Dependent Perception",
+            "Description": "The direct perception of the universal form exceeds ordinary sensory capacities and requires divine empowerment. The Supreme Lord reveals His manifestations through His own mystic power and can present different forms according to divine will and the recipient's spiritual circumstances.",
+            "Constituent_FGLs": [
+                "FGL_CH11_004",
+                "FGL_CH11_007",
+                "FGL_CH11_034"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_11_004",
+                "BG_11_008",
+                "BG_11_009",
+                "BG_11_046",
+                "BG_11_047",
+                "BG_11_049",
+                "BG_11_050"
+            ],
+            "Supporting_Text": "TEXT 4: If You think that I am able to behold Your cosmic form, O my Lord, O master of all mystic power, then kindly show me that unlimited universal Self.\nTEXT 8: But you cannot see Me with your present eyes. Therefore I give you divine eyes. Behold My mystic opulence!\nTEXT 9: Sañjaya said: O King, having spoken thus, the Supreme Lord of all mystic power, the Personality of Godhead, displayed His universal form to Arjuna.\nTEXT 46: O universal form, O thousand-armed Lord, I wish to see You in Your four-armed form, with helmeted head and with club, wheel, conch and lotus flower in Your hands. I long to see You in that form.\nTEXT 47: The Supreme Personality of Godhead said: My dear Arjuna, happily have I shown you, by My internal potency, this supreme universal form within the material world. No one before you has ever seen this primal form, unlimited and full of glaring effulgence.\nTEXT 49: You have been perturbed and bewildered by seeing this horrible feature of Mine. Now let it be finished. My devotee, be free again from all disturbances. With a peaceful mind you can now see the form you desire.\nTEXT 50: Sañjaya said to Dhṛtarāṣṭra: The Supreme Personality of Godhead, Kṛṣṇa, having spoken thus to Arjuna, displayed His real four-armed form and at last showed His two-armed form, thus encouraging the fearful Arjuna."
+        },
+        {
+            "CPL_ID": "CPL_CH11_06",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of the Psychological Impact of Divine Manifestation",
+            "Description": "The encounter with the universal form produces profound astonishment, humility, reverence, fear, and psychological disturbance. Different beings respond according to their dispositions, while the overwhelming universal manifestation can simultaneously evoke spiritual joy and fear. Perception of the reassuring personal form can restore mental composure.",
+            "Constituent_FGLs": [
+                "FGL_CH11_011",
+                "FGL_CH11_019",
+                "FGL_CH11_020",
+                "FGL_CH11_033",
+                "FGL_CH11_040"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_11_014",
+                "BG_11_020",
+                "BG_11_021",
+                "BG_11_022",
+                "BG_11_023",
+                "BG_11_024",
+                "BG_11_025",
+                "BG_11_036",
+                "BG_11_045",
+                "BG_11_050",
+                "BG_11_051"
+            ],
+            "Supporting_Text": "TEXT 14: Then, bewildered and astonished, his hair standing on end, Arjuna bowed his head to offer obeisances and with folded hands began to pray to the Supreme Lord.\nTEXT 20: Although You are one, You spread throughout the sky and the planets and all space between. O great one, seeing this wondrous and terrible form, all the planetary systems are perturbed.\nTEXT 21: All the hosts of demigods are surrendering before You and entering into You. Some of them, very much afraid, are offering prayers with folded hands. Hosts of great sages and perfected beings, crying “All peace!” are praying to You by singing the Vedic hymns.\nTEXT 22: All the various manifestations of Lord Śiva, the Ādityas, the Vasus, the Sādhyas, the Viśvedevas, the two Aśvīs, the Maruts, the forefathers, the Gandharvas, the Yakṣas, the Asuras and the perfected demigods are beholding You in wonder.\nTEXT 23: O mighty-armed one, all the planets with their demigods are disturbed at seeing Your great form, with its many faces, eyes, arms, thighs, legs and bellies and Your many terrible teeth; and as they are disturbed, so am I.\nTEXT 24: O all-pervading Viṣṇu, seeing You with Your many radiant colors touching the sky, Your gaping mouths, and Your great glowing eyes, my mind is perturbed by fear. I can no longer maintain my steadiness or equilibrium of mind.\nTEXT 25: O Lord of lords, O refuge of the worlds, please be gracious to me. I cannot keep my balance seeing thus Your blazing deathlike faces and awful teeth. In all directions I am bewildered.\nTEXT 36: Arjuna said: O master of the senses, the world becomes joyful upon hearing Your name, and thus everyone becomes attached to You. Although the perfected beings offer You their respectful homage, the demons are afraid, and they flee here and there. All this is rightly done.\nTEXT 45: After seeing this universal form, which I have never seen before, I am gladdened, but at the same time my mind is disturbed with fear. Therefore please bestow Your grace upon me and reveal again Your form as the Personality of Godhead, O Lord of lords, O abode of the universe.\nTEXT 50: Sañjaya said to Dhṛtarāṣṭra: The Supreme Personality of Godhead, Kṛṣṇa, having spoken thus to Arjuna, displayed His real four-armed form and at last showed His two-armed form, thus encouraging the fearful Arjuna.\nTEXT 51: When Arjuna thus saw Kṛṣṇa in His original form, he said: O Janārdana, seeing this humanlike form, so very beautiful, I am now composed in mind, and I am restored to my original nature."
+        },
+        {
+            "CPL_ID": "CPL_CH11_07",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Cosmic Time and the Inevitability of Destruction",
+            "Description": "The Supreme Lord manifests as cosmic time, the great destructive principle through which the manifested worlds and embodied beings undergo dissolution. All finite embodied existence moves toward destruction within the temporal order of the universe.",
+            "Constituent_FGLs": [
+                "FGL_CH11_021",
+                "FGL_CH11_022",
+                "FGL_CH11_023"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_11_026",
+                "BG_11_027",
+                "BG_11_028",
+                "BG_11_029",
+                "BG_11_030",
+                "BG_11_032"
+            ],
+            "Supporting_Text": "TEXTS 26-27: All the sons of Dhṛtarāṣṭra, along with their allied kings, and Bhīṣma, Droṇa, Karṇa – and our chief soldiers also – are rushing into Your fearful mouths. And some I see trapped with heads smashed between Your teeth.\nTEXT 28: As the many waves of the rivers flow into the ocean, so do all these great warriors enter blazing into Your mouths.\nTEXT 29: I see all people rushing full speed into Your mouths, as moths dash to destruction in a blazing fire.\nTEXT 30: O Viṣṇu, I see You devouring all people from all sides with Your flaming mouths. Covering all the universe with Your effulgence, You are manifest with terrible, scorching rays.\nTEXT 32: The Supreme Personality of Godhead said: Time I am, the great destroyer of the worlds, and I have come here to destroy all people. With the exception of you [the Pāṇḍavas], all the soldiers here on both sides will be slain."
+        },
+        {
+            "CPL_ID": "CPL_CH11_08",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Divine Determination and Instrumental Human Agency",
+            "Description": "The outcomes of cosmic events may be established through divine arrangement before human participation. Human beings can serve as instruments through which divine purposes are accomplished and should fulfill their assigned responsibilities without becoming disturbed by outcomes determined through divine will.",
+            "Constituent_FGLs": [
+                "FGL_CH11_024",
+                "FGL_CH11_025",
+                "FGL_CH11_026"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_11_032",
+                "BG_11_033",
+                "BG_11_034"
+            ],
+            "Supporting_Text": "TEXT 32: The Supreme Personality of Godhead said: Time I am, the great destroyer of the worlds, and I have come here to destroy all people. With the exception of you [the Pāṇḍavas], all the soldiers here on both sides will be slain.\nTEXT 33: Therefore get up. Prepare to fight and win glory. Conquer your enemies and enjoy a flourishing kingdom. They are already put to death by My arrangement, and you, O Savyasācī, can be but an instrument in the fight.\nTEXT 34: Droṇa, Bhīṣma, Jayadratha, Karṇa and the other great warriors have already been destroyed by Me. Therefore, kill them and do not be disturbed. Simply fight, and you will vanquish your enemies in battle."
+        },
+        {
+            "CPL_ID": "CPL_CH11_09",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Divine Supremacy and Universal Reverence",
+            "Description": "The Supreme Lord is the original creator, cause of all causes, universal father, supreme spiritual master, and ultimate refuge. His absolute supremacy establishes the basis for universal reverence, worship, and submission.",
+            "Constituent_FGLs": [
+                "FGL_CH11_027"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_11_036",
+                "BG_11_037",
+                "BG_11_043",
+                "BG_11_044"
+            ],
+            "Supporting_Text": "TEXT 36: Arjuna said: O master of the senses, the world becomes joyful upon hearing Your name, and thus everyone becomes attached to You. Although the perfected beings offer You their respectful homage, the demons are afraid, and they flee here and there. All this is rightly done.\nTEXT 37: O great one, greater even than Brahmā, You are the original creator. Why then should they not offer their respectful obeisances unto You? O limitless one, God of gods, refuge of the universe! You are the invincible source, the cause of all causes, transcendental to this material manifestation.\nTEXT 43: You are the father of this complete cosmic manifestation, of the moving and the nonmoving. You are its worshipable chief, the supreme spiritual master. No one is greater than You, nor can anyone be one with You. How then could there be anyone greater than You within the three worlds, O Lord of immeasurable power?\nTEXT 44: You are the Supreme Lord, to be worshiped by every living being. Thus I fall down to offer You my respectful obeisances and ask Your mercy. As a father tolerates the impudence of his son, a friend the impertinence of a friend, or a husband the familiarity of his wife, please tolerate the wrongs I may have done You."
+        },
+        {
+            "CPL_ID": "CPL_CH11_10",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Devotional Humility, Forgiveness, and Divine Mercy",
+            "Description": "The devotee must recognize the Supreme Lord's transcendental greatness even within an intimate personal relationship. Awareness of past offenses encourages humility and the seeking of divine forgiveness, while divine mercy provides the basis for reconciliation and restoration of the devotional relationship.",
+            "Constituent_FGLs": [
+                "FGL_CH11_031",
+                "FGL_CH11_032"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_11_041",
+                "BG_11_042",
+                "BG_11_044"
+            ],
+            "Supporting_Text": "TEXTS 41-42: Thinking of You as my friend, I have rashly addressed You “O Kṛṣṇa,” “O Yādava,” “O my friend,” not knowing Your glories. Please forgive whatever I may have done in madness or in love. I have dishonored You many times, jesting as we relaxed, lay on the same bed, or sat or ate together, sometimes alone and sometimes in front of many friends. O infallible one, please excuse me for all those offenses.\nTEXT 44: You are the Supreme Lord, to be worshiped by every living being. Thus I fall down to offer You my respectful obeisances and ask Your mercy. As a father tolerates the impudence of his son, a friend the impertinence of a friend, or a husband the familiarity of his wife, please tolerate the wrongs I may have done You."
+        },
+        {
+            "CPL_ID": "CPL_CH11_11",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of the Limitations of Ritualistic and Intellectual Means in Direct Divine Realization",
+            "Description": "Scriptural study, sacrifices, charity, austerity, worship, and pious activities alone are insufficient to secure direct perception of the Supreme Lord's transcendental form. Direct divine realization requires a deeper spiritual relationship than these practices independently provide.",
+            "Constituent_FGLs": [
+                "FGL_CH11_035"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_11_048",
+                "BG_11_053"
+            ],
+            "Supporting_Text": "TEXT 48: O best of the Kuru warriors, no one before you has ever seen this universal form of Mine, for neither by studying the Vedas, nor by performing sacrifices, nor by charity, nor by pious activities, nor by severe penances can I be seen in this form in the material world.\nTEXT 53: The form you are seeing with your transcendental eyes cannot be understood simply by studying the Vedas, nor by undergoing serious penances, nor by charity, nor by worship. It is not by these means that one can see Me as I am."
+        },
+        {
+            "CPL_ID": "CPL_CH11_12",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Pure Devotional Service as the Means of Divine Realization and Attainment",
+            "Description": "Undivided devotional service enables direct understanding and realization of the Supreme Lord. Such devotion requires freedom from fruitive attachment and speculative mental activity, dedication of work to the Supreme Lord, acceptance of Him as the supreme goal of life, and universal friendliness toward living beings. Through this pure devotional orientation, the devotee ultimately attains the Supreme Lord.",
+            "Constituent_FGLs": [
+                "FGL_CH11_036",
+                "FGL_CH11_037",
+                "FGL_CH11_038",
+                "FGL_CH11_039"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_11_054",
+                "BG_11_055"
+            ],
+            "Supporting_Text": "TEXT 54: My dear Arjuna, only by undivided devotional service can I be understood as I am, standing before you, and can thus be seen directly. Only in this way can you enter into the mysteries of My understanding.\nTEXT 55: My dear Arjuna, he who engages in My pure devotional service, free from the contaminations of fruitive activities and mental speculation, he who works for Me, who makes Me the supreme goal of his life, and who is friendly to every living being – he certainly comes to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH11_13",
+            "Chapter": 11,
+            "Canonical_Philosophical_Law": "Law of Transformative Divine Instruction",
+            "Description": "Receiving confidential spiritual instruction from the Supreme Lord can dispel illusion and transform the recipient's understanding of spiritual reality.",
+            "Constituent_FGLs": [
+                "FGL_CH11_001"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_11_001"
+            ],
+            "Supporting_Text": "TEXT 1: Arjuna said: By my hearing the instructions You have kindly given me about these most confidential spiritual subjects, my illusion has now been dispelled."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH11_001",
+            "CPL_ID": "CPL_CH11_13"
+        },
+        {
+            "FGL_ID": "FGL_CH11_002",
+            "CPL_ID": "CPL_CH11_01"
+        },
+        {
+            "FGL_ID": "FGL_CH11_003",
+            "CPL_ID": "CPL_CH11_01"
+        },
+        {
+            "FGL_ID": "FGL_CH11_004",
+            "CPL_ID": "CPL_CH11_05"
+        },
+        {
+            "FGL_ID": "FGL_CH11_005",
+            "CPL_ID": "CPL_CH11_01"
+        },
+        {
+            "FGL_ID": "FGL_CH11_006",
+            "CPL_ID": "CPL_CH11_01"
+        },
+        {
+            "FGL_ID": "FGL_CH11_007",
+            "CPL_ID": "CPL_CH11_05"
+        },
+        {
+            "FGL_ID": "FGL_CH11_008",
+            "CPL_ID": "CPL_CH11_04"
+        },
+        {
+            "FGL_ID": "FGL_CH11_009",
+            "CPL_ID": "CPL_CH11_04"
+        },
+        {
+            "FGL_ID": "FGL_CH11_010",
+            "CPL_ID": "CPL_CH11_01"
+        },
+        {
+            "FGL_ID": "FGL_CH11_011",
+            "CPL_ID": "CPL_CH11_06"
+        },
+        {
+            "FGL_ID": "FGL_CH11_012",
+            "CPL_ID": "CPL_CH11_01"
+        },
+        {
+            "FGL_ID": "FGL_CH11_013",
+            "CPL_ID": "CPL_CH11_02"
+        },
+        {
+            "FGL_ID": "FGL_CH11_014",
+            "CPL_ID": "CPL_CH11_04"
+        },
+        {
+            "FGL_ID": "FGL_CH11_015",
+            "CPL_ID": "CPL_CH11_02"
+        },
+        {
+            "FGL_ID": "FGL_CH11_016",
+            "CPL_ID": "CPL_CH11_02"
+        },
+        {
+            "FGL_ID": "FGL_CH11_017",
+            "CPL_ID": "CPL_CH11_03"
+        },
+        {
+            "FGL_ID": "FGL_CH11_018",
+            "CPL_ID": "CPL_CH11_03"
+        },
+        {
+            "FGL_ID": "FGL_CH11_019",
+            "CPL_ID": "CPL_CH11_06"
+        },
+        {
+            "FGL_ID": "FGL_CH11_020",
+            "CPL_ID": "CPL_CH11_06"
+        },
+        {
+            "FGL_ID": "FGL_CH11_021",
+            "CPL_ID": "CPL_CH11_07"
+        },
+        {
+            "FGL_ID": "FGL_CH11_022",
+            "CPL_ID": "CPL_CH11_07"
+        },
+        {
+            "FGL_ID": "FGL_CH11_023",
+            "CPL_ID": "CPL_CH11_07"
+        },
+        {
+            "FGL_ID": "FGL_CH11_024",
+            "CPL_ID": "CPL_CH11_08"
+        },
+        {
+            "FGL_ID": "FGL_CH11_025",
+            "CPL_ID": "CPL_CH11_08"
+        },
+        {
+            "FGL_ID": "FGL_CH11_026",
+            "CPL_ID": "CPL_CH11_08"
+        },
+        {
+            "FGL_ID": "FGL_CH11_027",
+            "CPL_ID": "CPL_CH11_09"
+        },
+        {
+            "FGL_ID": "FGL_CH11_028",
+            "CPL_ID": "CPL_CH11_02"
+        },
+        {
+            "FGL_ID": "FGL_CH11_029",
+            "CPL_ID": "CPL_CH11_02"
+        },
+        {
+            "FGL_ID": "FGL_CH11_030",
+            "CPL_ID": "CPL_CH11_02"
+        },
+        {
+            "FGL_ID": "FGL_CH11_031",
+            "CPL_ID": "CPL_CH11_10"
+        },
+        {
+            "FGL_ID": "FGL_CH11_032",
+            "CPL_ID": "CPL_CH11_10"
+        },
+        {
+            "FGL_ID": "FGL_CH11_033",
+            "CPL_ID": "CPL_CH11_06"
+        },
+        {
+            "FGL_ID": "FGL_CH11_034",
+            "CPL_ID": "CPL_CH11_05"
+        },
+        {
+            "FGL_ID": "FGL_CH11_035",
+            "CPL_ID": "CPL_CH11_11"
+        },
+        {
+            "FGL_ID": "FGL_CH11_036",
+            "CPL_ID": "CPL_CH11_12"
+        },
+        {
+            "FGL_ID": "FGL_CH11_037",
+            "CPL_ID": "CPL_CH11_12"
+        },
+        {
+            "FGL_ID": "FGL_CH11_038",
+            "CPL_ID": "CPL_CH11_12"
+        },
+        {
+            "FGL_ID": "FGL_CH11_039",
+            "CPL_ID": "CPL_CH11_12"
+        },
+        {
+            "FGL_ID": "FGL_CH11_040",
+            "CPL_ID": "CPL_CH11_06"
+        },
+        {
+            "FGL_ID": "FGL_CH11_041",
+            "CPL_ID": "CPL_CH11_04"
+        }
+    ]
+}

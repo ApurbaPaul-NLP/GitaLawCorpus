@@ -1,0 +1,1542 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 4,
+    "Statistics": {
+        "Total_FGLs": 53,
+        "Total_CPLs": 17,
+        "Total_Mappings": 53,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 3,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 53,
+        "CPL_Verse_Associations": 43,
+        "Distinct_Supporting_Verses": 41
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH04_001",
+            "Chapter": 4,
+            "Candidate_Law": "Transcendental knowledge is preserved through disciplined teacher-to-student transmission.",
+            "Condition_C": "When transcendental knowledge is communicated across successive generations",
+            "Relation_R": "An established chain of instruction transmits the knowledge from one qualified recipient to another",
+            "Effect_E": "The knowledge remains available to successive generations",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_04_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Personality of Godhead, Lord Śrī Kṛṣṇa, said: I instructed this imperishable science of yoga to the sun-god, Vivasvān, and Vivasvān instructed it to Manu, the father of mankind, and Manu in turn instructed it to Ikṣvāku.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_002",
+            "Chapter": 4,
+            "Candidate_Law": "The interruption of a knowledge-transmission lineage can cause the original teaching to become obscured or lost.",
+            "Condition_C": "When the succession through which a philosophical science is transmitted is broken",
+            "Relation_R": "The continuity of instruction is disrupted",
+            "Effect_E": "The original science may cease to be understood in its authentic form",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_04_002"
+            ],
+            "Supporting_Text": "TEXT 2: This supreme science was thus received through the chain of disciplic succession, and the saintly kings understood it in that way. But in course of time the succession was broken, and therefore the science as it is appears to be lost.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_003",
+            "Chapter": 4,
+            "Candidate_Law": "Understanding transcendental knowledge requires an appropriate relationship of devotion and trust with the teacher.",
+            "Condition_C": "When transcendental knowledge is communicated to a recipient who is both a devotee and a friend",
+            "Relation_R": "The recipient's devotional and personal relationship with the teacher enables receptivity to its transcendental mystery",
+            "Effect_E": "Transcendental knowledge becomes accessible to that recipient",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_04_003"
+            ],
+            "Supporting_Text": "TEXT 3: That very ancient science of the relationship with the Supreme is today told by Me to you because you are My devotee as well as My friend and can therefore understand the transcendental mystery of this science.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_004",
+            "Chapter": 4,
+            "Candidate_Law": "The Supreme Lord possesses remembrance of past births beyond the memory of ordinary embodied beings.",
+            "Condition_C": "When the Lord and an ordinary embodied being are considered across their many births",
+            "Relation_R": "The Lord retains awareness of those births, whereas the ordinary being does not",
+            "Effect_E": "Divine remembrance is distinguished from the limited memory of embodied beings",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_04_005"
+            ],
+            "Supporting_Text": "TEXT 5: The Personality of Godhead said: Many, many births both you and I have passed. I can remember all of them, but you cannot, O subduer of the enemy!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_005",
+            "Chapter": 4,
+            "Candidate_Law": "The Supreme Lord remains unborn and imperishable while appearing in the world in transcendental form.",
+            "Condition_C": "Although the Lord is unborn, possesses an imperishable transcendental body, and governs living entities",
+            "Relation_R": "His appearance does not arise from ordinary birth or bodily deterioration",
+            "Effect_E": "He manifests in His original transcendental form across successive millennia",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_04_006"
+            ],
+            "Supporting_Text": "TEXT 6: Although I am unborn and My transcendental body never deteriorates, and although I am the Lord of all living entities, I still appear in every millennium in My original transcendental form.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_006",
+            "Chapter": 4,
+            "Candidate_Law": "The decline of religious practice and the rise of irreligion occasion the Lord's descent.",
+            "Condition_C": "Whenever religious practice declines and irreligion becomes predominant",
+            "Relation_R": "The Lord manifests Himself in response to the deterioration of dharma",
+            "Effect_E": "The Lord descends into the world",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_04_007"
+            ],
+            "Supporting_Text": "TEXT 7: Whenever and wherever there is a decline in religious practice, O descendant of Bharata, and a predominant rise of irreligion – at that time I descend Myself.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_007",
+            "Chapter": 4,
+            "Candidate_Law": "The Lord's descent serves the protection of the pious, the destruction of miscreants, and the restoration of dharma.",
+            "Condition_C": "When the Lord manifests Himself in the world",
+            "Relation_R": "His intervention protects the pious, opposes miscreants, and reestablishes religious principles",
+            "Effect_E": "Dharma is restored through divine intervention",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_04_008"
+            ],
+            "Supporting_Text": "TEXT 8: To deliver the pious and to annihilate the miscreants, as well as to reestablish the principles of religion, I Myself appear, millennium after millennium.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_008",
+            "Chapter": 4,
+            "Candidate_Law": "Knowledge of the transcendental nature of the Lord's appearance and activities leads beyond rebirth.",
+            "Condition_C": "When a person truly understands the transcendental nature of the Lord's appearance and activities",
+            "Relation_R": "Such knowledge transforms the person's spiritual destination",
+            "Effect_E": "Upon leaving the body, the person does not take birth again in the material world and attains the Lord's eternal abode",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_04_009"
+            ],
+            "Supporting_Text": "TEXT 9: One who knows the transcendental nature of My appearance and activities does not, upon leaving the body, take his birth again in this material world, but attains My eternal abode, O Arjuna.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_009",
+            "Chapter": 4,
+            "Candidate_Law": "Freedom from attachment, fear, and anger supports purification through absorption in the Lord.",
+            "Condition_C": "When a person becomes free from attachment, fear, and anger and takes refuge in the Lord",
+            "Relation_R": "Absorption in the Lord and knowledge of Him purify the person's consciousness",
+            "Effect_E": "The person becomes purified and attains transcendental love for the Lord",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_04_010"
+            ],
+            "Supporting_Text": "TEXT 10: Being freed from attachment, fear and anger, being fully absorbed in Me and taking refuge in Me, many, many persons in the past became purified by knowledge of Me – and thus they all attained transcendental love for Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_010",
+            "Chapter": 4,
+            "Candidate_Law": "The Lord responds to living beings according to the manner in which they surrender to Him.",
+            "Condition_C": "When living beings surrender to the Lord",
+            "Relation_R": "The Lord reciprocates in accordance with their respective forms of surrender",
+            "Effect_E": "Each person receives a response corresponding to their approach to Him",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_04_011"
+            ],
+            "Supporting_Text": "TEXT 11: As all surrender unto Me, I reward them accordingly. Everyone follows My path in all respects, O son of Pṛthā.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_011",
+            "Chapter": 4,
+            "Candidate_Law": "Desire for material success motivates people to worship demigods for rapid worldly results.",
+            "Condition_C": "When people seek success in fruitive activities",
+            "Relation_R": "They turn to the worship of demigods to obtain the desired results",
+            "Effect_E": "They may obtain the fruits of their activities quickly in the material world",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_04_012"
+            ],
+            "Supporting_Text": "TEXT 12: Men in this world desire success in fruitive activities, and therefore they worship the demigods. Quickly, of course, men get results from fruitive work in this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_012",
+            "Chapter": 4,
+            "Candidate_Law": "The fourfold social division is associated with the modes of material nature and corresponding work.",
+            "Condition_C": "When human society is considered in relation to the three modes of material nature and the work associated with them",
+            "Relation_R": "Social divisions are constituted according to these qualities and forms of work",
+            "Effect_E": "The four divisions of human society arise from this arrangement",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_04_013"
+            ],
+            "Supporting_Text": "TEXT 13: According to the three modes of material nature and the work associated with them, the four divisions of human society are created by Me. And although I am the creator of this system, you should know that I am yet the nondoer, being unchangeable.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_013",
+            "Chapter": 4,
+            "Candidate_Law": "The Lord's role as creator of the social system does not make Him an ordinary doer within it.",
+            "Condition_C": "Although the Lord is the creator of the fourfold social arrangement",
+            "Relation_R": "His unchangeable nature distinguishes divine creation from ordinary action bound by material agency",
+            "Effect_E": "The Lord remains the nondoer",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_04_013"
+            ],
+            "Supporting_Text": "TEXT 13: According to the three modes of material nature and the work associated with them, the four divisions of human society are created by Me. And although I am the creator of this system, you should know that I am yet the nondoer, being unchangeable.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_014",
+            "Chapter": 4,
+            "Candidate_Law": "Action does not bind the Lord because He is unaffected by work and does not desire its fruits.",
+            "Condition_C": "When the Lord acts without being affected by work or aspiring for its results",
+            "Relation_R": "The absence of attachment to the fruits prevents action from producing binding consequences for Him",
+            "Effect_E": "The Lord remains unaffected by work",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_04_014"
+            ],
+            "Supporting_Text": "TEXT 14: There is no work that affects Me; nor do I aspire for the fruits of action. One who understands this truth about Me also does not become entangled in the fruitive reactions of work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_015",
+            "Chapter": 4,
+            "Candidate_Law": "Understanding the Lord's freedom from the binding effects of action enables a person to avoid entanglement in fruitive work.",
+            "Condition_C": "When a person understands that the Lord is unaffected by work and does not desire its fruits",
+            "Relation_R": "This understanding provides the basis for acting without attachment to fruitive consequences",
+            "Effect_E": "The person does not become entangled in the reactions of work",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_04_014"
+            ],
+            "Supporting_Text": "TEXT 14: There is no work that affects Me; nor do I aspire for the fruits of action. One who understands this truth about Me also does not become entangled in the fruitive reactions of work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_016",
+            "Chapter": 4,
+            "Candidate_Law": "Following the example of liberated predecessors supports the performance of duty with transcendental understanding.",
+            "Condition_C": "When a person is required to perform duty and has the example of liberated souls who understood the Lord's transcendental nature",
+            "Relation_R": "Imitating their informed mode of action provides a model for duty",
+            "Effect_E": "One is guided to perform one's duty in accordance with that understanding",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_04_015"
+            ],
+            "Supporting_Text": "TEXT 15: All the liberated souls in ancient times acted with this understanding of My transcendental nature. Therefore you should perform your duty, following in their footsteps.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_017",
+            "Chapter": 4,
+            "Candidate_Law": "Discerning action, forbidden action, and inaction requires careful philosophical understanding.",
+            "Condition_C": "When a person attempts to determine what constitutes action, forbidden action, and inaction",
+            "Relation_R": "The intricacy of these categories makes superficial judgment insufficient",
+            "Effect_E": "Proper knowledge of their distinctions becomes necessary",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_04_016"
+            ],
+            "Supporting_Text": "TEXT 16: Even the intelligent are bewildered in determining what is action and what is inaction. Now I shall explain to you what action is, knowing which you shall be liberated from all misfortune.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_018",
+            "Chapter": 4,
+            "Candidate_Law": "Knowledge of the distinctions among action, forbidden action, and inaction is necessary for liberation from misfortune.",
+            "Condition_C": "When a person seeks freedom from misfortune",
+            "Relation_R": "The person must properly understand action, forbidden action, and inaction",
+            "Effect_E": "Such understanding provides a path toward liberation from misfortune",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_04_017"
+            ],
+            "Supporting_Text": "TEXT 17: The intricacies of action are very hard to understand. Therefore one should know properly what action is, what forbidden action is and what inaction is.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_019",
+            "Chapter": 4,
+            "Candidate_Law": "True intelligence recognizes the distinction between outward activity and spiritual inaction.",
+            "Condition_C": "When a person correctly perceives action in inaction and inaction in action",
+            "Relation_R": "The person understands activity beyond its merely external appearance",
+            "Effect_E": "Such a person is regarded as intelligent and situated in the transcendental position even while acting",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_04_018"
+            ],
+            "Supporting_Text": "TEXT 18: One who sees inaction in action and action in inaction is intelligent among men, and he is in the transcendental position, although engaged in all sorts of activities.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_020",
+            "Chapter": 4,
+            "Candidate_Law": "Work performed without desire for sense gratification is a mark of knowledge.",
+            "Condition_C": "When a person's endeavours are devoid of the desire for sense gratification",
+            "Relation_R": "The absence of self-centred sensual motivation characterizes action informed by knowledge",
+            "Effect_E": "The person is recognized by sages as a worker whose reactions have been burned by perfect knowledge",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_04_019"
+            ],
+            "Supporting_Text": "TEXT 19: One is understood to be in full knowledge whose every endeavor is devoid of desire for sense gratification. He is said by sages to be a worker for whom the reactions of work have been burned up by the fire of perfect knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_021",
+            "Chapter": 4,
+            "Candidate_Law": "Renunciation of attachment to results enables action without fruitive bondage.",
+            "Condition_C": "When a person performs activities while abandoning attachment to their results",
+            "Relation_R": "Detachment from the fruits prevents activity from becoming fruit-seeking action",
+            "Effect_E": "The person remains satisfied and independent while undertaking work without fruitive action",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_04_020"
+            ],
+            "Supporting_Text": "TEXT 20: Abandoning all attachment to the results of his activities, ever satisfied and independent, he performs no fruitive action, although engaged in all kinds of undertakings.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_022",
+            "Chapter": 4,
+            "Candidate_Law": "Control of mind and intelligence supports action without possessiveness or sinful reaction.",
+            "Condition_C": "When a person controls the mind and intelligence, relinquishes proprietorship, and acts for life's basic necessities",
+            "Relation_R": "Self-control and freedom from possessiveness restrict the motives that generate binding action",
+            "Effect_E": "The person can work without becoming affected by sinful reactions",
+            "Relation_Nature": "Causal",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_04_021"
+            ],
+            "Supporting_Text": "TEXT 21: Such a man of understanding acts with mind and intelligence perfectly controlled, gives up all sense of proprietorship over his possessions and acts only for the bare necessities of life. Thus working, he is not affected by sinful reactions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_023",
+            "Chapter": 4,
+            "Candidate_Law": "Equanimity toward success and failure prevents action from producing entanglement.",
+            "Condition_C": "When a person is satisfied with naturally obtained gains, free from duality and envy, and steady in success and failure",
+            "Relation_R": "Equanimity and non-envy prevent external outcomes from controlling the person's inner state",
+            "Effect_E": "The person remains unentangled while performing actions",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_04_022"
+            ],
+            "Supporting_Text": "TEXT 22: He who is satisfied with gain which comes of its own accord, who is free from duality and does not envy, who is steady in both success and failure, is never entangled, although performing actions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_024",
+            "Chapter": 4,
+            "Candidate_Law": "Work performed without attachment to material modes and with transcendental knowledge is absorbed into transcendence.",
+            "Condition_C": "When a person is unattached to the modes of material nature and established in transcendental knowledge",
+            "Relation_R": "Such knowledge and non-attachment transform the spiritual character of the person's work",
+            "Effect_E": "The person's work merges entirely into transcendence",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_04_023"
+            ],
+            "Supporting_Text": "TEXT 23: The work of a man who is unattached to the modes of material nature and who is fully situated in transcendental knowledge merges entirely into transcendence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_025",
+            "Chapter": 4,
+            "Candidate_Law": "Complete absorption in Krishna consciousness directs spiritual activity toward the spiritual kingdom.",
+            "Condition_C": "When a person is fully absorbed in Krishna consciousness and contributes fully to spiritual activities",
+            "Relation_R": "The spiritual nature of the offering and the act of offering makes the activity wholly spiritual",
+            "Effect_E": "The person attains the spiritual kingdom",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_04_024"
+            ],
+            "Supporting_Text": "TEXT 24: A person who is fully absorbed in Kṛṣṇa consciousness is sure to attain the spiritual kingdom because of his full contribution to spiritual activities, in which the consummation is absolute and that which is offered is of the same spiritual nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_026",
+            "Chapter": 4,
+            "Candidate_Law": "Sacrificial worship may be directed toward demigods or offered into the fire of Supreme Brahman.",
+            "Condition_C": "When practitioners undertake sacrificial worship",
+            "Relation_R": "Different spiritual orientations determine the object or focus of the sacrifice",
+            "Effect_E": "Some worship demigods, while others offer sacrifice in the fire of Supreme Brahman",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_04_025"
+            ],
+            "Supporting_Text": "TEXT 25: Some yogīs perfectly worship the demigods by offering different sacrifices to them, and some offer sacrifices in the fire of the Supreme Brahman.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_027",
+            "Chapter": 4,
+            "Candidate_Law": "Sense discipline can be practiced by offering the processes of hearing and the senses into mental control.",
+            "Condition_C": "When practitioners follow the discipline of unadulterated celibacy and mental restraint",
+            "Relation_R": "The sensory processes are restrained through the discipline of the mind",
+            "Effect_E": "Hearing and the senses become objects of sacrifice within mental control",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_04_026"
+            ],
+            "Supporting_Text": "TEXT 26: Some [the unadulterated brahmacārīs] sacrifice the hearing process and the senses in the fire of mental control, and others [the regulated householders] sacrifice the objects of the senses in the fire of the senses.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_028",
+            "Chapter": 4,
+            "Candidate_Law": "Sense objects can be renounced through disciplined regulation of the senses.",
+            "Condition_C": "When regulated householders undertake sensory discipline",
+            "Relation_R": "The objects of the senses are relinquished through the controlled functioning of the senses",
+            "Effect_E": "Sense objects become offerings in the fire of the senses",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_04_026"
+            ],
+            "Supporting_Text": "TEXT 26: Some [the unadulterated brahmacārīs] sacrifice the hearing process and the senses in the fire of mental control, and others [the regulated householders] sacrifice the objects of the senses in the fire of the senses.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_029",
+            "Chapter": 4,
+            "Candidate_Law": "Control of the mind and senses can transform sensory and vital functions into instruments of self-realization.",
+            "Condition_C": "When practitioners seek self-realization through control of the mind and senses",
+            "Relation_R": "They offer the functions of the senses and life breath into the controlled mind",
+            "Effect_E": "The mind becomes the disciplined focus of these functions in the practice of self-realization",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_04_027"
+            ],
+            "Supporting_Text": "TEXT 27: Others, who are interested in achieving self-realization through control of the mind and senses, offer the functions of all the senses, and of the life breath, as oblations into the fire of the controlled mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_030",
+            "Chapter": 4,
+            "Candidate_Law": "Renunciation of possessions, austerity, mystic yoga, and Vedic study are distinct disciplines for advancing transcendental knowledge.",
+            "Condition_C": "When practitioners undertake strict vows and pursue spiritual advancement",
+            "Relation_R": "Sacrifice of possessions, austerity, eightfold mystic yoga, and Vedic study function as different disciplines of spiritual cultivation",
+            "Effect_E": "Practitioners become enlightened and advance in transcendental knowledge",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_04_028"
+            ],
+            "Supporting_Text": "TEXT 28: Having accepted strict vows, some become enlightened by sacrificing their possessions, and others by performing severe austerities, by practicing the yoga of eightfold mysticism, or by studying the Vedas to advance in transcendental knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_031",
+            "Chapter": 4,
+            "Candidate_Law": "Regulation of incoming and outgoing breath can be used as a discipline for attaining trance.",
+            "Condition_C": "When practitioners follow breath restraint as a means of remaining in trance",
+            "Relation_R": "They regulate the movement of incoming and outgoing breath by offering one into the other",
+            "Effect_E": "They ultimately remain in trance by stopping the breathing process",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_04_029"
+            ],
+            "Supporting_Text": "TEXT 29: Still others, who are inclined to the process of breath restraint to remain in trance, practice by offering the movement of the outgoing breath into the incoming, and the incoming breath into the outgoing, and thus at last remain in trance, stopping all breathing. Others, curtailing the eating process, offer the outgoing breath into itself as a sacrifice.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_032",
+            "Chapter": 4,
+            "Candidate_Law": "Regulation of eating can form part of sacrificial discipline involving the life breath.",
+            "Condition_C": "When practitioners curtail the process of eating",
+            "Relation_R": "The regulation of food intake is incorporated into the discipline of offering the outgoing breath",
+            "Effect_E": "Restrained eating becomes part of their sacrificial practice",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_04_029"
+            ],
+            "Supporting_Text": "TEXT 29: Still others, who are inclined to the process of breath restraint to remain in trance, practice by offering the movement of the outgoing breath into the incoming, and the incoming breath into the outgoing, and thus at last remain in trance, stopping all breathing. Others, curtailing the eating process, offer the outgoing breath into itself as a sacrifice.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_033",
+            "Chapter": 4,
+            "Candidate_Law": "Knowledge of the meaning of sacrifice enables practitioners to become purified of sinful reactions.",
+            "Condition_C": "When practitioners understand the meaning of sacrifice and perform the different forms of sacrifice",
+            "Relation_R": "Sacrificial discipline purifies those who undertake it",
+            "Effect_E": "They become cleansed of sinful reactions",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_04_030"
+            ],
+            "Supporting_Text": "TEXT 30: All these performers who know the meaning of sacrifice become cleansed of sinful reactions, and, having tasted the nectar of the results of sacrifices, they advance toward the supreme eternal atmosphere.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_034",
+            "Chapter": 4,
+            "Candidate_Law": "The results of sacrifice can provide spiritual nourishment and support progress toward the supreme eternal state.",
+            "Condition_C": "When practitioners perform sacrifice and experience its resulting benefits",
+            "Relation_R": "The fruits of sacrifice are described as nectar that supports spiritual advancement",
+            "Effect_E": "They advance toward the supreme eternal atmosphere",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_04_030"
+            ],
+            "Supporting_Text": "TEXT 30: All these performers who know the meaning of sacrifice become cleansed of sinful reactions, and, having tasted the nectar of the results of sacrifices, they advance toward the supreme eternal atmosphere.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_035",
+            "Chapter": 4,
+            "Candidate_Law": "A life without sacrifice cannot provide genuine happiness in this world.",
+            "Condition_C": "When a person attempts to live without sacrifice",
+            "Relation_R": "The absence of sacrificial participation is incompatible with a happy life",
+            "Effect_E": "That person cannot live happily on this planet in this life",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 31",
+            "Supporting_Verse_IDs": [
+                "BG_04_031"
+            ],
+            "Supporting_Text": "TEXT 31: O best of the Kuru dynasty, without sacrifice one can never live happily on this planet or in this life: what then of the next?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_036",
+            "Chapter": 4,
+            "Candidate_Law": "Sacrificial practices are grounded in different forms of work and are sanctioned by Vedic teaching.",
+            "Condition_C": "When the different types of sacrifice are considered in relation to Vedic teaching and work",
+            "Relation_R": "Their diversity is explained through the different forms of work from which they arise",
+            "Effect_E": "They are recognized as Veda-approved forms of sacrifice",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_04_032"
+            ],
+            "Supporting_Text": "TEXT 32: All these different types of sacrifice are approved by the Vedas, and all of them are born of different types of work. Knowing them as such, you will become liberated.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_037",
+            "Chapter": 4,
+            "Candidate_Law": "Understanding the work-based origin of different sacrifices contributes to liberation.",
+            "Condition_C": "When a person understands that different sacrifices arise from different types of work",
+            "Relation_R": "Knowledge of their underlying basis provides insight into the nature of sacrificial action",
+            "Effect_E": "The person becomes capable of liberation",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_04_032"
+            ],
+            "Supporting_Text": "TEXT 32: All these different types of sacrifice are approved by the Vedas, and all of them are born of different types of work. Knowing them as such, you will become liberated.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_038",
+            "Chapter": 4,
+            "Candidate_Law": "Sacrifice performed in knowledge is superior to sacrifice consisting merely of material possessions.",
+            "Condition_C": "When sacrificial practices are compared according to their spiritual significance",
+            "Relation_R": "Knowledge gives sacrifice a higher significance than the mere offering of material possessions",
+            "Effect_E": "Sacrifice performed in knowledge is considered superior",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_04_033"
+            ],
+            "Supporting_Text": "TEXT 33: O chastiser of the enemy, the sacrifice performed in knowledge is better than the mere sacrifice of material possessions. After all, O son of Pṛthā, all sacrifices of work culminate in transcendental knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_039",
+            "Chapter": 4,
+            "Candidate_Law": "All forms of action-based sacrifice culminate in transcendental knowledge.",
+            "Condition_C": "When different forms of sacrifice through work are pursued",
+            "Relation_R": "Their ultimate spiritual culmination is the attainment of transcendental knowledge",
+            "Effect_E": "Transcendental knowledge becomes the culmination of sacrificial action",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_04_033"
+            ],
+            "Supporting_Text": "TEXT 33: O chastiser of the enemy, the sacrifice performed in knowledge is better than the mere sacrifice of material possessions. After all, O son of Pṛthā, all sacrifices of work culminate in transcendental knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_040",
+            "Chapter": 4,
+            "Candidate_Law": "Approaching a spiritual master with submissive inquiry and service is a means of acquiring truth.",
+            "Condition_C": "When a seeker approaches a spiritual master with submissiveness, inquiry, and service",
+            "Relation_R": "The relationship of respectful learning enables access to the knowledge of one who has realized the truth",
+            "Effect_E": "The seeker can receive genuine knowledge from self-realized souls",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_04_034"
+            ],
+            "Supporting_Text": "TEXT 34: Just try to learn the truth by approaching a spiritual master. Inquire from him submissively and render service unto him. The self-realized souls can impart knowledge unto you because they have seen the truth.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_041",
+            "Chapter": 4,
+            "Candidate_Law": "Knowledge received from a self-realized soul dispels illusion.",
+            "Condition_C": "When a person obtains real knowledge from a self-realized soul",
+            "Relation_R": "Realized knowledge corrects the mistaken understanding that constitutes illusion",
+            "Effect_E": "The person does not fall again into that illusion",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_04_035"
+            ],
+            "Supporting_Text": "TEXT 35: Having obtained real knowledge from a self-realized soul, you will never fall again into such illusion, for by this knowledge you will see that all living beings are but part of the Supreme, or, in other words, that they are Mine.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_042",
+            "Chapter": 4,
+            "Candidate_Law": "Knowledge of the Supreme reveals the spiritual relationship of all living beings with Him.",
+            "Condition_C": "When a person obtains real transcendental knowledge",
+            "Relation_R": "The knowledge reveals that all living beings are parts of the Supreme and belong to Him",
+            "Effect_E": "The person understands the spiritual relationship between all beings and the Supreme",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_04_035"
+            ],
+            "Supporting_Text": "TEXT 35: Having obtained real knowledge from a self-realized soul, you will never fall again into such illusion, for by this knowledge you will see that all living beings are but part of the Supreme, or, in other words, that they are Mine.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_043",
+            "Chapter": 4,
+            "Candidate_Law": "Transcendental knowledge enables even a deeply sinful person to cross the ocean of misery.",
+            "Condition_C": "When even a person regarded as the most sinful becomes situated in transcendental knowledge",
+            "Relation_R": "Knowledge functions as a means of crossing beyond material suffering",
+            "Effect_E": "The person can cross the ocean of miseries",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 36",
+            "Supporting_Verse_IDs": [
+                "BG_04_036"
+            ],
+            "Supporting_Text": "TEXT 36: Even if you are considered to be the most sinful of all sinners, when you are situated in the boat of transcendental knowledge you will be able to cross over the ocean of miseries.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_044",
+            "Chapter": 4,
+            "Candidate_Law": "Transcendental knowledge destroys the reactions of material activities as fire destroys fuel.",
+            "Condition_C": "When a person becomes established in the fire of transcendental knowledge",
+            "Relation_R": "Knowledge burns the reactions generated by material activities",
+            "Effect_E": "The reactions of material activities are reduced to ashes",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 37",
+            "Supporting_Verse_IDs": [
+                "BG_04_037"
+            ],
+            "Supporting_Text": "TEXT 37: As a blazing fire turns firewood to ashes, O Arjuna, so does the fire of knowledge burn to ashes all reactions to material activities.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_045",
+            "Chapter": 4,
+            "Candidate_Law": "Transcendental knowledge is the highest form of purity and the mature fruit of mysticism.",
+            "Condition_C": "When knowledge is considered in relation to spiritual purity and the culmination of mystic practice",
+            "Relation_R": "Transcendental knowledge represents the most sublime and purified state of understanding",
+            "Effect_E": "It is recognized as the mature fruit of mysticism",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_04_038"
+            ],
+            "Supporting_Text": "TEXT 38: In this world, there is nothing so sublime and pure as transcendental knowledge. Such knowledge is the mature fruit of all mysticism. And one who has become accomplished in the practice of devotional service enjoys this knowledge within himself in due course of time.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_046",
+            "Chapter": 4,
+            "Candidate_Law": "Devotional service enables the practitioner to experience transcendental knowledge within the self in due course of time.",
+            "Condition_C": "When a person becomes accomplished in the practice of devotional service",
+            "Relation_R": "Devotional accomplishment brings the mature knowledge of mysticism into the practitioner's own experience",
+            "Effect_E": "The person enjoys transcendental knowledge within himself in due course of time",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_04_038"
+            ],
+            "Supporting_Text": "TEXT 38: In this world, there is nothing so sublime and pure as transcendental knowledge. Such knowledge is the mature fruit of all mysticism. And one who has become accomplished in the practice of devotional service enjoys this knowledge within himself in due course of time.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_047",
+            "Chapter": 4,
+            "Candidate_Law": "Faith, dedication to transcendental knowledge, and sensory restraint make a person eligible for spiritual knowledge.",
+            "Condition_C": "When a person is faithful, dedicated to transcendental knowledge, and able to subdue the senses",
+            "Relation_R": "These qualities establish the person's eligibility for such knowledge",
+            "Effect_E": "The person becomes qualified to attain transcendental knowledge",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 39",
+            "Supporting_Verse_IDs": [
+                "BG_04_039"
+            ],
+            "Supporting_Text": "TEXT 39: A faithful man who is dedicated to transcendental knowledge and who subdues his senses is eligible to achieve such knowledge, and having achieved it he quickly attains the supreme spiritual peace.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_048",
+            "Chapter": 4,
+            "Candidate_Law": "Attainment of transcendental knowledge leads the qualified seeker toward supreme spiritual peace.",
+            "Condition_C": "When a qualified seeker attains transcendental knowledge",
+            "Relation_R": "Knowledge produces a spiritual transformation that culminates in peace",
+            "Effect_E": "The seeker quickly attains supreme spiritual peace",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 39",
+            "Supporting_Verse_IDs": [
+                "BG_04_039"
+            ],
+            "Supporting_Text": "TEXT 39: A faithful man who is dedicated to transcendental knowledge and who subdues his senses is eligible to achieve such knowledge, and having achieved it he quickly attains the supreme spiritual peace.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_049",
+            "Chapter": 4,
+            "Candidate_Law": "Ignorance and faithlessness obstruct the attainment of God consciousness.",
+            "Condition_C": "When a person is ignorant and faithless and doubts revealed scriptures",
+            "Relation_R": "Such doubt and lack of faith obstruct spiritual realization",
+            "Effect_E": "The person does not attain God consciousness",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_04_040"
+            ],
+            "Supporting_Text": "TEXT 40: But ignorant and faithless persons who doubt the revealed scriptures do not attain God consciousness; they fall down. For the doubting soul there is happiness neither in this world nor in the next.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_050",
+            "Chapter": 4,
+            "Candidate_Law": "The doubting soul lacks happiness in both the present and the next world.",
+            "Condition_C": "When a person remains governed by doubt",
+            "Relation_R": "The person's unresolved doubt prevents the attainment of happiness in either sphere",
+            "Effect_E": "There is no happiness for that person in this world or the next",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_04_040"
+            ],
+            "Supporting_Text": "TEXT 40: But ignorant and faithless persons who doubt the revealed scriptures do not attain God consciousness; they fall down. For the doubting soul there is happiness neither in this world nor in the next.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_051",
+            "Chapter": 4,
+            "Candidate_Law": "Devotional action performed without attachment to its fruits does not bind the self.",
+            "Condition_C": "When a person acts in devotional service while renouncing the fruits of action",
+            "Relation_R": "Devotional action without fruitive attachment avoids binding reactions",
+            "Effect_E": "The person is not bound by the reactions of work",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 41",
+            "Supporting_Verse_IDs": [
+                "BG_04_041"
+            ],
+            "Supporting_Text": "TEXT 41: One who acts in devotional service, renouncing the fruits of his actions, and whose doubts have been destroyed by transcendental knowledge, is situated factually in the self. Thus he is not bound by the reactions of work, O conqueror of riches.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_052",
+            "Chapter": 4,
+            "Candidate_Law": "Transcendental knowledge destroys doubts arising from ignorance.",
+            "Condition_C": "When doubts arise in a person's heart because of ignorance",
+            "Relation_R": "The weapon-like power of knowledge removes the basis of those doubts",
+            "Effect_E": "The person's doubts are destroyed",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_04_042"
+            ],
+            "Supporting_Text": "TEXT 42: Therefore the doubts which have arisen in your heart out of ignorance should be slashed by the weapon of knowledge. Armed with yoga, O Bhārata, stand and fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH04_053",
+            "Chapter": 4,
+            "Candidate_Law": "Knowledge combined with yoga should lead the seeker to decisive performance of duty.",
+            "Condition_C": "When a person has been instructed to remove ignorance-born doubts through knowledge and is equipped with yoga",
+            "Relation_R": "Knowledge and yoga provide the basis for decisive action",
+            "Effect_E": "The seeker is instructed to stand and perform the duty of fighting",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_04_042"
+            ],
+            "Supporting_Text": "TEXT 42: Therefore the doubts which have arisen in your heart out of ignorance should be slashed by the weapon of knowledge. Armed with yoga, O Bhārata, stand and fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH04_17"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH04_01",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of the Transmission and Preservation of Transcendental Knowledge",
+            "Description": "Transcendental knowledge is preserved through a continuous lineage of instruction and is vulnerable to loss when that succession is interrupted. Its effective reception also depends on a suitable relationship of devotion and trust between teacher and recipient.",
+            "Constituent_FGLs": [
+                "FGL_CH04_001",
+                "FGL_CH04_002",
+                "FGL_CH04_003"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_04_001",
+                "BG_04_002",
+                "BG_04_003"
+            ],
+            "Supporting_Text": "TEXT 1: The Personality of Godhead, Lord Śrī Kṛṣṇa, said: I instructed this imperishable science of yoga to the sun-god, Vivasvān, and Vivasvān instructed it to Manu, the father of mankind, and Manu in turn instructed it to Ikṣvāku.\nTEXT 2: This supreme science was thus received through the chain of disciplic succession, and the saintly kings understood it in that way. But in course of time the succession was broken, and therefore the science as it is appears to be lost.\nTEXT 3: That very ancient science of the relationship with the Supreme is today told by Me to you because you are My devotee as well as My friend and can therefore understand the transcendental mystery of this science."
+        },
+        {
+            "CPL_ID": "CPL_CH04_02",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of the Transcendental Nature of the Supreme Lord",
+            "Description": "The Supreme Lord is unborn and imperishable, possesses awareness beyond the limitations of ordinary embodied beings, and manifests in a transcendental form rather than through ordinary material birth.",
+            "Constituent_FGLs": [
+                "FGL_CH04_004",
+                "FGL_CH04_005"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_04_005",
+                "BG_04_006"
+            ],
+            "Supporting_Text": "TEXT 5: The Personality of Godhead said: Many, many births both you and I have passed. I can remember all of them, but you cannot, O subduer of the enemy!\nTEXT 6: Although I am unborn and My transcendental body never deteriorates, and although I am the Lord of all living entities, I still appear in every millennium in My original transcendental form."
+        },
+        {
+            "CPL_ID": "CPL_CH04_03",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Divine Intervention for the Restoration of Dharma",
+            "Description": "The Lord manifests when religious practice declines and irreligion rises. His descent serves the protection of the pious, the destruction of miscreants, and the restoration of religious principles.",
+            "Constituent_FGLs": [
+                "FGL_CH04_006",
+                "FGL_CH04_007"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_04_007",
+                "BG_04_008"
+            ],
+            "Supporting_Text": "TEXT 7: Whenever and wherever there is a decline in religious practice, O descendant of Bharata, and a predominant rise of irreligion – at that time I descend Myself.\nTEXT 8: To deliver the pious and to annihilate the miscreants, as well as to reestablish the principles of religion, I Myself appear, millennium after millennium."
+        },
+        {
+            "CPL_ID": "CPL_CH04_04",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Liberation through Knowledge and Refuge in the Supreme",
+            "Description": "Understanding the transcendental nature of the Lord, taking refuge in Him, and becoming free from attachment, fear, and anger purify consciousness and lead toward transcendental love and liberation from rebirth.",
+            "Constituent_FGLs": [
+                "FGL_CH04_008",
+                "FGL_CH04_009"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_04_009",
+                "BG_04_010"
+            ],
+            "Supporting_Text": "TEXT 9: One who knows the transcendental nature of My appearance and activities does not, upon leaving the body, take his birth again in this material world, but attains My eternal abode, O Arjuna.\nTEXT 10: Being freed from attachment, fear and anger, being fully absorbed in Me and taking refuge in Me, many, many persons in the past became purified by knowledge of Me – and thus they all attained transcendental love for Me."
+        },
+        {
+            "CPL_ID": "CPL_CH04_05",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Divine Reciprocity according to Surrender",
+            "Description": "The Lord responds to living beings according to the manner in which they surrender to Him.",
+            "Constituent_FGLs": [
+                "FGL_CH04_010"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_04_011"
+            ],
+            "Supporting_Text": "TEXT 11: As all surrender unto Me, I reward them accordingly. Everyone follows My path in all respects, O son of Pṛthā."
+        },
+        {
+            "CPL_ID": "CPL_CH04_06",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Desire-Driven Material Worship",
+            "Description": "Those who seek material success through fruitive activities may worship demigods and obtain comparatively rapid worldly results.",
+            "Constituent_FGLs": [
+                "FGL_CH04_011"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_04_012"
+            ],
+            "Supporting_Text": "TEXT 12: Men in this world desire success in fruitive activities, and therefore they worship the demigods. Quickly, of course, men get results from fruitive work in this world."
+        },
+        {
+            "CPL_ID": "CPL_CH04_07",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of the Work-Based Social Order and Divine Non-Doership",
+            "Description": "The fourfold social arrangement is associated with the modes of material nature and corresponding work. Although the Lord is its creator, His unchangeable nature means that He remains distinct from ordinary action and its binding effects.",
+            "Constituent_FGLs": [
+                "FGL_CH04_012",
+                "FGL_CH04_013"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_04_013"
+            ],
+            "Supporting_Text": "TEXT 13: According to the three modes of material nature and the work associated with them, the four divisions of human society are created by Me. And although I am the creator of this system, you should know that I am yet the nondoer, being unchangeable."
+        },
+        {
+            "CPL_ID": "CPL_CH04_08",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Transcendental Understanding and Duty",
+            "Description": "Understanding the Lord's freedom from the binding effects of action provides a model for non-entangling work. A person should perform duty with the understanding exemplified by liberated predecessors.",
+            "Constituent_FGLs": [
+                "FGL_CH04_014",
+                "FGL_CH04_015",
+                "FGL_CH04_016"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_04_014",
+                "BG_04_015"
+            ],
+            "Supporting_Text": "TEXT 14: There is no work that affects Me; nor do I aspire for the fruits of action. One who understands this truth about Me also does not become entangled in the fruitive reactions of work.\nTEXT 15: All the liberated souls in ancient times acted with this understanding of My transcendental nature. Therefore you should perform your duty, following in their footsteps."
+        },
+        {
+            "CPL_ID": "CPL_CH04_09",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Discriminative Knowledge of Action and Inaction",
+            "Description": "Because action, forbidden action, and inaction are difficult to distinguish, proper understanding is necessary. True intelligence recognizes the spiritual significance of action beyond its outward appearance.",
+            "Constituent_FGLs": [
+                "FGL_CH04_017",
+                "FGL_CH04_018",
+                "FGL_CH04_019"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_04_016",
+                "BG_04_017",
+                "BG_04_018"
+            ],
+            "Supporting_Text": "TEXT 16: Even the intelligent are bewildered in determining what is action and what is inaction. Now I shall explain to you what action is, knowing which you shall be liberated from all misfortune.\nTEXT 17: The intricacies of action are very hard to understand. Therefore one should know properly what action is, what forbidden action is and what inaction is.\nTEXT 18: One who sees inaction in action and action in inaction is intelligent among men, and he is in the transcendental position, although engaged in all sorts of activities."
+        },
+        {
+            "CPL_ID": "CPL_CH04_10",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Non-Attached Action and Freedom from Karmic Bondage",
+            "Description": "Work performed without desire for sense gratification, attachment to results, or possessiveness—together with self-control, equanimity, and transcendental knowledge—does not produce ordinary binding reactions and can become spiritually transformative.",
+            "Constituent_FGLs": [
+                "FGL_CH04_020",
+                "FGL_CH04_021",
+                "FGL_CH04_022",
+                "FGL_CH04_023",
+                "FGL_CH04_024",
+                "FGL_CH04_025",
+                "FGL_CH04_051"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_04_019",
+                "BG_04_020",
+                "BG_04_021",
+                "BG_04_022",
+                "BG_04_023",
+                "BG_04_024",
+                "BG_04_041"
+            ],
+            "Supporting_Text": "TEXT 19: One is understood to be in full knowledge whose every endeavor is devoid of desire for sense gratification. He is said by sages to be a worker for whom the reactions of work have been burned up by the fire of perfect knowledge.\nTEXT 20: Abandoning all attachment to the results of his activities, ever satisfied and independent, he performs no fruitive action, although engaged in all kinds of undertakings.\nTEXT 21: Such a man of understanding acts with mind and intelligence perfectly controlled, gives up all sense of proprietorship over his possessions and acts only for the bare necessities of life. Thus working, he is not affected by sinful reactions.\nTEXT 22: He who is satisfied with gain which comes of its own accord, who is free from duality and does not envy, who is steady in both success and failure, is never entangled, although performing actions.\nTEXT 23: The work of a man who is unattached to the modes of material nature and who is fully situated in transcendental knowledge merges entirely into transcendence.\nTEXT 24: A person who is fully absorbed in Kṛṣṇa consciousness is sure to attain the spiritual kingdom because of his full contribution to spiritual activities, in which the consummation is absolute and that which is offered is of the same spiritual nature.\nTEXT 41: One who acts in devotional service, renouncing the fruits of his actions, and whose doubts have been destroyed by transcendental knowledge, is situated factually in the self. Thus he is not bound by the reactions of work, O conqueror of riches."
+        },
+        {
+            "CPL_ID": "CPL_CH04_11",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Sacrificial Discipline through Diverse Practices",
+            "Description": "Sacrifice takes multiple forms, including worship, sensory restraint, mental discipline, breath regulation, regulated eating, renunciation of possessions, austerity, mystic yoga, and Vedic study. These practices are grounded in different forms of work and are recognized as forms of sacrificial discipline.",
+            "Constituent_FGLs": [
+                "FGL_CH04_026",
+                "FGL_CH04_027",
+                "FGL_CH04_028",
+                "FGL_CH04_029",
+                "FGL_CH04_030",
+                "FGL_CH04_031",
+                "FGL_CH04_032",
+                "FGL_CH04_036"
+            ],
+            "Constituent_Count": 8,
+            "Supporting_Verse_IDs": [
+                "BG_04_025",
+                "BG_04_026",
+                "BG_04_027",
+                "BG_04_028",
+                "BG_04_029",
+                "BG_04_032"
+            ],
+            "Supporting_Text": "TEXT 25: Some yogīs perfectly worship the demigods by offering different sacrifices to them, and some offer sacrifices in the fire of the Supreme Brahman.\nTEXT 26: Some [the unadulterated brahmacārīs] sacrifice the hearing process and the senses in the fire of mental control, and others [the regulated householders] sacrifice the objects of the senses in the fire of the senses.\nTEXT 27: Others, who are interested in achieving self-realization through control of the mind and senses, offer the functions of all the senses, and of the life breath, as oblations into the fire of the controlled mind.\nTEXT 28: Having accepted strict vows, some become enlightened by sacrificing their possessions, and others by performing severe austerities, by practicing the yoga of eightfold mysticism, or by studying the Vedas to advance in transcendental knowledge.\nTEXT 29: Still others, who are inclined to the process of breath restraint to remain in trance, practice by offering the movement of the outgoing breath into the incoming, and the incoming breath into the outgoing, and thus at last remain in trance, stopping all breathing. Others, curtailing the eating process, offer the outgoing breath into itself as a sacrifice.\nTEXT 32: All these different types of sacrifice are approved by the Vedas, and all of them are born of different types of work. Knowing them as such, you will become liberated."
+        },
+        {
+            "CPL_ID": "CPL_CH04_12",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of the Purifying and Liberating Consequences of Sacrifice",
+            "Description": "Understanding and performing sacrifice cleanses sinful reactions and supports spiritual advancement. A life without sacrifice is described as incapable of genuine happiness, while understanding the basis of sacrificial practices contributes to liberation.",
+            "Constituent_FGLs": [
+                "FGL_CH04_033",
+                "FGL_CH04_034",
+                "FGL_CH04_035",
+                "FGL_CH04_037"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_04_030",
+                "BG_04_031",
+                "BG_04_032"
+            ],
+            "Supporting_Text": "TEXT 30: All these performers who know the meaning of sacrifice become cleansed of sinful reactions, and, having tasted the nectar of the results of sacrifices, they advance toward the supreme eternal atmosphere.\nTEXT 31: O best of the Kuru dynasty, without sacrifice one can never live happily on this planet or in this life: what then of the next?\nTEXT 32: All these different types of sacrifice are approved by the Vedas, and all of them are born of different types of work. Knowing them as such, you will become liberated."
+        },
+        {
+            "CPL_ID": "CPL_CH04_13",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of the Culmination of Sacrifice in Transcendental Knowledge",
+            "Description": "Sacrifice performed in knowledge is superior to the mere offering of material possessions, and the different forms of action-based sacrifice ultimately culminate in transcendental knowledge.",
+            "Constituent_FGLs": [
+                "FGL_CH04_038",
+                "FGL_CH04_039"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_04_033"
+            ],
+            "Supporting_Text": "TEXT 33: O chastiser of the enemy, the sacrifice performed in knowledge is better than the mere sacrifice of material possessions. After all, O son of Pṛthā, all sacrifices of work culminate in transcendental knowledge."
+        },
+        {
+            "CPL_ID": "CPL_CH04_14",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of the Acquisition of Truth through a Self-Realized Teacher",
+            "Description": "Approaching a spiritual master with submissive inquiry and service enables the seeker to receive genuine knowledge. Such knowledge dispels illusion and reveals the relationship of all living beings with the Supreme.",
+            "Constituent_FGLs": [
+                "FGL_CH04_040",
+                "FGL_CH04_041",
+                "FGL_CH04_042"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_04_034",
+                "BG_04_035"
+            ],
+            "Supporting_Text": "TEXT 34: Just try to learn the truth by approaching a spiritual master. Inquire from him submissively and render service unto him. The self-realized souls can impart knowledge unto you because they have seen the truth.\nTEXT 35: Having obtained real knowledge from a self-realized soul, you will never fall again into such illusion, for by this knowledge you will see that all living beings are but part of the Supreme, or, in other words, that they are Mine."
+        },
+        {
+            "CPL_ID": "CPL_CH04_15",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of the Purifying and Liberating Power of Transcendental Knowledge",
+            "Description": "Transcendental knowledge enables a person to cross material suffering and destroys the reactions of material activities. It is presented as the highest form of purity and as the mature fruit of mystic practice, which can be experienced through devotional accomplishment.",
+            "Constituent_FGLs": [
+                "FGL_CH04_043",
+                "FGL_CH04_044",
+                "FGL_CH04_045",
+                "FGL_CH04_046"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_04_036",
+                "BG_04_037",
+                "BG_04_038"
+            ],
+            "Supporting_Text": "TEXT 36: Even if you are considered to be the most sinful of all sinners, when you are situated in the boat of transcendental knowledge you will be able to cross over the ocean of miseries.\nTEXT 37: As a blazing fire turns firewood to ashes, O Arjuna, so does the fire of knowledge burn to ashes all reactions to material activities.\nTEXT 38: In this world, there is nothing so sublime and pure as transcendental knowledge. Such knowledge is the mature fruit of all mysticism. And one who has become accomplished in the practice of devotional service enjoys this knowledge within himself in due course of time."
+        },
+        {
+            "CPL_ID": "CPL_CH04_16",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Faith, Knowledge, and the Resolution of Doubt",
+            "Description": "Faith, dedication to transcendental knowledge, and control of the senses qualify a seeker for knowledge and spiritual peace. Ignorance, faithlessness, and unresolved doubt obstruct God consciousness and happiness, whereas knowledge removes doubts arising from ignorance.",
+            "Constituent_FGLs": [
+                "FGL_CH04_047",
+                "FGL_CH04_048",
+                "FGL_CH04_049",
+                "FGL_CH04_050",
+                "FGL_CH04_052"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_04_039",
+                "BG_04_040",
+                "BG_04_042"
+            ],
+            "Supporting_Text": "TEXT 39: A faithful man who is dedicated to transcendental knowledge and who subdues his senses is eligible to achieve such knowledge, and having achieved it he quickly attains the supreme spiritual peace.\nTEXT 40: But ignorant and faithless persons who doubt the revealed scriptures do not attain God consciousness; they fall down. For the doubting soul there is happiness neither in this world nor in the next.\nTEXT 42: Therefore the doubts which have arisen in your heart out of ignorance should be slashed by the weapon of knowledge. Armed with yoga, O Bhārata, stand and fight."
+        },
+        {
+            "CPL_ID": "CPL_CH04_17",
+            "Chapter": 4,
+            "Canonical_Philosophical_Law": "Law of Knowledge-Guided Action through Yoga",
+            "Description": "When ignorance-born doubts have been removed through knowledge and the seeker is equipped with yoga, the seeker should proceed decisively to perform the prescribed duty.",
+            "Constituent_FGLs": [
+                "FGL_CH04_053"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_04_042"
+            ],
+            "Supporting_Text": "TEXT 42: Therefore the doubts which have arisen in your heart out of ignorance should be slashed by the weapon of knowledge. Armed with yoga, O Bhārata, stand and fight."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH04_001",
+            "CPL_ID": "CPL_CH04_01"
+        },
+        {
+            "FGL_ID": "FGL_CH04_002",
+            "CPL_ID": "CPL_CH04_01"
+        },
+        {
+            "FGL_ID": "FGL_CH04_003",
+            "CPL_ID": "CPL_CH04_01"
+        },
+        {
+            "FGL_ID": "FGL_CH04_004",
+            "CPL_ID": "CPL_CH04_02"
+        },
+        {
+            "FGL_ID": "FGL_CH04_005",
+            "CPL_ID": "CPL_CH04_02"
+        },
+        {
+            "FGL_ID": "FGL_CH04_006",
+            "CPL_ID": "CPL_CH04_03"
+        },
+        {
+            "FGL_ID": "FGL_CH04_007",
+            "CPL_ID": "CPL_CH04_03"
+        },
+        {
+            "FGL_ID": "FGL_CH04_008",
+            "CPL_ID": "CPL_CH04_04"
+        },
+        {
+            "FGL_ID": "FGL_CH04_009",
+            "CPL_ID": "CPL_CH04_04"
+        },
+        {
+            "FGL_ID": "FGL_CH04_010",
+            "CPL_ID": "CPL_CH04_05"
+        },
+        {
+            "FGL_ID": "FGL_CH04_011",
+            "CPL_ID": "CPL_CH04_06"
+        },
+        {
+            "FGL_ID": "FGL_CH04_012",
+            "CPL_ID": "CPL_CH04_07"
+        },
+        {
+            "FGL_ID": "FGL_CH04_013",
+            "CPL_ID": "CPL_CH04_07"
+        },
+        {
+            "FGL_ID": "FGL_CH04_014",
+            "CPL_ID": "CPL_CH04_08"
+        },
+        {
+            "FGL_ID": "FGL_CH04_015",
+            "CPL_ID": "CPL_CH04_08"
+        },
+        {
+            "FGL_ID": "FGL_CH04_016",
+            "CPL_ID": "CPL_CH04_08"
+        },
+        {
+            "FGL_ID": "FGL_CH04_017",
+            "CPL_ID": "CPL_CH04_09"
+        },
+        {
+            "FGL_ID": "FGL_CH04_018",
+            "CPL_ID": "CPL_CH04_09"
+        },
+        {
+            "FGL_ID": "FGL_CH04_019",
+            "CPL_ID": "CPL_CH04_09"
+        },
+        {
+            "FGL_ID": "FGL_CH04_020",
+            "CPL_ID": "CPL_CH04_10"
+        },
+        {
+            "FGL_ID": "FGL_CH04_021",
+            "CPL_ID": "CPL_CH04_10"
+        },
+        {
+            "FGL_ID": "FGL_CH04_022",
+            "CPL_ID": "CPL_CH04_10"
+        },
+        {
+            "FGL_ID": "FGL_CH04_023",
+            "CPL_ID": "CPL_CH04_10"
+        },
+        {
+            "FGL_ID": "FGL_CH04_024",
+            "CPL_ID": "CPL_CH04_10"
+        },
+        {
+            "FGL_ID": "FGL_CH04_025",
+            "CPL_ID": "CPL_CH04_10"
+        },
+        {
+            "FGL_ID": "FGL_CH04_026",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_027",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_028",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_029",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_030",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_031",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_032",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_033",
+            "CPL_ID": "CPL_CH04_12"
+        },
+        {
+            "FGL_ID": "FGL_CH04_034",
+            "CPL_ID": "CPL_CH04_12"
+        },
+        {
+            "FGL_ID": "FGL_CH04_035",
+            "CPL_ID": "CPL_CH04_12"
+        },
+        {
+            "FGL_ID": "FGL_CH04_036",
+            "CPL_ID": "CPL_CH04_11"
+        },
+        {
+            "FGL_ID": "FGL_CH04_037",
+            "CPL_ID": "CPL_CH04_12"
+        },
+        {
+            "FGL_ID": "FGL_CH04_038",
+            "CPL_ID": "CPL_CH04_13"
+        },
+        {
+            "FGL_ID": "FGL_CH04_039",
+            "CPL_ID": "CPL_CH04_13"
+        },
+        {
+            "FGL_ID": "FGL_CH04_040",
+            "CPL_ID": "CPL_CH04_14"
+        },
+        {
+            "FGL_ID": "FGL_CH04_041",
+            "CPL_ID": "CPL_CH04_14"
+        },
+        {
+            "FGL_ID": "FGL_CH04_042",
+            "CPL_ID": "CPL_CH04_14"
+        },
+        {
+            "FGL_ID": "FGL_CH04_043",
+            "CPL_ID": "CPL_CH04_15"
+        },
+        {
+            "FGL_ID": "FGL_CH04_044",
+            "CPL_ID": "CPL_CH04_15"
+        },
+        {
+            "FGL_ID": "FGL_CH04_045",
+            "CPL_ID": "CPL_CH04_15"
+        },
+        {
+            "FGL_ID": "FGL_CH04_046",
+            "CPL_ID": "CPL_CH04_15"
+        },
+        {
+            "FGL_ID": "FGL_CH04_047",
+            "CPL_ID": "CPL_CH04_16"
+        },
+        {
+            "FGL_ID": "FGL_CH04_048",
+            "CPL_ID": "CPL_CH04_16"
+        },
+        {
+            "FGL_ID": "FGL_CH04_049",
+            "CPL_ID": "CPL_CH04_16"
+        },
+        {
+            "FGL_ID": "FGL_CH04_050",
+            "CPL_ID": "CPL_CH04_16"
+        },
+        {
+            "FGL_ID": "FGL_CH04_051",
+            "CPL_ID": "CPL_CH04_10"
+        },
+        {
+            "FGL_ID": "FGL_CH04_052",
+            "CPL_ID": "CPL_CH04_16"
+        },
+        {
+            "FGL_ID": "FGL_CH04_053",
+            "CPL_ID": "CPL_CH04_17"
+        }
+    ]
+}

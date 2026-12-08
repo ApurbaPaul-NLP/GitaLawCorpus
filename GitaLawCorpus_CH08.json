@@ -1,0 +1,984 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 8,
+    "Statistics": {
+        "Total_FGLs": 35,
+        "Total_CPLs": 8,
+        "Total_Mappings": 35,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 0,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 35,
+        "CPL_Verse_Associations": 25,
+        "Distinct_Supporting_Verses": 25
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH08_001",
+            "Chapter": 8,
+            "Candidate_Law": "Definition of Brahman",
+            "Condition_C": "When the indestructible and transcendental living entity is considered",
+            "Relation_R": "It is designated as Brahman",
+            "Effect_E": "The living entity's indestructible transcendental nature is identified as Brahman",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_08_003"
+            ],
+            "Supporting_Text": "TEXT 3: The Supreme Personality of Godhead said: The indestructible, transcendental living entity is called Brahman, and his eternal nature is called adhyātma, the self. Action pertaining to the development of the material bodies of the living entities is called karma, or fruitive activities.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_002",
+            "Chapter": 8,
+            "Candidate_Law": "Definition of Adhyatma",
+            "Condition_C": "When the eternal nature of the living entity is considered",
+            "Relation_R": "It is designated as adhyatma or the self",
+            "Effect_E": "The eternal nature of the living entity is identified as the self",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_08_003"
+            ],
+            "Supporting_Text": "TEXT 3: The Supreme Personality of Godhead said: The indestructible, transcendental living entity is called Brahman, and his eternal nature is called adhyātma, the self. Action pertaining to the development of the material bodies of the living entities is called karma, or fruitive activities.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_003",
+            "Chapter": 8,
+            "Candidate_Law": "Definition of Karma",
+            "Condition_C": "When actions pertaining to the development of the material bodies of living entities are considered",
+            "Relation_R": "They are designated as karma or fruitive activities",
+            "Effect_E": "Material-body-related action is identified as karma",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_08_003"
+            ],
+            "Supporting_Text": "TEXT 3: The Supreme Personality of Godhead said: The indestructible, transcendental living entity is called Brahman, and his eternal nature is called adhyātma, the self. Action pertaining to the development of the material bodies of the living entities is called karma, or fruitive activities.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_004",
+            "Chapter": 8,
+            "Candidate_Law": "Definition of Adhibhuta",
+            "Condition_C": "When the constantly changing physical nature is considered",
+            "Relation_R": "It is designated as adhibhuta or the material manifestation",
+            "Effect_E": "The changing physical nature is identified as the material manifestation",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_08_004"
+            ],
+            "Supporting_Text": "TEXT 4: O best of the embodied beings, the physical nature, which is constantly changing, is called adhibhūta [the material manifestation]. The universal form of the Lord, which includes all the demigods, like those of the sun and moon, is called adhidaiva. And I, the Supreme Lord, represented as the Supersoul in the heart of every embodied being, am called adhiyajña [the Lord of sacrifice].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_005",
+            "Chapter": 8,
+            "Candidate_Law": "Definition of Adhidaiva",
+            "Condition_C": "When the universal form of the Lord, including the demigods, is considered",
+            "Relation_R": "It is designated as adhidaiva",
+            "Effect_E": "The universal form encompassing the demigods is identified as adhidaiva",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_08_004"
+            ],
+            "Supporting_Text": "TEXT 4: O best of the embodied beings, the physical nature, which is constantly changing, is called adhibhūta [the material manifestation]. The universal form of the Lord, which includes all the demigods, like those of the sun and moon, is called adhidaiva. And I, the Supreme Lord, represented as the Supersoul in the heart of every embodied being, am called adhiyajña [the Lord of sacrifice].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_006",
+            "Chapter": 8,
+            "Candidate_Law": "Definition of Adhiyajna",
+            "Condition_C": "When the Supreme Lord is present as the Supersoul in the heart of every embodied being",
+            "Relation_R": "He is designated as adhiyajna or the Lord of sacrifice",
+            "Effect_E": "The Supersoul is identified as the Lord of sacrifice",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_08_004"
+            ],
+            "Supporting_Text": "TEXT 4: O best of the embodied beings, the physical nature, which is constantly changing, is called adhibhūta [the material manifestation]. The universal form of the Lord, which includes all the demigods, like those of the sun and moon, is called adhidaiva. And I, the Supreme Lord, represented as the Supersoul in the heart of every embodied being, am called adhiyajña [the Lord of sacrifice].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_007",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment through Remembrance of the Supreme at Death",
+            "Condition_C": "When a person quits the body at the end of life while remembering the Supreme Lord alone",
+            "Relation_R": "The person attains the nature of the Supreme Lord",
+            "Effect_E": "Final remembrance of the Supreme Lord determines attainment of His nature",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_08_005"
+            ],
+            "Supporting_Text": "TEXT 5: And whoever, at the end of his life, quits his body remembering Me alone at once attains My nature. Of this there is no doubt.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_008",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment Determined by the Final State of Remembrance",
+            "Condition_C": "When a person remembers a particular state of being at the time of leaving the body",
+            "Relation_R": "The person attains that state of being after death",
+            "Effect_E": "The state remembered at death determines the subsequent state attained",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_08_006"
+            ],
+            "Supporting_Text": "TEXT 6: Whatever state of being one remembers when he quits his body, O son of Kuntī, that state he will attain without fail.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_009",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment through Continuous Remembrance and Prescribed Duty",
+            "Condition_C": "When a person continuously remembers the Supreme Lord while performing prescribed duties, with activities dedicated to Him and mind and intelligence fixed on Him",
+            "Relation_R": "The person attains the Supreme Lord",
+            "Effect_E": "Devotional remembrance integrated with prescribed action leads to attainment of the Supreme Lord",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_08_007"
+            ],
+            "Supporting_Text": "TEXT 7: Therefore, Arjuna, you should always think of Me in the form of Kṛṣṇa and at the same time carry out your prescribed duty of fighting. With your activities dedicated to Me and your mind and intelligence fixed on Me, you will attain Me without doubt.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_010",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment through Undeviating Meditation",
+            "Condition_C": "When a person constantly remembers and meditates upon the Supreme Personality of Godhead with an undeviating mind",
+            "Relation_R": "The person reaches the Supreme Lord",
+            "Effect_E": "Steady meditation and remembrance lead to the Supreme Lord",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_08_008"
+            ],
+            "Supporting_Text": "TEXT 8: He who meditates on Me as the Supreme Personality of Godhead, his mind constantly engaged in remembering Me, undeviated from the path, he, O Pārtha, is sure to reach Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_011",
+            "Chapter": 8,
+            "Candidate_Law": "Meditation on the Transcendental Attributes of the Supreme Person",
+            "Condition_C": "When a person meditates upon the Supreme Person as omniscient, primordial, controlling, subtle, sustaining, inconceivable, personal and transcendental",
+            "Relation_R": "Such meditation directs the mind toward the Supreme Person",
+            "Effect_E": "Meditation should recognize the Supreme Lord's transcendental attributes",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_08_009"
+            ],
+            "Supporting_Text": "TEXT 9: One should meditate upon the Supreme Person as the one who knows everything, as He who is the oldest, who is the controller, who is smaller than the smallest, who is the maintainer of everything, who is beyond all material conception, who is inconceivable, and who is always a person. He is luminous like the sun, and He is transcendental, beyond this material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_012",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment through Yogic Concentration at the Time of Death",
+            "Condition_C": "When a person fixes the life air between the eyebrows, maintains an undeviating mind through yoga and remembers the Supreme Lord with full devotion at death",
+            "Relation_R": "The person attains the Supreme Personality of Godhead",
+            "Effect_E": "Yogic concentration combined with devotional remembrance enables attainment of the Supreme Lord",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_08_010"
+            ],
+            "Supporting_Text": "TEXT 10: One who, at the time of death, fixes his life air between the eyebrows and, by the strength of yoga, with an undeviating mind, engages himself in remembering the Supreme Lord in full devotion, will certainly attain to the Supreme Personality of Godhead.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_013",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment of Brahman through Vedic Knowledge and Renunciation",
+            "Condition_C": "When learned Vedic practitioners, sacred-syllable chanters and great renounced sages pursue spiritual perfection",
+            "Relation_R": "They enter into Brahman",
+            "Effect_E": "Renunciation and Vedic spiritual practice are associated with attainment of Brahman",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_08_011"
+            ],
+            "Supporting_Text": "TEXT 11: Persons who are learned in the Vedas, who utter oṁ-kāra, and who are great sages in the renounced order enter into Brahman. Desiring such perfection, one practices celibacy. I shall now briefly explain to you this process by which one may attain salvation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_014",
+            "Chapter": 8,
+            "Candidate_Law": "Celibacy as a Discipline for Spiritual Perfection",
+            "Condition_C": "When a person desires the perfection associated with entering Brahman",
+            "Relation_R": "The person practises celibacy",
+            "Effect_E": "Celibacy is prescribed as a discipline in the pursuit of spiritual perfection",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_08_011"
+            ],
+            "Supporting_Text": "TEXT 11: Persons who are learned in the Vedas, who utter oṁ-kāra, and who are great sages in the renounced order enter into Brahman. Desiring such perfection, one practices celibacy. I shall now briefly explain to you this process by which one may attain salvation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_015",
+            "Chapter": 8,
+            "Candidate_Law": "Sensory Withdrawal and Concentration in Yoga",
+            "Condition_C": "When a practitioner withdraws from sensual engagements, closes the sensory doors, fixes the mind in the heart and directs the life air to the top of the head",
+            "Relation_R": "The practitioner establishes himself or herself in yoga",
+            "Effect_E": "Sensory withdrawal and internal concentration constitute the described yogic condition",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_08_012"
+            ],
+            "Supporting_Text": "TEXT 12: The yogic situation is that of detachment from all sensual engagements. Closing all the doors of the senses and fixing the mind on the heart and the life air at the top of the head, one establishes himself in yoga.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_016",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment through Sacred Syllable and Devotional Remembrance",
+            "Condition_C": "When a person situated in yoga vibrates the sacred syllable om, remembers the Supreme Personality of Godhead and leaves the body",
+            "Relation_R": "The person reaches the spiritual planets",
+            "Effect_E": "Om chanting combined with remembrance of the Supreme Lord at death leads to spiritual attainment",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_08_013"
+            ],
+            "Supporting_Text": "TEXT 13: After being situated in this yoga practice and vibrating the sacred syllable oṁ, the supreme combination of letters, if one thinks of the Supreme Personality of Godhead and quits his body, he will certainly reach the spiritual planets.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_017",
+            "Chapter": 8,
+            "Candidate_Law": "Ease of Attaining the Supreme through Constant Devotion",
+            "Condition_C": "When a person remembers the Supreme Lord constantly without deviation and remains engaged in devotional service",
+            "Relation_R": "The Supreme Lord becomes easy to attain",
+            "Effect_E": "Uninterrupted devotional remembrance facilitates attainment of the Supreme Lord",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_08_014"
+            ],
+            "Supporting_Text": "TEXT 14: For one who always remembers Me without deviation, I am easy to obtain, O son of Pṛthā, because of his constant engagement in devotional service.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_018",
+            "Chapter": 8,
+            "Candidate_Law": "Non-Return after Attaining the Supreme Lord",
+            "Condition_C": "When great souls attain the Supreme Lord through devotional yoga",
+            "Relation_R": "They do not return to the temporary world filled with miseries",
+            "Effect_E": "Attainment of the Supreme Lord ends return to material existence",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_08_015"
+            ],
+            "Supporting_Text": "TEXT 15: After attaining Me, the great souls, who are yogīs in devotion, never return to this temporary world, which is full of miseries, because they have attained the highest perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_019",
+            "Chapter": 8,
+            "Candidate_Law": "Material Existence as a Cycle of Misery and Rebirth",
+            "Condition_C": "When living beings remain within the material planetary system, from the highest planet to the lowest",
+            "Relation_R": "They remain subject to misery, repeated birth and death",
+            "Effect_E": "Material existence is characterized by recurring suffering and rebirth",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_08_016"
+            ],
+            "Supporting_Text": "TEXT 16: From the highest planet in the material world down to the lowest, all are places of misery wherein repeated birth and death take place. But one who attains to My abode, O son of Kuntī, never takes birth again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_020",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment of the Supreme Abode as Freedom from Rebirth",
+            "Condition_C": "When a person attains the Supreme Lord's abode",
+            "Relation_R": "The person never takes birth again",
+            "Effect_E": "Attainment of the Supreme abode ends material rebirth",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_08_016"
+            ],
+            "Supporting_Text": "TEXT 16: From the highest planet in the material world down to the lowest, all are places of misery wherein repeated birth and death take place. But one who attains to My abode, O son of Kuntī, never takes birth again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_021",
+            "Chapter": 8,
+            "Candidate_Law": "Cosmic Duration of Brahma's Day and Night",
+            "Condition_C": "When cosmic time is measured according to the stated human calculation",
+            "Relation_R": "A thousand ages constitute the duration of one day of Brahma, and his night is of equal duration",
+            "Effect_E": "The day and night of Brahma each extend across a thousand ages",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_08_017"
+            ],
+            "Supporting_Text": "TEXT 17: By human calculation, a thousand ages taken together form the duration of Brahmā’s one day. And such also is the duration of his night.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_022",
+            "Chapter": 8,
+            "Candidate_Law": "Manifestation of Living Beings at the Beginning of Brahma's Day",
+            "Condition_C": "When Brahma's day begins",
+            "Relation_R": "All living entities become manifest from the unmanifest state",
+            "Effect_E": "The beginning of Brahma's day is associated with cosmic manifestation",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_08_018"
+            ],
+            "Supporting_Text": "TEXT 18: At the beginning of Brahmā’s day, all living entities become manifest from the unmanifest state, and thereafter, when the night falls, they are merged into the unmanifest again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_023",
+            "Chapter": 8,
+            "Candidate_Law": "Withdrawal of Living Beings at the Beginning of Brahma's Night",
+            "Condition_C": "When Brahma's night begins",
+            "Relation_R": "All living entities merge into the unmanifest state",
+            "Effect_E": "The beginning of Brahma's night is associated with cosmic dissolution",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_08_018"
+            ],
+            "Supporting_Text": "TEXT 18: At the beginning of Brahmā’s day, all living entities become manifest from the unmanifest state, and thereafter, when the night falls, they are merged into the unmanifest again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_024",
+            "Chapter": 8,
+            "Candidate_Law": "Recurrent Cosmic Manifestation and Annihilation",
+            "Condition_C": "When Brahma's day and night repeatedly arrive",
+            "Relation_R": "Living entities repeatedly come into being and are annihilated",
+            "Effect_E": "Cosmic existence undergoes recurring cycles of manifestation and dissolution",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_08_019"
+            ],
+            "Supporting_Text": "TEXT 19: Again and again, when Brahmā’s day arrives, all living entities come into being, and with the arrival of Brahmā’s night they are helplessly annihilated.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_025",
+            "Chapter": 8,
+            "Candidate_Law": "Existence of an Eternal Transcendental Unmanifest Nature",
+            "Condition_C": "When the manifested and unmanifested material world is annihilated",
+            "Relation_R": "An eternal and transcendental unmanifest nature remains",
+            "Effect_E": "The supreme unmanifest nature is not destroyed with material existence",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_08_020"
+            ],
+            "Supporting_Text": "TEXT 20: Yet there is another unmanifest nature, which is eternal and is transcendental to this manifested and unmanifested matter. It is supreme and is never annihilated. When all in this world is annihilated, that part remains as it is.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_026",
+            "Chapter": 8,
+            "Candidate_Law": "The Supreme Abode as the Infallible Destination",
+            "Condition_C": "When the unmanifest and infallible destination described by the Vedāntists is considered",
+            "Relation_R": "It is identified as the Supreme Lord's abode, from which no one returns",
+            "Effect_E": "The Supreme abode is the final destination beyond material return",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_08_021"
+            ],
+            "Supporting_Text": "TEXT 21: That which the Vedāntists describe as unmanifest and infallible, that which is known as the supreme destination, that place from which, having attained it, one never returns – that is My supreme abode.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_027",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment of the Supreme through Unalloyed Devotion",
+            "Condition_C": "When a person practises unalloyed devotion to the Supreme Personality of Godhead",
+            "Relation_R": "The Supreme Lord, who is greater than all, becomes attainable",
+            "Effect_E": "Unalloyed devotion enables attainment of the Supreme Lord",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_08_022"
+            ],
+            "Supporting_Text": "TEXT 22: The Supreme Personality of Godhead, who is greater than all, is attainable by unalloyed devotion. Although He is present in His abode, He is all-pervading, and everything is situated within Him.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_028",
+            "Chapter": 8,
+            "Candidate_Law": "The All-Pervading Nature of the Supreme Lord",
+            "Condition_C": "When the Supreme Lord's presence in His own abode is considered",
+            "Relation_R": "He is simultaneously all-pervading, and everything is situated within Him",
+            "Effect_E": "The Supreme Lord transcends spatial limitation while encompassing all existence",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_08_022"
+            ],
+            "Supporting_Text": "TEXT 22: The Supreme Personality of Godhead, who is greater than all, is attainable by unalloyed devotion. Although He is present in His abode, He is all-pervading, and everything is situated within Him.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_029",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment without Return through the Path of Light",
+            "Condition_C": "When a person who knows the Supreme Brahman passes away during the specified conditions of light, daytime, the waxing moon or the sun's northern course",
+            "Relation_R": "The person attains the Supreme and does not return",
+            "Effect_E": "The path of light is associated with non-return after death",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_08_024"
+            ],
+            "Supporting_Text": "TEXT 24: Those who know the Supreme Brahman attain that Supreme by passing away from the world during the influence of the fiery god, in the light, at an auspicious moment of the day, during the fortnight of the waxing moon, or during the six months when the sun travels in the north.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_030",
+            "Chapter": 8,
+            "Candidate_Law": "Return after Passing through the Path of Darkness",
+            "Condition_C": "When a mystic passes away during the specified conditions of smoke, night, the waning moon or the sun's southern course",
+            "Relation_R": "The mystic reaches the moon planet but returns again",
+            "Effect_E": "The path of darkness is associated with return to material existence",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_08_025"
+            ],
+            "Supporting_Text": "TEXT 25: The mystic who passes away from this world during the smoke, the night, the fortnight of the waning moon, or the six months when the sun passes to the south reaches the moon planet but again comes back.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_031",
+            "Chapter": 8,
+            "Candidate_Law": "Two Post-Death Paths and Their Different Outcomes",
+            "Condition_C": "When the two paths of departure from the world are considered",
+            "Relation_R": "The path of light leads to non-return, whereas the path of darkness leads to return",
+            "Effect_E": "The circumstances of departure are associated with two different post-death outcomes",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_08_026"
+            ],
+            "Supporting_Text": "TEXT 26: According to Vedic opinion, there are two ways of passing from this world – one in light and one in darkness. When one passes in light, he does not come back; but when one passes in darkness, he returns.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_032",
+            "Chapter": 8,
+            "Candidate_Law": "Devotional Knowledge as Protection from Bewilderment",
+            "Condition_C": "When devotees understand the two paths of departure from the world",
+            "Relation_R": "They are not bewildered by them",
+            "Effect_E": "Knowledge grounded in devotion protects devotees from confusion about the paths after death",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_08_027"
+            ],
+            "Supporting_Text": "TEXT 27: Although the devotees know these two paths, O Arjuna, they are never bewildered. Therefore be always fixed in devotion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_033",
+            "Chapter": 8,
+            "Candidate_Law": "Steadfast Devotion as the Prescribed Orientation",
+            "Condition_C": "When a person understands the two paths and their outcomes",
+            "Relation_R": "The person should remain fixed in devotion",
+            "Effect_E": "Steadfast devotion is prescribed rather than becoming bewildered by the paths",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_08_027"
+            ],
+            "Supporting_Text": "TEXT 27: Although the devotees know these two paths, O Arjuna, they are never bewildered. Therefore be always fixed in devotion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_034",
+            "Chapter": 8,
+            "Candidate_Law": "Devotional Service as Encompassing the Results of Other Spiritual Practices",
+            "Condition_C": "When a person follows the path of devotional service",
+            "Relation_R": "The person is not deprived of the results associated with Vedic study, sacrifice, austerity, charity, philosophical activity and fruitive activity",
+            "Effect_E": "Devotional service encompasses the results associated with these other practices",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_08_028"
+            ],
+            "Supporting_Text": "TEXT 28: A person who accepts the path of devotional service is not bereft of the results derived from studying the Vedas, performing sacrifices, undergoing austerities, giving charity or pursuing philosophical and fruitive activities. Simply by performing devotional service, he attains all these, and at the end he reaches the supreme eternal abode.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH08_035",
+            "Chapter": 8,
+            "Candidate_Law": "Attainment of the Eternal Supreme Abode through Devotional Service",
+            "Condition_C": "When a person performs devotional service",
+            "Relation_R": "The person ultimately reaches the supreme eternal abode",
+            "Effect_E": "Devotional service leads to the highest eternal destination",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_08_028"
+            ],
+            "Supporting_Text": "TEXT 28: A person who accepts the path of devotional service is not bereft of the results derived from studying the Vedas, performing sacrifices, undergoing austerities, giving charity or pursuing philosophical and fruitive activities. Simply by performing devotional service, he attains all these, and at the end he reaches the supreme eternal abode.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH08_08"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH08_01",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of Ontological Definitions of the Self, Material Existence and Sacrifice",
+            "Description": "Brahman, adhyatma, karma, adhibhuta, adhidaiva and adhiyajna define the fundamental spiritual, material and sacrificial categories of existence.",
+            "Constituent_FGLs": [
+                "FGL_CH08_001",
+                "FGL_CH08_002",
+                "FGL_CH08_003",
+                "FGL_CH08_004",
+                "FGL_CH08_005",
+                "FGL_CH08_006"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_08_003",
+                "BG_08_004"
+            ],
+            "Supporting_Text": "TEXT 3: The Supreme Personality of Godhead said: The indestructible, transcendental living entity is called Brahman, and his eternal nature is called adhyātma, the self. Action pertaining to the development of the material bodies of the living entities is called karma, or fruitive activities.\nTEXT 4: O best of the embodied beings, the physical nature, which is constantly changing, is called adhibhūta [the material manifestation]. The universal form of the Lord, which includes all the demigods, like those of the sun and moon, is called adhidaiva. And I, the Supreme Lord, represented as the Supersoul in the heart of every embodied being, am called adhiyajña [the Lord of sacrifice]."
+        },
+        {
+            "CPL_ID": "CPL_CH08_02",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of Remembrance, Meditation and Yogic Concentration as Means of Attaining the Supreme",
+            "Description": "The state of consciousness at death, continuous remembrance, meditation on the Supreme Person and yogic concentration determine or facilitate attainment of the Supreme.",
+            "Constituent_FGLs": [
+                "FGL_CH08_007",
+                "FGL_CH08_008",
+                "FGL_CH08_009",
+                "FGL_CH08_010",
+                "FGL_CH08_011",
+                "FGL_CH08_012"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_08_005",
+                "BG_08_006",
+                "BG_08_007",
+                "BG_08_008",
+                "BG_08_009",
+                "BG_08_010"
+            ],
+            "Supporting_Text": "TEXT 5: And whoever, at the end of his life, quits his body remembering Me alone at once attains My nature. Of this there is no doubt.\nTEXT 6: Whatever state of being one remembers when he quits his body, O son of Kuntī, that state he will attain without fail.\nTEXT 7: Therefore, Arjuna, you should always think of Me in the form of Kṛṣṇa and at the same time carry out your prescribed duty of fighting. With your activities dedicated to Me and your mind and intelligence fixed on Me, you will attain Me without doubt.\nTEXT 8: He who meditates on Me as the Supreme Personality of Godhead, his mind constantly engaged in remembering Me, undeviated from the path, he, O Pārtha, is sure to reach Me.\nTEXT 9: One should meditate upon the Supreme Person as the one who knows everything, as He who is the oldest, who is the controller, who is smaller than the smallest, who is the maintainer of everything, who is beyond all material conception, who is inconceivable, and who is always a person. He is luminous like the sun, and He is transcendental, beyond this material nature.\nTEXT 10: One who, at the time of death, fixes his life air between the eyebrows and, by the strength of yoga, with an undeviating mind, engages himself in remembering the Supreme Lord in full devotion, will certainly attain to the Supreme Personality of Godhead."
+        },
+        {
+            "CPL_ID": "CPL_CH08_03",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of Renunciation and Yogic Discipline for Transcendental Attainment",
+            "Description": "Vedic practice, renunciation, celibacy, sensory withdrawal and sacred-syllable meditation constitute disciplines associated with spiritual perfection and transcendental attainment.",
+            "Constituent_FGLs": [
+                "FGL_CH08_013",
+                "FGL_CH08_014",
+                "FGL_CH08_015",
+                "FGL_CH08_016"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_08_011",
+                "BG_08_012",
+                "BG_08_013"
+            ],
+            "Supporting_Text": "TEXT 11: Persons who are learned in the Vedas, who utter oṁ-kāra, and who are great sages in the renounced order enter into Brahman. Desiring such perfection, one practices celibacy. I shall now briefly explain to you this process by which one may attain salvation.\nTEXT 12: The yogic situation is that of detachment from all sensual engagements. Closing all the doors of the senses and fixing the mind on the heart and the life air at the top of the head, one establishes himself in yoga.\nTEXT 13: After being situated in this yoga practice and vibrating the sacred syllable oṁ, the supreme combination of letters, if one thinks of the Supreme Personality of Godhead and quits his body, he will certainly reach the spiritual planets."
+        },
+        {
+            "CPL_ID": "CPL_CH08_04",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of Devotional Attainment and Liberation from Material Rebirth",
+            "Description": "Constant devotional remembrance and attainment of the Supreme Lord lead to the highest spiritual destination and freedom from repeated material birth and death.",
+            "Constituent_FGLs": [
+                "FGL_CH08_017",
+                "FGL_CH08_018",
+                "FGL_CH08_019",
+                "FGL_CH08_020"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_08_014",
+                "BG_08_015",
+                "BG_08_016"
+            ],
+            "Supporting_Text": "TEXT 14: For one who always remembers Me without deviation, I am easy to obtain, O son of Pṛthā, because of his constant engagement in devotional service.\nTEXT 15: After attaining Me, the great souls, who are yogīs in devotion, never return to this temporary world, which is full of miseries, because they have attained the highest perfection.\nTEXT 16: From the highest planet in the material world down to the lowest, all are places of misery wherein repeated birth and death take place. But one who attains to My abode, O son of Kuntī, never takes birth again."
+        },
+        {
+            "CPL_ID": "CPL_CH08_05",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of Cyclical Manifestation and Dissolution of Material Existence",
+            "Description": "Material cosmic existence undergoes recurring cycles of manifestation and dissolution according to the day and night of Brahma.",
+            "Constituent_FGLs": [
+                "FGL_CH08_021",
+                "FGL_CH08_022",
+                "FGL_CH08_023",
+                "FGL_CH08_024"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_08_017",
+                "BG_08_018",
+                "BG_08_019"
+            ],
+            "Supporting_Text": "TEXT 17: By human calculation, a thousand ages taken together form the duration of Brahmā’s one day. And such also is the duration of his night.\nTEXT 18: At the beginning of Brahmā’s day, all living entities become manifest from the unmanifest state, and thereafter, when the night falls, they are merged into the unmanifest again.\nTEXT 19: Again and again, when Brahmā’s day arrives, all living entities come into being, and with the arrival of Brahmā’s night they are helplessly annihilated."
+        },
+        {
+            "CPL_ID": "CPL_CH08_06",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of the Eternal Transcendental Nature and Supreme Abode",
+            "Description": "The eternal unmanifest reality remains beyond material annihilation, and the Supreme Lord's all-pervading nature and abode constitute the ultimate destination beyond return.",
+            "Constituent_FGLs": [
+                "FGL_CH08_025",
+                "FGL_CH08_026",
+                "FGL_CH08_027",
+                "FGL_CH08_028"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_08_020",
+                "BG_08_021",
+                "BG_08_022"
+            ],
+            "Supporting_Text": "TEXT 20: Yet there is another unmanifest nature, which is eternal and is transcendental to this manifested and unmanifested matter. It is supreme and is never annihilated. When all in this world is annihilated, that part remains as it is.\nTEXT 21: That which the Vedāntists describe as unmanifest and infallible, that which is known as the supreme destination, that place from which, having attained it, one never returns – that is My supreme abode.\nTEXT 22: The Supreme Personality of Godhead, who is greater than all, is attainable by unalloyed devotion. Although He is present in His abode, He is all-pervading, and everything is situated within Him."
+        },
+        {
+            "CPL_ID": "CPL_CH08_07",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of Post-Death Paths and the Necessity of Steadfast Devotion",
+            "Description": "The paths of light and darkness are associated with non-return and return respectively, while devotees remain undeluded and steadfast in devotion.",
+            "Constituent_FGLs": [
+                "FGL_CH08_029",
+                "FGL_CH08_030",
+                "FGL_CH08_031",
+                "FGL_CH08_032",
+                "FGL_CH08_033"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_08_024",
+                "BG_08_025",
+                "BG_08_026",
+                "BG_08_027"
+            ],
+            "Supporting_Text": "TEXT 24: Those who know the Supreme Brahman attain that Supreme by passing away from the world during the influence of the fiery god, in the light, at an auspicious moment of the day, during the fortnight of the waxing moon, or during the six months when the sun travels in the north.\nTEXT 25: The mystic who passes away from this world during the smoke, the night, the fortnight of the waning moon, or the six months when the sun passes to the south reaches the moon planet but again comes back.\nTEXT 26: According to Vedic opinion, there are two ways of passing from this world – one in light and one in darkness. When one passes in light, he does not come back; but when one passes in darkness, he returns.\nTEXT 27: Although the devotees know these two paths, O Arjuna, they are never bewildered. Therefore be always fixed in devotion."
+        },
+        {
+            "CPL_ID": "CPL_CH08_08",
+            "Chapter": 8,
+            "Canonical_Philosophical_Law": "Law of Supremacy and Completeness of Devotional Service",
+            "Description": "Devotional service encompasses the results of other spiritual practices and ultimately leads to the eternal Supreme abode.",
+            "Constituent_FGLs": [
+                "FGL_CH08_034",
+                "FGL_CH08_035"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_08_028"
+            ],
+            "Supporting_Text": "TEXT 28: A person who accepts the path of devotional service is not bereft of the results derived from studying the Vedas, performing sacrifices, undergoing austerities, giving charity or pursuing philosophical and fruitive activities. Simply by performing devotional service, he attains all these, and at the end he reaches the supreme eternal abode."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH08_001",
+            "CPL_ID": "CPL_CH08_01"
+        },
+        {
+            "FGL_ID": "FGL_CH08_002",
+            "CPL_ID": "CPL_CH08_01"
+        },
+        {
+            "FGL_ID": "FGL_CH08_003",
+            "CPL_ID": "CPL_CH08_01"
+        },
+        {
+            "FGL_ID": "FGL_CH08_004",
+            "CPL_ID": "CPL_CH08_01"
+        },
+        {
+            "FGL_ID": "FGL_CH08_005",
+            "CPL_ID": "CPL_CH08_01"
+        },
+        {
+            "FGL_ID": "FGL_CH08_006",
+            "CPL_ID": "CPL_CH08_01"
+        },
+        {
+            "FGL_ID": "FGL_CH08_007",
+            "CPL_ID": "CPL_CH08_02"
+        },
+        {
+            "FGL_ID": "FGL_CH08_008",
+            "CPL_ID": "CPL_CH08_02"
+        },
+        {
+            "FGL_ID": "FGL_CH08_009",
+            "CPL_ID": "CPL_CH08_02"
+        },
+        {
+            "FGL_ID": "FGL_CH08_010",
+            "CPL_ID": "CPL_CH08_02"
+        },
+        {
+            "FGL_ID": "FGL_CH08_011",
+            "CPL_ID": "CPL_CH08_02"
+        },
+        {
+            "FGL_ID": "FGL_CH08_012",
+            "CPL_ID": "CPL_CH08_02"
+        },
+        {
+            "FGL_ID": "FGL_CH08_013",
+            "CPL_ID": "CPL_CH08_03"
+        },
+        {
+            "FGL_ID": "FGL_CH08_014",
+            "CPL_ID": "CPL_CH08_03"
+        },
+        {
+            "FGL_ID": "FGL_CH08_015",
+            "CPL_ID": "CPL_CH08_03"
+        },
+        {
+            "FGL_ID": "FGL_CH08_016",
+            "CPL_ID": "CPL_CH08_03"
+        },
+        {
+            "FGL_ID": "FGL_CH08_017",
+            "CPL_ID": "CPL_CH08_04"
+        },
+        {
+            "FGL_ID": "FGL_CH08_018",
+            "CPL_ID": "CPL_CH08_04"
+        },
+        {
+            "FGL_ID": "FGL_CH08_019",
+            "CPL_ID": "CPL_CH08_04"
+        },
+        {
+            "FGL_ID": "FGL_CH08_020",
+            "CPL_ID": "CPL_CH08_04"
+        },
+        {
+            "FGL_ID": "FGL_CH08_021",
+            "CPL_ID": "CPL_CH08_05"
+        },
+        {
+            "FGL_ID": "FGL_CH08_022",
+            "CPL_ID": "CPL_CH08_05"
+        },
+        {
+            "FGL_ID": "FGL_CH08_023",
+            "CPL_ID": "CPL_CH08_05"
+        },
+        {
+            "FGL_ID": "FGL_CH08_024",
+            "CPL_ID": "CPL_CH08_05"
+        },
+        {
+            "FGL_ID": "FGL_CH08_025",
+            "CPL_ID": "CPL_CH08_06"
+        },
+        {
+            "FGL_ID": "FGL_CH08_026",
+            "CPL_ID": "CPL_CH08_06"
+        },
+        {
+            "FGL_ID": "FGL_CH08_027",
+            "CPL_ID": "CPL_CH08_06"
+        },
+        {
+            "FGL_ID": "FGL_CH08_028",
+            "CPL_ID": "CPL_CH08_06"
+        },
+        {
+            "FGL_ID": "FGL_CH08_029",
+            "CPL_ID": "CPL_CH08_07"
+        },
+        {
+            "FGL_ID": "FGL_CH08_030",
+            "CPL_ID": "CPL_CH08_07"
+        },
+        {
+            "FGL_ID": "FGL_CH08_031",
+            "CPL_ID": "CPL_CH08_07"
+        },
+        {
+            "FGL_ID": "FGL_CH08_032",
+            "CPL_ID": "CPL_CH08_07"
+        },
+        {
+            "FGL_ID": "FGL_CH08_033",
+            "CPL_ID": "CPL_CH08_07"
+        },
+        {
+            "FGL_ID": "FGL_CH08_034",
+            "CPL_ID": "CPL_CH08_08"
+        },
+        {
+            "FGL_ID": "FGL_CH08_035",
+            "CPL_ID": "CPL_CH08_08"
+        }
+    ]
+}

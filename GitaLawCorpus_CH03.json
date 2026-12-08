@@ -1,0 +1,2299 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 3,
+    "Statistics": {
+        "Total_FGLs": 83,
+        "Total_CPLs": 20,
+        "Total_Mappings": 83,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 1,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 83,
+        "CPL_Verse_Associations": 44,
+        "Distinct_Supporting_Verses": 40
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH03_001",
+            "Chapter": 3,
+            "Candidate_Law": "Self-realization may be pursued through philosophical speculation or devotional service.",
+            "Condition_C": "When individuals seek to realize the self.",
+            "Relation_R": "Self-realization can be approached through either empirical philosophical speculation or devotional service.",
+            "Effect_E": "Two distinct approaches to self-realization are recognized.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_03_003"
+            ],
+            "Supporting_Text": "TEXT 3: The Supreme Personality of Godhead said: O sinless Arjuna, I have already explained that there are two classes of men who try to realize the self. Some are inclined to understand it by empirical, philosophical speculation, and others by devotional service.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_002",
+            "Chapter": 3,
+            "Candidate_Law": "Abstaining from action alone does not produce freedom from reaction.",
+            "Condition_C": "When an individual merely abstains from performing actions.",
+            "Relation_R": "Abstention from work does not independently eliminate the reactions associated with material existence.",
+            "Effect_E": "Freedom from reaction is not achieved through inactivity alone.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_03_004"
+            ],
+            "Supporting_Text": "TEXT 4: Not by merely abstaining from work can one achieve freedom from reaction, nor by renunciation alone can one attain perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_003",
+            "Chapter": 3,
+            "Candidate_Law": "Renunciation alone does not guarantee spiritual perfection.",
+            "Condition_C": "When an individual relies exclusively on renunciation.",
+            "Relation_R": "Renunciation without the appropriate realization and engagement is insufficient for attaining perfection.",
+            "Effect_E": "Spiritual perfection cannot be guaranteed through renunciation alone.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_03_004"
+            ],
+            "Supporting_Text": "TEXT 4: Not by merely abstaining from work can one achieve freedom from reaction, nor by renunciation alone can one attain perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_004",
+            "Chapter": 3,
+            "Candidate_Law": "Every individual is compelled to act by the acquired qualities of material nature.",
+            "Condition_C": "When an individual exists under the influence of the three modes of material nature.",
+            "Relation_R": "The acquired qualities of material nature compel the individual to engage in activities.",
+            "Effect_E": "Individual action occurs under the influence of material nature.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_03_005"
+            ],
+            "Supporting_Text": "TEXT 5: Everyone is forced to act helplessly according to the qualities he has acquired from the modes of material nature; therefore no one can refrain from doing something, not even for a moment.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_005",
+            "Chapter": 3,
+            "Candidate_Law": "Complete inactivity is impossible for an embodied individual.",
+            "Condition_C": "When an individual remains within embodied material existence.",
+            "Relation_R": "The influence of material nature continuously engages the individual in some form of activity.",
+            "Effect_E": "No individual can remain completely inactive, even for a moment.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_03_005"
+            ],
+            "Supporting_Text": "TEXT 5: Everyone is forced to act helplessly according to the qualities he has acquired from the modes of material nature; therefore no one can refrain from doing something, not even for a moment.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_006",
+            "Chapter": 3,
+            "Candidate_Law": "External restraint without mental discipline constitutes self-deception.",
+            "Condition_C": "When an individual restrains the external senses while mentally dwelling on sense objects.",
+            "Relation_R": "The contradiction between external restraint and internal attachment produces pretence and self-deception.",
+            "Effect_E": "The individual becomes a pretender rather than genuinely self-controlled.",
+            "Relation_Nature": "Causal",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_03_006"
+            ],
+            "Supporting_Text": "TEXT 6: One who restrains the senses of action but whose mind dwells on sense objects certainly deludes himself and is called a pretender.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_007",
+            "Chapter": 3,
+            "Candidate_Law": "Sincere mental control is superior to merely external sensory restraint.",
+            "Condition_C": "When a sincere individual regulates the active senses through the mind.",
+            "Relation_R": "Mental regulation provides the internal discipline necessary for genuine control of action.",
+            "Effect_E": "The individual develops a more authentic form of self-control.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_03_007"
+            ],
+            "Supporting_Text": "TEXT 7: On the other hand, if a sincere person tries to control the active senses by the mind and begins karma-yoga [in Kṛṣṇa consciousness] without attachment, he is by far superior.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_008",
+            "Chapter": 3,
+            "Candidate_Law": "Unattached action through karma-yoga is superior to hypocritical restraint.",
+            "Condition_C": "When an individual controls the active senses through the mind and performs karma-yoga without attachment.",
+            "Relation_R": "Regulated action without attachment is spiritually superior to external restraint accompanied by mental attachment.",
+            "Effect_E": "The individual follows a more effective path of spiritual development.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_03_007"
+            ],
+            "Supporting_Text": "TEXT 7: On the other hand, if a sincere person tries to control the active senses by the mind and begins karma-yoga [in Kṛṣṇa consciousness] without attachment, he is by far superior.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_009",
+            "Chapter": 3,
+            "Candidate_Law": "Performing prescribed duty is preferable to complete non-action.",
+            "Condition_C": "When an individual has prescribed duties to perform.",
+            "Relation_R": "Performing prescribed work is preferable to abandoning action altogether.",
+            "Effect_E": "The individual fulfils the necessity of action rather than remaining inactive.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_03_008"
+            ],
+            "Supporting_Text": "TEXT 8: Perform your prescribed duty, for doing so is better than not working. One cannot even maintain one’s physical body without work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_010",
+            "Chapter": 3,
+            "Candidate_Law": "Physical existence depends upon the performance of work.",
+            "Condition_C": "When an embodied individual seeks to maintain physical existence.",
+            "Relation_R": "Work provides the necessary means for maintaining the physical body.",
+            "Effect_E": "Physical maintenance cannot be sustained without work.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_03_008"
+            ],
+            "Supporting_Text": "TEXT 8: Perform your prescribed duty, for doing so is better than not working. One cannot even maintain one’s physical body without work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_011",
+            "Chapter": 3,
+            "Candidate_Law": "Work performed as sacrifice for Vishnu is obligatory.",
+            "Condition_C": "When an individual performs actions within the prescribed sacrificial framework.",
+            "Relation_R": "Work undertaken as sacrifice for Vishnu constitutes the required form of duty.",
+            "Effect_E": "The individual is directed to perform sacrificial action.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_03_009"
+            ],
+            "Supporting_Text": "TEXT 9: Work done as a sacrifice for Viṣṇu has to be performed; otherwise work causes bondage in this material world. Therefore, O son of Kuntī, perform your prescribed duties for His satisfaction, and in that way you will always remain free from bondage.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_012",
+            "Chapter": 3,
+            "Candidate_Law": "Work performed outside the sacrificial principle produces material bondage.",
+            "Condition_C": "When work is performed without the sacrificial orientation toward Vishnu.",
+            "Relation_R": "Non-sacrificial work binds the individual to material existence through its reactions.",
+            "Effect_E": "The individual remains subject to material bondage.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_03_009"
+            ],
+            "Supporting_Text": "TEXT 9: Work done as a sacrifice for Viṣṇu has to be performed; otherwise work causes bondage in this material world. Therefore, O son of Kuntī, perform your prescribed duties for His satisfaction, and in that way you will always remain free from bondage.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_013",
+            "Chapter": 3,
+            "Candidate_Law": "Duty performed for divine satisfaction liberates the individual from bondage.",
+            "Condition_C": "When individuals perform their prescribed duties for the satisfaction of Vishnu.",
+            "Relation_R": "Dedication of work to divine satisfaction removes attachment to the binding results of action.",
+            "Effect_E": "The individual remains free from material bondage.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_03_009"
+            ],
+            "Supporting_Text": "TEXT 9: Work done as a sacrifice for Viṣṇu has to be performed; otherwise work causes bondage in this material world. Therefore, O son of Kuntī, perform your prescribed duties for His satisfaction, and in that way you will always remain free from bondage.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_014",
+            "Chapter": 3,
+            "Candidate_Law": "Sacrificial action is established as a foundational principle of created existence.",
+            "Condition_C": "When the created generations of living beings are established.",
+            "Relation_R": "The Lord establishes sacrifice together with the generations of men and demigods.",
+            "Effect_E": "Sacrifice becomes a foundational principle within the created order.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_03_010"
+            ],
+            "Supporting_Text": "TEXT 10: In the beginning of creation, the Lord of all creatures sent forth generations of men and demigods, along with sacrifices for Viṣṇu, and blessed them by saying, “Be thou happy by this yajña [sacrifice] because its performance will bestow upon you everything desirable for living happily and achieving liberation.”",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_015",
+            "Chapter": 3,
+            "Candidate_Law": "Sacrificial performance supports happiness and liberation.",
+            "Condition_C": "When individuals perform the prescribed yajna.",
+            "Relation_R": "Sacrificial performance is presented as a means of obtaining desirable necessities and achieving liberation.",
+            "Effect_E": "Individuals are enabled to pursue material well-being and liberation.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_03_010"
+            ],
+            "Supporting_Text": "TEXT 10: In the beginning of creation, the Lord of all creatures sent forth generations of men and demigods, along with sacrifices for Viṣṇu, and blessed them by saying, “Be thou happy by this yajña [sacrifice] because its performance will bestow upon you everything desirable for living happily and achieving liberation.”",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_016",
+            "Chapter": 3,
+            "Candidate_Law": "Reciprocal cooperation between human beings and demigods produces collective prosperity.",
+            "Condition_C": "When human beings and demigods participate in reciprocal sacrificial cooperation.",
+            "Relation_R": "Mutual satisfaction between the two groups establishes a cooperative relationship.",
+            "Effect_E": "Collective prosperity becomes possible.",
+            "Relation_Nature": "Causal",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_03_011"
+            ],
+            "Supporting_Text": "TEXT 11: The demigods, being pleased by sacrifices, will also please you, and thus, by cooperation between men and demigods, prosperity will reign for all.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_017",
+            "Chapter": 3,
+            "Candidate_Law": "Sacrificial offerings satisfy the demigods responsible for life's necessities.",
+            "Condition_C": "When human beings perform yajna.",
+            "Relation_R": "Sacrificial offerings please the demigods who oversee the necessities of life.",
+            "Effect_E": "The demigods become satisfied through the offerings.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_03_012"
+            ],
+            "Supporting_Text": "TEXT 12: In charge of the various necessities of life, the demigods, being satisfied by the performance of yajña [sacrifice], will supply all necessities to you. But he who enjoys such gifts without offering them to the demigods in return is certainly a thief.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_018",
+            "Chapter": 3,
+            "Candidate_Law": "Satisfied demigods provide the necessities of life.",
+            "Condition_C": "When the demigods are satisfied through sacrificial performance.",
+            "Relation_R": "The demigods respond by supplying the necessities under their responsibility.",
+            "Effect_E": "Human beings receive the necessities required for life.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_03_012"
+            ],
+            "Supporting_Text": "TEXT 12: In charge of the various necessities of life, the demigods, being satisfied by the performance of yajña [sacrifice], will supply all necessities to you. But he who enjoys such gifts without offering them to the demigods in return is certainly a thief.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_019",
+            "Chapter": 3,
+            "Candidate_Law": "Enjoying received necessities without reciprocal offering constitutes theft.",
+            "Condition_C": "When an individual enjoys gifts received through the sacrificial order without offering anything in return.",
+            "Relation_R": "Appropriating benefits without reciprocal offering violates the established principle of reciprocity.",
+            "Effect_E": "The individual is characterized as a thief.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_03_012"
+            ],
+            "Supporting_Text": "TEXT 12: In charge of the various necessities of life, the demigods, being satisfied by the performance of yajña [sacrifice], will supply all necessities to you. But he who enjoys such gifts without offering them to the demigods in return is certainly a thief.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_020",
+            "Chapter": 3,
+            "Candidate_Law": "Consuming food offered through sacrifice releases devotees from sin.",
+            "Condition_C": "When devotees consume food that has first been offered in sacrifice.",
+            "Relation_R": "Sacrificial offering transforms the act of consumption into a religiously regulated practice.",
+            "Effect_E": "Devotees are released from various forms of sin.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_03_013"
+            ],
+            "Supporting_Text": "TEXT 13: The devotees of the Lord are released from all kinds of sins because they eat food which is offered first for sacrifice. Others, who prepare food for personal sense enjoyment, verily eat only sin.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_021",
+            "Chapter": 3,
+            "Candidate_Law": "Food prepared exclusively for personal sense enjoyment produces sinful consequences.",
+            "Condition_C": "When individuals prepare and consume food solely for personal sense gratification.",
+            "Relation_R": "Self-centred consumption disregards the sacrificial principle governing nourishment.",
+            "Effect_E": "The consumption is characterized as sinful.",
+            "Relation_Nature": "Causal",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_03_013"
+            ],
+            "Supporting_Text": "TEXT 13: The devotees of the Lord are released from all kinds of sins because they eat food which is offered first for sacrifice. Others, who prepare food for personal sense enjoyment, verily eat only sin.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_022",
+            "Chapter": 3,
+            "Candidate_Law": "Food grains sustain the physical existence of living beings.",
+            "Condition_C": "When living beings maintain their embodied existence.",
+            "Relation_R": "Food grains provide the nourishment necessary for sustaining living bodies.",
+            "Effect_E": "Living bodies continue to subsist through food grains.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_03_014"
+            ],
+            "Supporting_Text": "TEXT 14: All living bodies subsist on food grains, which are produced from rains. Rains are produced by performance of yajña [sacrifice], and yajña is born of prescribed duties.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_023",
+            "Chapter": 3,
+            "Candidate_Law": "Rainfall supports the production of food grains.",
+            "Condition_C": "When agricultural production depends on natural rainfall.",
+            "Relation_R": "Rainfall provides the necessary condition for the production of food grains.",
+            "Effect_E": "Food grains are produced.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_03_014"
+            ],
+            "Supporting_Text": "TEXT 14: All living bodies subsist on food grains, which are produced from rains. Rains are produced by performance of yajña [sacrifice], and yajña is born of prescribed duties.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_024",
+            "Chapter": 3,
+            "Candidate_Law": "Sacrificial performance is a source of rainfall.",
+            "Condition_C": "When yajna is performed according to the established sacrificial order.",
+            "Relation_R": "Sacrificial performance sustains the process through which rainfall is produced.",
+            "Effect_E": "Rainfall is generated.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_03_014"
+            ],
+            "Supporting_Text": "TEXT 14: All living bodies subsist on food grains, which are produced from rains. Rains are produced by performance of yajña [sacrifice], and yajña is born of prescribed duties.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_025",
+            "Chapter": 3,
+            "Candidate_Law": "Prescribed duties constitute the origin of sacrificial action.",
+            "Condition_C": "When individuals perform activities within the prescribed order.",
+            "Relation_R": "Prescribed duties give rise to yajna.",
+            "Effect_E": "Sacrificial action becomes established through regulated duty.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_03_014"
+            ],
+            "Supporting_Text": "TEXT 14: All living bodies subsist on food grains, which are produced from rains. Rains are produced by performance of yajña [sacrifice], and yajña is born of prescribed duties.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_026",
+            "Chapter": 3,
+            "Candidate_Law": "Regulated activities are prescribed through the Vedas.",
+            "Condition_C": "When individuals follow the established Vedic system of action.",
+            "Relation_R": "The Vedas provide the prescriptions governing regulated activities.",
+            "Effect_E": "Duties acquire their prescribed structure through Vedic injunctions.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_03_015"
+            ],
+            "Supporting_Text": "TEXT 15: Regulated activities are prescribed in the Vedas, and the Vedas are directly manifested from the Supreme Personality of Godhead. Consequently the all-pervading Transcendence is eternally situated in acts of sacrifice.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_027",
+            "Chapter": 3,
+            "Candidate_Law": "The Vedas originate from the Supreme Personality of Godhead.",
+            "Condition_C": "When considering the origin of Vedic knowledge.",
+            "Relation_R": "The Vedas are described as directly manifested from the Supreme Personality of Godhead.",
+            "Effect_E": "Vedic knowledge possesses a divine origin.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_03_015"
+            ],
+            "Supporting_Text": "TEXT 15: Regulated activities are prescribed in the Vedas, and the Vedas are directly manifested from the Supreme Personality of Godhead. Consequently the all-pervading Transcendence is eternally situated in acts of sacrifice.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_028",
+            "Chapter": 3,
+            "Candidate_Law": "The all-pervading Transcendence is eternally situated in sacrificial action.",
+            "Condition_C": "When sacrificial activities are performed within the divinely established order.",
+            "Relation_R": "Sacrifice is intrinsically associated with the all-pervading Transcendence.",
+            "Effect_E": "The Transcendent is understood to be eternally present in sacrificial action.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_03_015"
+            ],
+            "Supporting_Text": "TEXT 15: Regulated activities are prescribed in the Vedas, and the Vedas are directly manifested from the Supreme Personality of Godhead. Consequently the all-pervading Transcendence is eternally situated in acts of sacrifice.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_029",
+            "Chapter": 3,
+            "Candidate_Law": "Disregarding the Vedic sacrificial cycle leads to a sinful life.",
+            "Condition_C": "When an individual fails to follow the sacrificial cycle established by the Vedas.",
+            "Relation_R": "Disregard for the established sacrificial order constitutes a departure from prescribed spiritual responsibility.",
+            "Effect_E": "The individual's life becomes characterized as sinful.",
+            "Relation_Nature": "Causal",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_03_016"
+            ],
+            "Supporting_Text": "TEXT 16: My dear Arjuna, one who does not follow in human life the cycle of sacrifice thus established by the Vedas certainly leads a life full of sin. Living only for the satisfaction of the senses, such a person lives in vain.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_20"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_030",
+            "Chapter": 3,
+            "Candidate_Law": "A life devoted exclusively to sensory satisfaction is lived in vain.",
+            "Condition_C": "When an individual lives solely for the satisfaction of the senses.",
+            "Relation_R": "Sense-centred existence without participation in the established sacrificial order lacks the purpose described in the teaching.",
+            "Effect_E": "The individual's human life is considered vain.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_03_016"
+            ],
+            "Supporting_Text": "TEXT 16: My dear Arjuna, one who does not follow in human life the cycle of sacrifice thus established by the Vedas certainly leads a life full of sin. Living only for the satisfaction of the senses, such a person lives in vain.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_20"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_031",
+            "Chapter": 3,
+            "Candidate_Law": "Self-realized individuals attain complete satisfaction through the Self.",
+            "Condition_C": "When an individual takes pleasure in the Self and is established in self-realization.",
+            "Relation_R": "Inner satisfaction derived from the Self removes dependence on external fulfilment.",
+            "Effect_E": "The individual becomes fully satisfied in the Self.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_03_017"
+            ],
+            "Supporting_Text": "TEXT 17: But for one who takes pleasure in the Self, whose human life is one of self-realization, and who is satisfied in the Self only, fully satiated – for him there is no duty.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_032",
+            "Chapter": 3,
+            "Candidate_Law": "Self-realized individuals are not bound by obligatory duties for personal fulfilment.",
+            "Condition_C": "When an individual is fully satisfied through self-realization.",
+            "Relation_R": "Self-realization removes the personal purpose that ordinarily motivates the performance of prescribed duties.",
+            "Effect_E": "The individual has no duty arising from an unmet personal need.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_03_017"
+            ],
+            "Supporting_Text": "TEXT 17: But for one who takes pleasure in the Self, whose human life is one of self-realization, and who is satisfied in the Self only, fully satiated – for him there is no duty.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_033",
+            "Chapter": 3,
+            "Candidate_Law": "Self-realized individuals have no personal objective to achieve through prescribed work.",
+            "Condition_C": "When an individual has attained self-realization.",
+            "Relation_R": "The absence of an unmet personal purpose removes the need to obtain fulfilment through prescribed work.",
+            "Effect_E": "The individual has no personal objective dependent upon the performance of such duties.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_03_018"
+            ],
+            "Supporting_Text": "TEXT 18: A self-realized man has no purpose to fulfill in the discharge of his prescribed duties, nor has he any reason not to perform such work. Nor has he any need to depend on any other living being.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_034",
+            "Chapter": 3,
+            "Candidate_Law": "Self-realized individuals have no personal reason to avoid prescribed work.",
+            "Condition_C": "When a self-realized individual considers whether to perform or avoid prescribed work.",
+            "Relation_R": "Self-realization removes both personal dependence on performing work and personal dependence on avoiding it.",
+            "Effect_E": "The individual has no personal interest requiring either course.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_03_018"
+            ],
+            "Supporting_Text": "TEXT 18: A self-realized man has no purpose to fulfill in the discharge of his prescribed duties, nor has he any reason not to perform such work. Nor has he any need to depend on any other living being.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_035",
+            "Chapter": 3,
+            "Candidate_Law": "Self-realized individuals do not depend on other living beings for personal fulfilment.",
+            "Condition_C": "When an individual is fully established in self-realization.",
+            "Relation_R": "Inner self-sufficiency removes the need to depend on other living beings for personal fulfilment.",
+            "Effect_E": "The individual becomes independent of such dependence.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_03_018"
+            ],
+            "Supporting_Text": "TEXT 18: A self-realized man has no purpose to fulfill in the discharge of his prescribed duties, nor has he any reason not to perform such work. Nor has he any need to depend on any other living being.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_036",
+            "Chapter": 3,
+            "Candidate_Law": "Performing duty without attachment to its fruits leads toward the Supreme.",
+            "Condition_C": "When an individual performs prescribed actions without attachment to their results.",
+            "Relation_R": "Detached performance of duty provides the means for spiritual attainment.",
+            "Effect_E": "The individual attains the Supreme.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_03_019"
+            ],
+            "Supporting_Text": "TEXT 19: Therefore, without being attached to the fruits of activities, one should act as a matter of duty, for by working without attachment one attains the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_037",
+            "Chapter": 3,
+            "Candidate_Law": "Prescribed duty can serve as a means of attaining perfection.",
+            "Condition_C": "When individuals such as King Janaka perform their prescribed duties.",
+            "Relation_R": "Proper performance of prescribed work can become a path toward spiritual perfection.",
+            "Effect_E": "Perfection can be attained through the performance of duty.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_03_020"
+            ],
+            "Supporting_Text": "TEXT 20: Kings such as Janaka attained perfection solely by performance of prescribed duties. Therefore, just for the sake of educating the people in general, you should perform your work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_038",
+            "Chapter": 3,
+            "Candidate_Law": "Individuals should perform their duties to educate the general population.",
+            "Condition_C": "When individuals in influential positions perform their prescribed work.",
+            "Relation_R": "Their actions can serve as examples through which other people learn appropriate conduct.",
+            "Effect_E": "The general population receives guidance through exemplary action.",
+            "Relation_Nature": "Normative",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_03_020"
+            ],
+            "Supporting_Text": "TEXT 20: Kings such as Janaka attained perfection solely by performance of prescribed duties. Therefore, just for the sake of educating the people in general, you should perform your work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_039",
+            "Chapter": 3,
+            "Candidate_Law": "The actions of exemplary individuals are imitated by ordinary people.",
+            "Condition_C": "When an individual is recognized as a great or influential person.",
+            "Relation_R": "The conduct of influential individuals provides behavioural models for others.",
+            "Effect_E": "Common people follow their actions.",
+            "Relation_Nature": "Causal",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_03_021"
+            ],
+            "Supporting_Text": "TEXT 21: Whatever action a great man performs, common men follow. And whatever standards he sets by exemplary acts, all the world pursues.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_040",
+            "Chapter": 3,
+            "Candidate_Law": "The standards established by exemplary individuals influence society.",
+            "Condition_C": "When a great individual establishes standards through personal conduct.",
+            "Relation_R": "Exemplary actions establish behavioural standards that others adopt.",
+            "Effect_E": "The wider world pursues the standards established by influential individuals.",
+            "Relation_Nature": "Causal",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_03_021"
+            ],
+            "Supporting_Text": "TEXT 21: Whatever action a great man performs, common men follow. And whatever standards he sets by exemplary acts, all the world pursues.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_041",
+            "Chapter": 3,
+            "Candidate_Law": "Divine action is not motivated by an unmet personal need.",
+            "Condition_C": "When considering the actions of the Supreme Personality of Godhead.",
+            "Relation_R": "The Supreme is described as having no work, deficiency, or need for acquisition.",
+            "Effect_E": "Divine action cannot be explained by personal necessity or lack.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_03_022"
+            ],
+            "Supporting_Text": "TEXT 22: O son of Pṛthā, there is no work prescribed for Me within all the three planetary systems. Nor am I in want of anything, nor have I a need to obtain anything – and yet I am engaged in prescribed duties.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_042",
+            "Chapter": 3,
+            "Candidate_Law": "The Supreme nevertheless performs prescribed duties.",
+            "Condition_C": "When the Supreme has no personal need or obligation to obtain anything.",
+            "Relation_R": "Divine engagement in prescribed action is independent of personal necessity.",
+            "Effect_E": "The Supreme continues to perform prescribed duties despite having no personal need.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_03_022"
+            ],
+            "Supporting_Text": "TEXT 22: O son of Pṛthā, there is no work prescribed for Me within all the three planetary systems. Nor am I in want of anything, nor have I a need to obtain anything – and yet I am engaged in prescribed duties.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_043",
+            "Chapter": 3,
+            "Candidate_Law": "Failure of exemplary individuals to perform duty encourages others to abandon their responsibilities.",
+            "Condition_C": "When an influential individual fails to perform prescribed duties.",
+            "Relation_R": "People follow the behavioural example established by that individual.",
+            "Effect_E": "Others may also cease to perform their prescribed duties.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_03_023"
+            ],
+            "Supporting_Text": "TEXT 23: For if I ever failed to engage in carefully performing prescribed duties, O Pārtha, certainly all men would follow My path.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_044",
+            "Chapter": 3,
+            "Candidate_Law": "Failure to perform prescribed duties by the Supreme would cause disruption of the worlds.",
+            "Condition_C": "When the Supreme ceases to perform prescribed duties within the established cosmic order.",
+            "Relation_R": "The absence of divine exemplary action would undermine the stability of the established order.",
+            "Effect_E": "The worlds would be brought to ruination.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_03_024"
+            ],
+            "Supporting_Text": "TEXT 24: If I did not perform prescribed duties, all these worlds would be put to ruination. I would be the cause of creating unwanted population, and I would thereby destroy the peace of all living beings.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_045",
+            "Chapter": 3,
+            "Candidate_Law": "Failure of prescribed action by the Supreme would disturb social peace.",
+            "Condition_C": "When prescribed duties are abandoned at the highest level.",
+            "Relation_R": "The resulting disruption would lead to unwanted population and destabilization of social order.",
+            "Effect_E": "The peace of living beings would be destroyed.",
+            "Relation_Nature": "Causal",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_03_024"
+            ],
+            "Supporting_Text": "TEXT 24: If I did not perform prescribed duties, all these worlds would be put to ruination. I would be the cause of creating unwanted population, and I would thereby destroy the peace of all living beings.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_046",
+            "Chapter": 3,
+            "Candidate_Law": "The wise should perform duties without attachment while guiding others.",
+            "Condition_C": "When learned individuals perform duties in a society where others remain attached to results.",
+            "Relation_R": "The wise can undertake similar activities without attachment to their fruits and use their conduct to guide others.",
+            "Effect_E": "Right conduct is demonstrated without reinforcing attachment to results.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_03_025"
+            ],
+            "Supporting_Text": "TEXT 25: As the ignorant perform their duties with attachment to results, the learned may similarly act, but without attachment, for the sake of leading people on the right path.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_047",
+            "Chapter": 3,
+            "Candidate_Law": "Learned individuals should not unsettle the minds of those attached to fruitive duties.",
+            "Condition_C": "When individuals with limited knowledge remain attached to the results of prescribed duties.",
+            "Relation_R": "Disrupting their existing understanding prematurely may interfere with their gradual development.",
+            "Effect_E": "The learned should avoid unsettling their minds.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_03_026"
+            ],
+            "Supporting_Text": "TEXT 26: So as not to disrupt the minds of ignorant men attached to the fruitive results of prescribed duties, a learned person should not induce them to stop work. Rather, by working in the spirit of devotion, he should engage them in all sorts of activities [for the gradual development of Kṛṣṇa consciousness].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_048",
+            "Chapter": 3,
+            "Candidate_Law": "Gradual spiritual development is promoted by engaging individuals in devotional activity.",
+            "Condition_C": "When individuals remain engaged in ordinary activities and have not attained spiritual understanding.",
+            "Relation_R": "Engagement in activities through devotional practice provides a gradual path toward spiritual development.",
+            "Effect_E": "Individuals can progressively develop Kṛṣṇa consciousness without abruptly abandoning work.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_03_026"
+            ],
+            "Supporting_Text": "TEXT 26: So as not to disrupt the minds of ignorant men attached to the fruitive results of prescribed duties, a learned person should not induce them to stop work. Rather, by working in the spirit of devotion, he should engage them in all sorts of activities [for the gradual development of Kṛṣṇa consciousness].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_049",
+            "Chapter": 3,
+            "Candidate_Law": "False ego causes the soul to identify itself as the independent doer of actions.",
+            "Condition_C": "When the spirit soul is bewildered by false ego.",
+            "Relation_R": "False ego produces the mistaken identification of the self as the independent agent of activities.",
+            "Effect_E": "The soul considers itself the doer of actions.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_03_027"
+            ],
+            "Supporting_Text": "TEXT 27: The spirit soul bewildered by the influence of false ego thinks himself the doer of activities that are in actuality carried out by the three modes of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_050",
+            "Chapter": 3,
+            "Candidate_Law": "Material activities are carried out through the three modes of material nature.",
+            "Condition_C": "When material activities occur within embodied existence.",
+            "Relation_R": "The three modes of material nature perform the activities that the bewildered individual mistakenly attributes entirely to itself.",
+            "Effect_E": "Material action is understood in relation to the operation of material nature.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_03_027"
+            ],
+            "Supporting_Text": "TEXT 27: The spirit soul bewildered by the influence of false ego thinks himself the doer of activities that are in actuality carried out by the three modes of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_051",
+            "Chapter": 3,
+            "Candidate_Law": "Knowledge of the Absolute Truth enables discrimination between devotional and fruitive work.",
+            "Condition_C": "When an individual understands the Absolute Truth.",
+            "Relation_R": "Knowledge of the Absolute Truth enables recognition of the distinction between devotional action and action motivated by fruitive results.",
+            "Effect_E": "The individual develops philosophical discrimination regarding different forms of work.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_03_028"
+            ],
+            "Supporting_Text": "TEXT 28: One who is in knowledge of the Absolute Truth, O mighty-armed, does not engage himself in the senses and sense gratification, knowing well the differences between work in devotion and work for fruitive results.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_052",
+            "Chapter": 3,
+            "Candidate_Law": "The wise should avoid disturbing individuals who remain attached to material activities.",
+            "Condition_C": "When ignorant individuals remain bewildered by material nature and attached to material activities.",
+            "Relation_R": "The wise should recognize their limited understanding and avoid unnecessarily disrupting their activities.",
+            "Effect_E": "The wise refrain from unsettling them.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_03_029"
+            ],
+            "Supporting_Text": "TEXT 29: Bewildered by the modes of material nature, the ignorant fully engage themselves in material activities and become attached. But the wise should not unsettle them, although these duties are inferior due to the performers’ lack of knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_053",
+            "Chapter": 3,
+            "Candidate_Law": "Actions should be surrendered to the Supreme.",
+            "Condition_C": "When an individual performs prescribed work under the instruction of the Supreme.",
+            "Relation_R": "Dedication of all work to the Supreme establishes divine orientation in action.",
+            "Effect_E": "Work becomes an act of surrender rather than an independently claimed undertaking.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_03_030"
+            ],
+            "Supporting_Text": "TEXT 30: Therefore, O Arjuna, surrendering all your works unto Me, with full knowledge of Me, without desires for profit, with no claims to proprietorship, and free from lethargy, fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_054",
+            "Chapter": 3,
+            "Candidate_Law": "Knowledge of the Supreme should accompany the surrender of work.",
+            "Condition_C": "When an individual surrenders actions to the Supreme.",
+            "Relation_R": "Full knowledge of the Supreme provides the understanding underlying such surrender.",
+            "Effect_E": "The individual performs work with knowledge of its divine orientation.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_03_030"
+            ],
+            "Supporting_Text": "TEXT 30: Therefore, O Arjuna, surrendering all your works unto Me, with full knowledge of Me, without desires for profit, with no claims to proprietorship, and free from lethargy, fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_055",
+            "Chapter": 3,
+            "Candidate_Law": "Freedom from profit-seeking should guide the performance of surrendered work.",
+            "Condition_C": "When an individual performs work surrendered to the Supreme.",
+            "Relation_R": "Absence of desires for personal profit prevents the individual from treating work as an instrument of private gain.",
+            "Effect_E": "Action becomes free from personal profit-seeking.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_03_030"
+            ],
+            "Supporting_Text": "TEXT 30: Therefore, O Arjuna, surrendering all your works unto Me, with full knowledge of Me, without desires for profit, with no claims to proprietorship, and free from lethargy, fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_056",
+            "Chapter": 3,
+            "Candidate_Law": "Absence of proprietorship claims is essential to surrendered action.",
+            "Condition_C": "When an individual performs work for the Supreme.",
+            "Relation_R": "Renunciation of claims to proprietorship removes the egoistic appropriation of action.",
+            "Effect_E": "The individual performs work without claiming ownership over it.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_03_030"
+            ],
+            "Supporting_Text": "TEXT 30: Therefore, O Arjuna, surrendering all your works unto Me, with full knowledge of Me, without desires for profit, with no claims to proprietorship, and free from lethargy, fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_057",
+            "Chapter": 3,
+            "Candidate_Law": "Duty should be performed without lethargy.",
+            "Condition_C": "When an individual undertakes prescribed duties.",
+            "Relation_R": "Active engagement rather than lethargic avoidance is required for the performance of surrendered work.",
+            "Effect_E": "The individual performs duty with diligence.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_03_030"
+            ],
+            "Supporting_Text": "TEXT 30: Therefore, O Arjuna, surrendering all your works unto Me, with full knowledge of Me, without desires for profit, with no claims to proprietorship, and free from lethargy, fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_058",
+            "Chapter": 3,
+            "Candidate_Law": "Faithful adherence to divine instructions without envy liberates individuals from fruitive bondage.",
+            "Condition_C": "When individuals faithfully execute prescribed duties according to divine injunctions without envy.",
+            "Relation_R": "Faithful adherence to the teaching prevents binding attachment to the reactions of work.",
+            "Effect_E": "The individuals become free from the bondage of fruitive actions.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 31",
+            "Supporting_Verse_IDs": [
+                "BG_03_031"
+            ],
+            "Supporting_Text": "TEXT 31: Those persons who execute their duties according to My injunctions and who follow this teaching faithfully, without envy, become free from the bondage of fruitive actions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_059",
+            "Chapter": 3,
+            "Candidate_Law": "Envious rejection of divine teachings reflects a loss of knowledge.",
+            "Condition_C": "When individuals disregard divine teachings out of envy.",
+            "Relation_R": "Envious rejection of the prescribed teaching indicates the absence of genuine understanding.",
+            "Effect_E": "The individuals are considered bereft of knowledge and deluded.",
+            "Relation_Nature": "Causal",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_03_032"
+            ],
+            "Supporting_Text": "TEXT 32: But those who, out of envy, disregard these teachings and do not follow them regularly are to be considered bereft of all knowledge, befooled, and ruined in their endeavors for perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_060",
+            "Chapter": 3,
+            "Candidate_Law": "Disregarding divine teachings obstructs the pursuit of perfection.",
+            "Condition_C": "When individuals reject divine teachings and fail to follow them regularly.",
+            "Relation_R": "Disregard for the prescribed teaching undermines the path toward spiritual development.",
+            "Effect_E": "The individuals become ruined in their endeavours for perfection.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_03_032"
+            ],
+            "Supporting_Text": "TEXT 32: But those who, out of envy, disregard these teachings and do not follow them regularly are to be considered bereft of all knowledge, befooled, and ruined in their endeavors for perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_061",
+            "Chapter": 3,
+            "Candidate_Law": "Even knowledgeable individuals act according to their acquired nature.",
+            "Condition_C": "When an individual possesses knowledge but remains influenced by the acquired modes of material nature.",
+            "Relation_R": "Acquired nature continues to influence behaviour despite the presence of knowledge.",
+            "Effect_E": "The individual's actions reflect their acquired nature.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_03_033"
+            ],
+            "Supporting_Text": "TEXT 33: Even a man of knowledge acts according to his own nature, for everyone follows the nature he has acquired from the three modes. What can repression accomplish?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_062",
+            "Chapter": 3,
+            "Candidate_Law": "External repression alone cannot overcome the influence of acquired nature.",
+            "Condition_C": "When an individual attempts to suppress behaviour without addressing the underlying acquired nature.",
+            "Relation_R": "Behavioural repression alone cannot eliminate the influence of the three modes.",
+            "Effect_E": "The desired transformation cannot be achieved through repression alone.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_03_033"
+            ],
+            "Supporting_Text": "TEXT 33: Even a man of knowledge acts according to his own nature, for everyone follows the nature he has acquired from the three modes. What can repression accomplish?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_063",
+            "Chapter": 3,
+            "Candidate_Law": "Attachment and aversion govern responses to sensory objects.",
+            "Condition_C": "When the senses encounter their respective objects.",
+            "Relation_R": "Principles of attachment and aversion regulate the individual's responses to sensory experiences.",
+            "Effect_E": "Sensory engagement becomes subject to attraction and repulsion.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_03_034"
+            ],
+            "Supporting_Text": "TEXT 34: There are principles to regulate attachment and aversion pertaining to the senses and their objects. One should not come under the control of such attachment and aversion, because they are stumbling blocks on the path of self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_064",
+            "Chapter": 3,
+            "Candidate_Law": "Individuals should not become controlled by attachment and aversion.",
+            "Condition_C": "When attachment and aversion arise in relation to sensory objects.",
+            "Relation_R": "Allowing these tendencies to dominate behaviour obstructs the path of self-realization.",
+            "Effect_E": "The individual should resist their controlling influence.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_03_034"
+            ],
+            "Supporting_Text": "TEXT 34: There are principles to regulate attachment and aversion pertaining to the senses and their objects. One should not come under the control of such attachment and aversion, because they are stumbling blocks on the path of self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_065",
+            "Chapter": 3,
+            "Candidate_Law": "Attachment and aversion obstruct self-realization.",
+            "Condition_C": "When individuals allow attachment and aversion to control their behaviour.",
+            "Relation_R": "These tendencies interfere with the discipline necessary for self-realization.",
+            "Effect_E": "Progress toward self-realization is obstructed.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_03_034"
+            ],
+            "Supporting_Text": "TEXT 34: There are principles to regulate attachment and aversion pertaining to the senses and their objects. One should not come under the control of such attachment and aversion, because they are stumbling blocks on the path of self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_066",
+            "Chapter": 3,
+            "Candidate_Law": "Performing one's own prescribed duty imperfectly is preferable to performing another's duty perfectly.",
+            "Condition_C": "When an individual must choose between their own prescribed duty and another person's duty.",
+            "Relation_R": "Following one's own prescribed responsibility is preferable to adopting another's responsibility, even when the latter is performed perfectly.",
+            "Effect_E": "The individual should prioritize their own prescribed duty.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_03_035"
+            ],
+            "Supporting_Text": "TEXT 35: It is far better to discharge one’s prescribed duties, even though faultily, than another’s duties perfectly. Destruction in the course of performing one’s own duty is better than engaging in another’s duties, for to follow another’s path is dangerous.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_067",
+            "Chapter": 3,
+            "Candidate_Law": "Following another person's path is dangerous.",
+            "Condition_C": "When an individual abandons their own prescribed duty to follow another person's path.",
+            "Relation_R": "Deviation from one's own prescribed responsibility introduces danger into the individual's course of action.",
+            "Effect_E": "The alternative path becomes dangerous.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_03_035"
+            ],
+            "Supporting_Text": "TEXT 35: It is far better to discharge one’s prescribed duties, even though faultily, than another’s duties perfectly. Destruction in the course of performing one’s own duty is better than engaging in another’s duties, for to follow another’s path is dangerous.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_068",
+            "Chapter": 3,
+            "Candidate_Law": "Lust arises from contact with the material mode of passion.",
+            "Condition_C": "When an individual comes under the influence of the material mode of passion.",
+            "Relation_R": "Contact with the mode of passion gives rise to lust.",
+            "Effect_E": "Lust develops within the individual.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 37",
+            "Supporting_Verse_IDs": [
+                "BG_03_037"
+            ],
+            "Supporting_Text": "TEXT 37: The Supreme Personality of Godhead said: It is lust only, Arjuna, which is born of contact with the material mode of passion and later transformed into wrath, and which is the all-devouring sinful enemy of this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_069",
+            "Chapter": 3,
+            "Candidate_Law": "Lust transforms into wrath.",
+            "Condition_C": "When lust develops and remains influential within the individual.",
+            "Relation_R": "Lust undergoes transformation into wrath.",
+            "Effect_E": "The individual becomes affected by anger.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 37",
+            "Supporting_Verse_IDs": [
+                "BG_03_037"
+            ],
+            "Supporting_Text": "TEXT 37: The Supreme Personality of Godhead said: It is lust only, Arjuna, which is born of contact with the material mode of passion and later transformed into wrath, and which is the all-devouring sinful enemy of this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_070",
+            "Chapter": 3,
+            "Candidate_Law": "Lust functions as a destructive enemy within material existence.",
+            "Condition_C": "When lust dominates an individual's consciousness.",
+            "Relation_R": "Its insatiable and consuming nature makes it destructive to spiritual and moral development.",
+            "Effect_E": "Lust becomes an all-devouring enemy.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 37",
+            "Supporting_Verse_IDs": [
+                "BG_03_037"
+            ],
+            "Supporting_Text": "TEXT 37: The Supreme Personality of Godhead said: It is lust only, Arjuna, which is born of contact with the material mode of passion and later transformed into wrath, and which is the all-devouring sinful enemy of this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_071",
+            "Chapter": 3,
+            "Candidate_Law": "Lust obscures the living entity's consciousness in different degrees.",
+            "Condition_C": "When the living entity becomes influenced by lust.",
+            "Relation_R": "Lust covers consciousness with varying degrees of obstruction.",
+            "Effect_E": "The clarity of consciousness becomes progressively obscured.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_03_038"
+            ],
+            "Supporting_Text": "TEXT 38: As fire is covered by smoke, as a mirror is covered by dust, or as the embryo is covered by the womb, the living entity is similarly covered by different degrees of this lust.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_072",
+            "Chapter": 3,
+            "Candidate_Law": "Lust covers the pure consciousness of the living entity.",
+            "Condition_C": "When lust becomes established within the living entity.",
+            "Relation_R": "Lust acts as an obstruction to the individual's pure consciousness.",
+            "Effect_E": "The living entity's pure consciousness becomes covered.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 39",
+            "Supporting_Verse_IDs": [
+                "BG_03_039"
+            ],
+            "Supporting_Text": "TEXT 39: Thus the wise living entity’s pure consciousness becomes covered by his eternal enemy in the form of lust, which is never satisfied and which burns like fire.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_073",
+            "Chapter": 3,
+            "Candidate_Law": "Lust is insatiable and continually consumes the individual.",
+            "Condition_C": "When an individual becomes dominated by lust.",
+            "Relation_R": "Its insatiable nature perpetuates the desire for further gratification.",
+            "Effect_E": "The individual remains exposed to an ever-consuming desire.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 39",
+            "Supporting_Verse_IDs": [
+                "BG_03_039"
+            ],
+            "Supporting_Text": "TEXT 39: Thus the wise living entity’s pure consciousness becomes covered by his eternal enemy in the form of lust, which is never satisfied and which burns like fire.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_074",
+            "Chapter": 3,
+            "Candidate_Law": "The senses, mind, and intelligence provide locations through which lust operates.",
+            "Condition_C": "When lust influences an individual.",
+            "Relation_R": "The senses, mind, and intelligence serve as its principal seats of operation.",
+            "Effect_E": "Lust gains access to the individual's cognitive and sensory faculties.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_03_040"
+            ],
+            "Supporting_Text": "TEXT 40: The senses, the mind and the intelligence are the sitting places of this lust. Through them lust covers the real knowledge of the living entity and bewilders him.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_075",
+            "Chapter": 3,
+            "Candidate_Law": "Lust obscures knowledge and produces bewilderment through the senses, mind, and intelligence.",
+            "Condition_C": "When lust operates through the senses, mind, and intelligence.",
+            "Relation_R": "Lust obstructs access to genuine knowledge by influencing these faculties.",
+            "Effect_E": "The individual's knowledge becomes covered and the individual becomes bewildered.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_03_040"
+            ],
+            "Supporting_Text": "TEXT 40: The senses, the mind and the intelligence are the sitting places of this lust. Through them lust covers the real knowledge of the living entity and bewilders him.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_076",
+            "Chapter": 3,
+            "Candidate_Law": "Lust should be restrained at the outset through regulation of the senses.",
+            "Condition_C": "When an individual recognizes the destructive influence of lust.",
+            "Relation_R": "Early regulation of the senses prevents lust from developing unchecked.",
+            "Effect_E": "The individual gains control over this destructive tendency.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 41",
+            "Supporting_Verse_IDs": [
+                "BG_03_041"
+            ],
+            "Supporting_Text": "TEXT 41: Therefore, O Arjuna, best of the Bhāratas, in the very beginning curb this great symbol of sin [lust] by regulating the senses, and slay this destroyer of knowledge and self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_18"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_077",
+            "Chapter": 3,
+            "Candidate_Law": "Lust destroys knowledge and obstructs self-realization.",
+            "Condition_C": "When lust dominates the individual.",
+            "Relation_R": "Its influence destroys knowledge and interferes with the process of self-realization.",
+            "Effect_E": "The individual's knowledge and capacity for self-realization are threatened.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 41",
+            "Supporting_Verse_IDs": [
+                "BG_03_041"
+            ],
+            "Supporting_Text": "TEXT 41: Therefore, O Arjuna, best of the Bhāratas, in the very beginning curb this great symbol of sin [lust] by regulating the senses, and slay this destroyer of knowledge and self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_078",
+            "Chapter": 3,
+            "Candidate_Law": "The mind is superior to the senses.",
+            "Condition_C": "When comparing the hierarchy of the material faculties.",
+            "Relation_R": "The mind occupies a higher position than the working senses.",
+            "Effect_E": "The mind exercises a superior position within the stated hierarchy.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_03_042"
+            ],
+            "Supporting_Text": "TEXT 42: The working senses are superior to dull matter; mind is higher than the senses; intelligence is still higher than the mind; and he [the soul] is even higher than the intelligence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_079",
+            "Chapter": 3,
+            "Candidate_Law": "Intelligence is superior to the mind.",
+            "Condition_C": "When comparing the hierarchy of internal faculties.",
+            "Relation_R": "Intelligence occupies a higher position than the mind.",
+            "Effect_E": "Intelligence has a superior position within the stated hierarchy.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_03_042"
+            ],
+            "Supporting_Text": "TEXT 42: The working senses are superior to dull matter; mind is higher than the senses; intelligence is still higher than the mind; and he [the soul] is even higher than the intelligence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_080",
+            "Chapter": 3,
+            "Candidate_Law": "The soul is superior to intelligence.",
+            "Condition_C": "When comparing the soul with the material faculties.",
+            "Relation_R": "The soul transcends the hierarchy of the senses, mind, and intelligence.",
+            "Effect_E": "The soul occupies the highest position in the stated hierarchy.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_03_042"
+            ],
+            "Supporting_Text": "TEXT 42: The working senses are superior to dull matter; mind is higher than the senses; intelligence is still higher than the mind; and he [the soul] is even higher than the intelligence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_081",
+            "Chapter": 3,
+            "Candidate_Law": "The self is transcendental to the material senses, mind, and intelligence.",
+            "Condition_C": "When an individual understands the nature of the self.",
+            "Relation_R": "The self is ontologically distinct from and superior to the material faculties.",
+            "Effect_E": "The individual recognizes the transcendental position of the self.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 43",
+            "Supporting_Verse_IDs": [
+                "BG_03_043"
+            ],
+            "Supporting_Text": "TEXT 43: Thus knowing oneself to be transcendental to the material senses, mind and intelligence, O mighty-armed Arjuna, one should steady the mind by deliberate spiritual intelligence [Kṛṣṇa consciousness] and thus – by spiritual strength – conquer this insatiable enemy known as lust.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_082",
+            "Chapter": 3,
+            "Candidate_Law": "Spiritual intelligence can be used to steady the mind.",
+            "Condition_C": "When an individual recognizes the transcendental nature of the self.",
+            "Relation_R": "Deliberate spiritual intelligence provides the means to stabilize the mind.",
+            "Effect_E": "The mind becomes steady through spiritual discipline.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 43",
+            "Supporting_Verse_IDs": [
+                "BG_03_043"
+            ],
+            "Supporting_Text": "TEXT 43: Thus knowing oneself to be transcendental to the material senses, mind and intelligence, O mighty-armed Arjuna, one should steady the mind by deliberate spiritual intelligence [Kṛṣṇa consciousness] and thus – by spiritual strength – conquer this insatiable enemy known as lust.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_18"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH03_083",
+            "Chapter": 3,
+            "Candidate_Law": "Spiritual strength enables the conquest of lust.",
+            "Condition_C": "When an individual steadies the mind through spiritual intelligence.",
+            "Relation_R": "Recognition of the self's transcendental nature provides spiritual strength to overcome lust.",
+            "Effect_E": "The individual can conquer the insatiable enemy of lust.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 43",
+            "Supporting_Verse_IDs": [
+                "BG_03_043"
+            ],
+            "Supporting_Text": "TEXT 43: Thus knowing oneself to be transcendental to the material senses, mind and intelligence, O mighty-armed Arjuna, one should steady the mind by deliberate spiritual intelligence [Kṛṣṇa consciousness] and thus – by spiritual strength – conquer this insatiable enemy known as lust.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH03_18"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH03_01",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Multiple Paths to Self-Realization",
+            "Description": "Self-realization may be pursued through distinct approaches, including empirical philosophical speculation and devotional service, each representing a recognized orientation toward understanding the self.",
+            "Constituent_FGLs": [
+                "FGL_CH03_001"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_03_003"
+            ],
+            "Supporting_Text": "TEXT 3: The Supreme Personality of Godhead said: O sinless Arjuna, I have already explained that there are two classes of men who try to realize the self. Some are inclined to understand it by empirical, philosophical speculation, and others by devotional service."
+        },
+        {
+            "CPL_ID": "CPL_CH03_02",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Insufficiency of Mere Renunciation",
+            "Description": "Abstention from action and renunciation alone cannot guarantee freedom from reactions or spiritual perfection. Genuine spiritual attainment requires more than external withdrawal from activity.",
+            "Constituent_FGLs": [
+                "FGL_CH03_002",
+                "FGL_CH03_003"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_03_004"
+            ],
+            "Supporting_Text": "TEXT 4: Not by merely abstaining from work can one achieve freedom from reaction, nor by renunciation alone can one attain perfection."
+        },
+        {
+            "CPL_ID": "CPL_CH03_03",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Compelling Influence of Material Nature",
+            "Description": "Every embodied individual remains influenced by the acquired qualities of material nature, which continuously shape behaviour and make complete inactivity impossible. Even knowledgeable individuals remain subject to their acquired nature, and external repression alone cannot eliminate this influence.",
+            "Constituent_FGLs": [
+                "FGL_CH03_004",
+                "FGL_CH03_005",
+                "FGL_CH03_061",
+                "FGL_CH03_062"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_03_005",
+                "BG_03_033"
+            ],
+            "Supporting_Text": "TEXT 5: Everyone is forced to act helplessly according to the qualities he has acquired from the modes of material nature; therefore no one can refrain from doing something, not even for a moment.\nTEXT 33: Even a man of knowledge acts according to his own nature, for everyone follows the nature he has acquired from the three modes. What can repression accomplish?"
+        },
+        {
+            "CPL_ID": "CPL_CH03_04",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Genuine Self-Control Through Mental Regulation",
+            "Description": "Authentic self-control requires internal mental discipline rather than merely external restraint. Sincere regulation of the senses through the mind, combined with unattached action, is superior to hypocritical restraint accompanied by mental attachment.",
+            "Constituent_FGLs": [
+                "FGL_CH03_006",
+                "FGL_CH03_007",
+                "FGL_CH03_008"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_03_006",
+                "BG_03_007"
+            ],
+            "Supporting_Text": "TEXT 6: One who restrains the senses of action but whose mind dwells on sense objects certainly deludes himself and is called a pretender.\nTEXT 7: On the other hand, if a sincere person tries to control the active senses by the mind and begins karma-yoga [in Kṛṣṇa consciousness] without attachment, he is by far superior."
+        },
+        {
+            "CPL_ID": "CPL_CH03_05",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Necessity of Action and Prescribed Duty",
+            "Description": "Work is necessary for maintaining embodied existence, and performing one's prescribed duty is preferable to complete inactivity.",
+            "Constituent_FGLs": [
+                "FGL_CH03_009",
+                "FGL_CH03_010"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_03_008"
+            ],
+            "Supporting_Text": "TEXT 8: Perform your prescribed duty, for doing so is better than not working. One cannot even maintain one’s physical body without work."
+        },
+        {
+            "CPL_ID": "CPL_CH03_06",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Sacrificial and Surrendered Action as Freedom from Bondage",
+            "Description": "Work should be performed as sacrifice for Vishnu and surrendered to the Supreme. Action dedicated to divine satisfaction, free from personal profit-seeking, proprietorship, and lethargy, provides a path to freedom from material bondage.",
+            "Constituent_FGLs": [
+                "FGL_CH03_011",
+                "FGL_CH03_012",
+                "FGL_CH03_013",
+                "FGL_CH03_053",
+                "FGL_CH03_054",
+                "FGL_CH03_055",
+                "FGL_CH03_056",
+                "FGL_CH03_057"
+            ],
+            "Constituent_Count": 8,
+            "Supporting_Verse_IDs": [
+                "BG_03_009",
+                "BG_03_030"
+            ],
+            "Supporting_Text": "TEXT 9: Work done as a sacrifice for Viṣṇu has to be performed; otherwise work causes bondage in this material world. Therefore, O son of Kuntī, perform your prescribed duties for His satisfaction, and in that way you will always remain free from bondage.\nTEXT 30: Therefore, O Arjuna, surrendering all your works unto Me, with full knowledge of Me, without desires for profit, with no claims to proprietorship, and free from lethargy, fight."
+        },
+        {
+            "CPL_ID": "CPL_CH03_07",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Divine Origin and Sacrificial Foundation of Cosmic Order",
+            "Description": "The sacrificial order is established within creation. Prescribed duties originate through Vedic injunctions, the Vedas are manifested from the Supreme Personality of Godhead, and the all-pervading Transcendence is eternally situated in sacrificial action. Sacrifice also supports the processes associated with material well-being and liberation.",
+            "Constituent_FGLs": [
+                "FGL_CH03_014",
+                "FGL_CH03_015",
+                "FGL_CH03_024",
+                "FGL_CH03_025",
+                "FGL_CH03_026",
+                "FGL_CH03_027",
+                "FGL_CH03_028"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_03_010",
+                "BG_03_014",
+                "BG_03_015"
+            ],
+            "Supporting_Text": "TEXT 10: In the beginning of creation, the Lord of all creatures sent forth generations of men and demigods, along with sacrifices for Viṣṇu, and blessed them by saying, “Be thou happy by this yajña [sacrifice] because its performance will bestow upon you everything desirable for living happily and achieving liberation.”\nTEXT 14: All living bodies subsist on food grains, which are produced from rains. Rains are produced by performance of yajña [sacrifice], and yajña is born of prescribed duties.\nTEXT 15: Regulated activities are prescribed in the Vedas, and the Vedas are directly manifested from the Supreme Personality of Godhead. Consequently the all-pervading Transcendence is eternally situated in acts of sacrifice."
+        },
+        {
+            "CPL_ID": "CPL_CH03_08",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Reciprocal Sacrifice and Collective Prosperity",
+            "Description": "Human beings and demigods participate in a reciprocal relationship sustained through sacrificial offerings. Cooperation produces prosperity, while enjoying benefits without reciprocal offering constitutes a violation of this order.",
+            "Constituent_FGLs": [
+                "FGL_CH03_016",
+                "FGL_CH03_017",
+                "FGL_CH03_018",
+                "FGL_CH03_019"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_03_011",
+                "BG_03_012"
+            ],
+            "Supporting_Text": "TEXT 11: The demigods, being pleased by sacrifices, will also please you, and thus, by cooperation between men and demigods, prosperity will reign for all.\nTEXT 12: In charge of the various necessities of life, the demigods, being satisfied by the performance of yajña [sacrifice], will supply all necessities to you. But he who enjoys such gifts without offering them to the demigods in return is certainly a thief."
+        },
+        {
+            "CPL_ID": "CPL_CH03_09",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Sacrificial Interdependence in Material Sustenance",
+            "Description": "The maintenance of embodied life depends on food grains, whose production is associated with rainfall, which in turn is sustained through sacrifice. Food offered through sacrifice also distinguishes devotional consumption from self-centred consumption.",
+            "Constituent_FGLs": [
+                "FGL_CH03_020",
+                "FGL_CH03_021",
+                "FGL_CH03_022",
+                "FGL_CH03_023"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_03_013",
+                "BG_03_014"
+            ],
+            "Supporting_Text": "TEXT 13: The devotees of the Lord are released from all kinds of sins because they eat food which is offered first for sacrifice. Others, who prepare food for personal sense enjoyment, verily eat only sin.\nTEXT 14: All living bodies subsist on food grains, which are produced from rains. Rains are produced by performance of yajña [sacrifice], and yajña is born of prescribed duties."
+        },
+        {
+            "CPL_ID": "CPL_CH03_10",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Self-Sufficiency Through Self-Realization",
+            "Description": "Individuals who attain satisfaction in the Self become inwardly fulfilled and are no longer motivated by personal fulfilment through prescribed duties or dependent on other living beings. Their relationship with duty differs from that of individuals who remain driven by unmet personal needs.",
+            "Constituent_FGLs": [
+                "FGL_CH03_031",
+                "FGL_CH03_032",
+                "FGL_CH03_033",
+                "FGL_CH03_034",
+                "FGL_CH03_035"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_03_017",
+                "BG_03_018"
+            ],
+            "Supporting_Text": "TEXT 17: But for one who takes pleasure in the Self, whose human life is one of self-realization, and who is satisfied in the Self only, fully satiated – for him there is no duty.\nTEXT 18: A self-realized man has no purpose to fulfill in the discharge of his prescribed duties, nor has he any reason not to perform such work. Nor has he any need to depend on any other living being."
+        },
+        {
+            "CPL_ID": "CPL_CH03_11",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Attaining Spiritual Perfection Through Unattached Duty",
+            "Description": "Performing prescribed duties without attachment to their fruits provides a means of attaining the Supreme. The performance of duty can itself become a path to spiritual perfection.",
+            "Constituent_FGLs": [
+                "FGL_CH03_036",
+                "FGL_CH03_037"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_03_019",
+                "BG_03_020"
+            ],
+            "Supporting_Text": "TEXT 19: Therefore, without being attached to the fruits of activities, one should act as a matter of duty, for by working without attachment one attains the Supreme.\nTEXT 20: Kings such as Janaka attained perfection solely by performance of prescribed duties. Therefore, just for the sake of educating the people in general, you should perform your work."
+        },
+        {
+            "CPL_ID": "CPL_CH03_12",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Exemplary Action and Social Responsibility",
+            "Description": "The conduct of influential individuals establishes behavioural standards that are followed by society. Exemplary individuals should therefore perform their duties even without personal necessity, because their actions influence others and contribute to social and cosmic stability.",
+            "Constituent_FGLs": [
+                "FGL_CH03_038",
+                "FGL_CH03_039",
+                "FGL_CH03_040",
+                "FGL_CH03_041",
+                "FGL_CH03_042",
+                "FGL_CH03_043",
+                "FGL_CH03_044",
+                "FGL_CH03_045"
+            ],
+            "Constituent_Count": 8,
+            "Supporting_Verse_IDs": [
+                "BG_03_020",
+                "BG_03_021",
+                "BG_03_022",
+                "BG_03_023",
+                "BG_03_024"
+            ],
+            "Supporting_Text": "TEXT 20: Kings such as Janaka attained perfection solely by performance of prescribed duties. Therefore, just for the sake of educating the people in general, you should perform your work.\nTEXT 21: Whatever action a great man performs, common men follow. And whatever standards he sets by exemplary acts, all the world pursues.\nTEXT 22: O son of Pṛthā, there is no work prescribed for Me within all the three planetary systems. Nor am I in want of anything, nor have I a need to obtain anything – and yet I am engaged in prescribed duties.\nTEXT 23: For if I ever failed to engage in carefully performing prescribed duties, O Pārtha, certainly all men would follow My path.\nTEXT 24: If I did not perform prescribed duties, all these worlds would be put to ruination. I would be the cause of creating unwanted population, and I would thereby destroy the peace of all living beings."
+        },
+        {
+            "CPL_ID": "CPL_CH03_13",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Gradual Guidance Through Unattached and Devotional Action",
+            "Description": "The wise should guide individuals who remain attached to fruitive action through exemplary unattached conduct and gradual devotional engagement, rather than abruptly disrupting their existing activities or understanding.",
+            "Constituent_FGLs": [
+                "FGL_CH03_046",
+                "FGL_CH03_047",
+                "FGL_CH03_048",
+                "FGL_CH03_052"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_03_025",
+                "BG_03_026",
+                "BG_03_029"
+            ],
+            "Supporting_Text": "TEXT 25: As the ignorant perform their duties with attachment to results, the learned may similarly act, but without attachment, for the sake of leading people on the right path.\nTEXT 26: So as not to disrupt the minds of ignorant men attached to the fruitive results of prescribed duties, a learned person should not induce them to stop work. Rather, by working in the spirit of devotion, he should engage them in all sorts of activities [for the gradual development of Kṛṣṇa consciousness].\nTEXT 29: Bewildered by the modes of material nature, the ignorant fully engage themselves in material activities and become attached. But the wise should not unsettle them, although these duties are inferior due to the performers’ lack of knowledge."
+        },
+        {
+            "CPL_ID": "CPL_CH03_14",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Distinction Between Apparent and Material Agency",
+            "Description": "False ego causes the living entity to identify itself as the independent doer, although material activities are carried out through the three modes of material nature. Knowledge of the Absolute Truth enables discrimination between devotional work and fruitive action.",
+            "Constituent_FGLs": [
+                "FGL_CH03_049",
+                "FGL_CH03_050",
+                "FGL_CH03_051"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_03_027",
+                "BG_03_028"
+            ],
+            "Supporting_Text": "TEXT 27: The spirit soul bewildered by the influence of false ego thinks himself the doer of activities that are in actuality carried out by the three modes of material nature.\nTEXT 28: One who is in knowledge of the Absolute Truth, O mighty-armed, does not engage himself in the senses and sense gratification, knowing well the differences between work in devotion and work for fruitive results."
+        },
+        {
+            "CPL_ID": "CPL_CH03_15",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Consequences of Adherence to or Rejection of Divine Instruction",
+            "Description": "Faithful adherence to divine instructions without envy liberates individuals from fruitive bondage, whereas envious rejection of these teachings reflects ignorance and obstructs the pursuit of perfection.",
+            "Constituent_FGLs": [
+                "FGL_CH03_058",
+                "FGL_CH03_059",
+                "FGL_CH03_060"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_03_031",
+                "BG_03_032"
+            ],
+            "Supporting_Text": "TEXT 31: Those persons who execute their duties according to My injunctions and who follow this teaching faithfully, without envy, become free from the bondage of fruitive actions.\nTEXT 32: But those who, out of envy, disregard these teachings and do not follow them regularly are to be considered bereft of all knowledge, befooled, and ruined in their endeavors for perfection."
+        },
+        {
+            "CPL_ID": "CPL_CH03_16",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Obstructive Influence of Attachment and Aversion",
+            "Description": "Attachment and aversion regulate responses to sensory objects but become obstacles when allowed to control behaviour. Individuals should avoid their controlling influence and follow their own prescribed duties rather than adopting another person's path.",
+            "Constituent_FGLs": [
+                "FGL_CH03_063",
+                "FGL_CH03_064",
+                "FGL_CH03_065",
+                "FGL_CH03_066",
+                "FGL_CH03_067"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_03_034",
+                "BG_03_035"
+            ],
+            "Supporting_Text": "TEXT 34: There are principles to regulate attachment and aversion pertaining to the senses and their objects. One should not come under the control of such attachment and aversion, because they are stumbling blocks on the path of self-realization.\nTEXT 35: It is far better to discharge one’s prescribed duties, even though faultily, than another’s duties perfectly. Destruction in the course of performing one’s own duty is better than engaging in another’s duties, for to follow another’s path is dangerous."
+        },
+        {
+            "CPL_ID": "CPL_CH03_17",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Origin and Cognitive Destruction of Lust",
+            "Description": "Lust arises from the mode of passion and can transform into wrath. Its insatiable nature makes it destructive, and it progressively covers pure consciousness, obstructs knowledge, and operates through the senses, mind, and intelligence.",
+            "Constituent_FGLs": [
+                "FGL_CH03_068",
+                "FGL_CH03_069",
+                "FGL_CH03_070",
+                "FGL_CH03_071",
+                "FGL_CH03_072",
+                "FGL_CH03_073",
+                "FGL_CH03_074",
+                "FGL_CH03_075",
+                "FGL_CH03_077"
+            ],
+            "Constituent_Count": 9,
+            "Supporting_Verse_IDs": [
+                "BG_03_037",
+                "BG_03_038",
+                "BG_03_039",
+                "BG_03_040",
+                "BG_03_041"
+            ],
+            "Supporting_Text": "TEXT 37: The Supreme Personality of Godhead said: It is lust only, Arjuna, which is born of contact with the material mode of passion and later transformed into wrath, and which is the all-devouring sinful enemy of this world.\nTEXT 38: As fire is covered by smoke, as a mirror is covered by dust, or as the embryo is covered by the womb, the living entity is similarly covered by different degrees of this lust.\nTEXT 39: Thus the wise living entity’s pure consciousness becomes covered by his eternal enemy in the form of lust, which is never satisfied and which burns like fire.\nTEXT 40: The senses, the mind and the intelligence are the sitting places of this lust. Through them lust covers the real knowledge of the living entity and bewilders him.\nTEXT 41: Therefore, O Arjuna, best of the Bhāratas, in the very beginning curb this great symbol of sin [lust] by regulating the senses, and slay this destroyer of knowledge and self-realization."
+        },
+        {
+            "CPL_ID": "CPL_CH03_18",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of Spiritual Discipline for Conquering Lust",
+            "Description": "Regulation of the senses, deliberate spiritual intelligence, and recognition of the transcendental nature of the self provide the means to restrain and ultimately conquer lust.",
+            "Constituent_FGLs": [
+                "FGL_CH03_076",
+                "FGL_CH03_082",
+                "FGL_CH03_083"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_03_041",
+                "BG_03_043"
+            ],
+            "Supporting_Text": "TEXT 41: Therefore, O Arjuna, best of the Bhāratas, in the very beginning curb this great symbol of sin [lust] by regulating the senses, and slay this destroyer of knowledge and self-realization.\nTEXT 43: Thus knowing oneself to be transcendental to the material senses, mind and intelligence, O mighty-armed Arjuna, one should steady the mind by deliberate spiritual intelligence [Kṛṣṇa consciousness] and thus – by spiritual strength – conquer this insatiable enemy known as lust."
+        },
+        {
+            "CPL_ID": "CPL_CH03_19",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Transcendental Hierarchy of the Self",
+            "Description": "The senses, mind, intelligence, and soul occupy a hierarchical order in which the mind is superior to the senses, intelligence is superior to the mind, and the soul transcends all three material faculties.",
+            "Constituent_FGLs": [
+                "FGL_CH03_078",
+                "FGL_CH03_079",
+                "FGL_CH03_080",
+                "FGL_CH03_081"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_03_042",
+                "BG_03_043"
+            ],
+            "Supporting_Text": "TEXT 42: The working senses are superior to dull matter; mind is higher than the senses; intelligence is still higher than the mind; and he [the soul] is even higher than the intelligence.\nTEXT 43: Thus knowing oneself to be transcendental to the material senses, mind and intelligence, O mighty-armed Arjuna, one should steady the mind by deliberate spiritual intelligence [Kṛṣṇa consciousness] and thus – by spiritual strength – conquer this insatiable enemy known as lust."
+        },
+        {
+            "CPL_ID": "CPL_CH03_20",
+            "Chapter": 3,
+            "Canonical_Philosophical_Law": "Law of the Futility of Sense-Centred Existence and Neglect of Sacrificial Duty",
+            "Description": "Failure to follow the Vedic sacrificial cycle constitutes a sinful departure from the established order, while a human life devoted exclusively to sensory satisfaction is considered purposeless.",
+            "Constituent_FGLs": [
+                "FGL_CH03_029",
+                "FGL_CH03_030"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_03_016"
+            ],
+            "Supporting_Text": "TEXT 16: My dear Arjuna, one who does not follow in human life the cycle of sacrifice thus established by the Vedas certainly leads a life full of sin. Living only for the satisfaction of the senses, such a person lives in vain."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH03_001",
+            "CPL_ID": "CPL_CH03_01"
+        },
+        {
+            "FGL_ID": "FGL_CH03_002",
+            "CPL_ID": "CPL_CH03_02"
+        },
+        {
+            "FGL_ID": "FGL_CH03_003",
+            "CPL_ID": "CPL_CH03_02"
+        },
+        {
+            "FGL_ID": "FGL_CH03_004",
+            "CPL_ID": "CPL_CH03_03"
+        },
+        {
+            "FGL_ID": "FGL_CH03_005",
+            "CPL_ID": "CPL_CH03_03"
+        },
+        {
+            "FGL_ID": "FGL_CH03_006",
+            "CPL_ID": "CPL_CH03_04"
+        },
+        {
+            "FGL_ID": "FGL_CH03_007",
+            "CPL_ID": "CPL_CH03_04"
+        },
+        {
+            "FGL_ID": "FGL_CH03_008",
+            "CPL_ID": "CPL_CH03_04"
+        },
+        {
+            "FGL_ID": "FGL_CH03_009",
+            "CPL_ID": "CPL_CH03_05"
+        },
+        {
+            "FGL_ID": "FGL_CH03_010",
+            "CPL_ID": "CPL_CH03_05"
+        },
+        {
+            "FGL_ID": "FGL_CH03_011",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_012",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_013",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_014",
+            "CPL_ID": "CPL_CH03_07"
+        },
+        {
+            "FGL_ID": "FGL_CH03_015",
+            "CPL_ID": "CPL_CH03_07"
+        },
+        {
+            "FGL_ID": "FGL_CH03_016",
+            "CPL_ID": "CPL_CH03_08"
+        },
+        {
+            "FGL_ID": "FGL_CH03_017",
+            "CPL_ID": "CPL_CH03_08"
+        },
+        {
+            "FGL_ID": "FGL_CH03_018",
+            "CPL_ID": "CPL_CH03_08"
+        },
+        {
+            "FGL_ID": "FGL_CH03_019",
+            "CPL_ID": "CPL_CH03_08"
+        },
+        {
+            "FGL_ID": "FGL_CH03_020",
+            "CPL_ID": "CPL_CH03_09"
+        },
+        {
+            "FGL_ID": "FGL_CH03_021",
+            "CPL_ID": "CPL_CH03_09"
+        },
+        {
+            "FGL_ID": "FGL_CH03_022",
+            "CPL_ID": "CPL_CH03_09"
+        },
+        {
+            "FGL_ID": "FGL_CH03_023",
+            "CPL_ID": "CPL_CH03_09"
+        },
+        {
+            "FGL_ID": "FGL_CH03_024",
+            "CPL_ID": "CPL_CH03_07"
+        },
+        {
+            "FGL_ID": "FGL_CH03_025",
+            "CPL_ID": "CPL_CH03_07"
+        },
+        {
+            "FGL_ID": "FGL_CH03_026",
+            "CPL_ID": "CPL_CH03_07"
+        },
+        {
+            "FGL_ID": "FGL_CH03_027",
+            "CPL_ID": "CPL_CH03_07"
+        },
+        {
+            "FGL_ID": "FGL_CH03_028",
+            "CPL_ID": "CPL_CH03_07"
+        },
+        {
+            "FGL_ID": "FGL_CH03_029",
+            "CPL_ID": "CPL_CH03_20"
+        },
+        {
+            "FGL_ID": "FGL_CH03_030",
+            "CPL_ID": "CPL_CH03_20"
+        },
+        {
+            "FGL_ID": "FGL_CH03_031",
+            "CPL_ID": "CPL_CH03_10"
+        },
+        {
+            "FGL_ID": "FGL_CH03_032",
+            "CPL_ID": "CPL_CH03_10"
+        },
+        {
+            "FGL_ID": "FGL_CH03_033",
+            "CPL_ID": "CPL_CH03_10"
+        },
+        {
+            "FGL_ID": "FGL_CH03_034",
+            "CPL_ID": "CPL_CH03_10"
+        },
+        {
+            "FGL_ID": "FGL_CH03_035",
+            "CPL_ID": "CPL_CH03_10"
+        },
+        {
+            "FGL_ID": "FGL_CH03_036",
+            "CPL_ID": "CPL_CH03_11"
+        },
+        {
+            "FGL_ID": "FGL_CH03_037",
+            "CPL_ID": "CPL_CH03_11"
+        },
+        {
+            "FGL_ID": "FGL_CH03_038",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_039",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_040",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_041",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_042",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_043",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_044",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_045",
+            "CPL_ID": "CPL_CH03_12"
+        },
+        {
+            "FGL_ID": "FGL_CH03_046",
+            "CPL_ID": "CPL_CH03_13"
+        },
+        {
+            "FGL_ID": "FGL_CH03_047",
+            "CPL_ID": "CPL_CH03_13"
+        },
+        {
+            "FGL_ID": "FGL_CH03_048",
+            "CPL_ID": "CPL_CH03_13"
+        },
+        {
+            "FGL_ID": "FGL_CH03_049",
+            "CPL_ID": "CPL_CH03_14"
+        },
+        {
+            "FGL_ID": "FGL_CH03_050",
+            "CPL_ID": "CPL_CH03_14"
+        },
+        {
+            "FGL_ID": "FGL_CH03_051",
+            "CPL_ID": "CPL_CH03_14"
+        },
+        {
+            "FGL_ID": "FGL_CH03_052",
+            "CPL_ID": "CPL_CH03_13"
+        },
+        {
+            "FGL_ID": "FGL_CH03_053",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_054",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_055",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_056",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_057",
+            "CPL_ID": "CPL_CH03_06"
+        },
+        {
+            "FGL_ID": "FGL_CH03_058",
+            "CPL_ID": "CPL_CH03_15"
+        },
+        {
+            "FGL_ID": "FGL_CH03_059",
+            "CPL_ID": "CPL_CH03_15"
+        },
+        {
+            "FGL_ID": "FGL_CH03_060",
+            "CPL_ID": "CPL_CH03_15"
+        },
+        {
+            "FGL_ID": "FGL_CH03_061",
+            "CPL_ID": "CPL_CH03_03"
+        },
+        {
+            "FGL_ID": "FGL_CH03_062",
+            "CPL_ID": "CPL_CH03_03"
+        },
+        {
+            "FGL_ID": "FGL_CH03_063",
+            "CPL_ID": "CPL_CH03_16"
+        },
+        {
+            "FGL_ID": "FGL_CH03_064",
+            "CPL_ID": "CPL_CH03_16"
+        },
+        {
+            "FGL_ID": "FGL_CH03_065",
+            "CPL_ID": "CPL_CH03_16"
+        },
+        {
+            "FGL_ID": "FGL_CH03_066",
+            "CPL_ID": "CPL_CH03_16"
+        },
+        {
+            "FGL_ID": "FGL_CH03_067",
+            "CPL_ID": "CPL_CH03_16"
+        },
+        {
+            "FGL_ID": "FGL_CH03_068",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_069",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_070",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_071",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_072",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_073",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_074",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_075",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_076",
+            "CPL_ID": "CPL_CH03_18"
+        },
+        {
+            "FGL_ID": "FGL_CH03_077",
+            "CPL_ID": "CPL_CH03_17"
+        },
+        {
+            "FGL_ID": "FGL_CH03_078",
+            "CPL_ID": "CPL_CH03_19"
+        },
+        {
+            "FGL_ID": "FGL_CH03_079",
+            "CPL_ID": "CPL_CH03_19"
+        },
+        {
+            "FGL_ID": "FGL_CH03_080",
+            "CPL_ID": "CPL_CH03_19"
+        },
+        {
+            "FGL_ID": "FGL_CH03_081",
+            "CPL_ID": "CPL_CH03_19"
+        },
+        {
+            "FGL_ID": "FGL_CH03_082",
+            "CPL_ID": "CPL_CH03_18"
+        },
+        {
+            "FGL_ID": "FGL_CH03_083",
+            "CPL_ID": "CPL_CH03_18"
+        }
+    ]
+}

@@ -1,0 +1,1049 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 12,
+    "Statistics": {
+        "Total_FGLs": 35,
+        "Total_CPLs": 10,
+        "Total_Mappings": 35,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 3,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 61,
+        "CPL_Verse_Associations": 40,
+        "Distinct_Supporting_Verses": 20
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH12_001",
+            "Chapter": 12,
+            "Candidate_Law": "A devotee who fixes the mind on the personal form of the Supreme Lord with transcendental faith and continuous worship is considered the most perfect practitioner.",
+            "Condition_C": "When a person fixes the mind on the personal form of the Supreme Lord with transcendental faith and remains continuously engaged in worship.",
+            "Relation_R": "Supreme Lord recognizes unwavering personal devotion as the highest form of devotional engagement.",
+            "Effect_E": "The devotee is regarded as the most perfect practitioner.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_12_002"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: Those who fix their minds on My personal form and are always engaged in worshiping Me with great and transcendental faith are considered by Me to be most perfect.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_002",
+            "Chapter": 12,
+            "Candidate_Law": "The unmanifested Absolute is characterized as beyond sensory perception, all-pervading, inconceivable, unchanging, fixed, and immovable.",
+            "Condition_C": "When the Absolute Truth is understood through its unmanifested and impersonal conception.",
+            "Relation_R": "The unmanifested Absolute possesses transcendental attributes that distinguish it from perceptible and changing phenomena.",
+            "Effect_E": "It is understood as beyond the senses, all-pervading, inconceivable, unchanging, fixed, and immovable.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_12_003"
+            ],
+            "Supporting_Text": "TEXTS 3-4: But those who fully worship the unmanifested, that which lies beyond the perception of the senses, the all-pervading, inconceivable, unchanging, fixed and immovable – the impersonal conception of the Absolute Truth – by controlling the various senses and being equally disposed to everyone, such persons, engaged in the welfare of all, at last achieve Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_003",
+            "Chapter": 12,
+            "Candidate_Law": "Worshippers of the unmanifested Absolute can attain the Supreme by controlling their senses, maintaining equal disposition toward all beings, and working for universal welfare.",
+            "Condition_C": "When practitioners worship the unmanifested Absolute while controlling their senses, treating all beings equally, and engaging in the welfare of all.",
+            "Relation_R": "Disciplined impersonal worship combined with universal equanimity and benevolent action constitutes a valid path toward the Supreme.",
+            "Effect_E": "Such practitioners ultimately attain the Supreme.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 3-4",
+            "Supporting_Verse_IDs": [
+                "BG_12_003",
+                "BG_12_004"
+            ],
+            "Supporting_Text": "TEXTS 3-4: But those who fully worship the unmanifested, that which lies beyond the perception of the senses, the all-pervading, inconceivable, unchanging, fixed and immovable – the impersonal conception of the Absolute Truth – by controlling the various senses and being equally disposed to everyone, such persons, engaged in the welfare of all, at last achieve Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_004",
+            "Chapter": 12,
+            "Candidate_Law": "The path of realizing the unmanifested Absolute is especially difficult for embodied beings.",
+            "Condition_C": "When embodied beings pursue realization of the unmanifested and impersonal feature of the Supreme.",
+            "Relation_R": "The absence of a directly perceptible personal object of devotion makes this discipline particularly difficult for embodied practitioners.",
+            "Effect_E": "Progress along the impersonal path becomes troublesome and difficult.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_12_005"
+            ],
+            "Supporting_Text": "TEXT 5: For those whose minds are attached to the unmanifested, impersonal feature of the Supreme, advancement is very troublesome. To make progress in that discipline is always difficult for those who are embodied.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_005",
+            "Chapter": 12,
+            "Candidate_Law": "Those who surrender all activities to the Supreme Lord and engage in unwavering devotional service are delivered by Him from the cycle of birth and death.",
+            "Condition_C": "When devotees surrender all activities to the Supreme Lord, serve Him without deviation, and continually meditate upon Him with their minds fixed on Him.",
+            "Relation_R": "The Supreme Lord personally assumes the role of deliverer for those exclusively devoted to Him.",
+            "Effect_E": "The devotees are swiftly delivered from the ocean of birth and death.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 6-7",
+            "Supporting_Verse_IDs": [
+                "BG_12_006",
+                "BG_12_007"
+            ],
+            "Supporting_Text": "TEXTS 6-7: But those who worship Me, giving up all their activities unto Me and being devoted to Me without deviation, engaged in devotional service and always meditating upon Me, having fixed their minds upon Me, O son of Pṛthā – for them I am the swift deliverer from the ocean of birth and death.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_006",
+            "Chapter": 12,
+            "Candidate_Law": "Fixing the mind and intelligence on the Supreme Lord establishes a person in enduring spiritual union with Him.",
+            "Condition_C": "When a practitioner fixes the mind upon the Supreme Lord and directs the intelligence toward Him.",
+            "Relation_R": "Concentration of both mind and intelligence upon the Supreme Lord establishes sustained spiritual orientation toward Him.",
+            "Effect_E": "The practitioner lives in the Supreme Lord without doubt.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_12_008"
+            ],
+            "Supporting_Text": "TEXT 8: Just fix your mind upon Me, the Supreme Personality of Godhead, and engage all your intelligence in Me. Thus you will live in Me always, without a doubt.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_007",
+            "Chapter": 12,
+            "Candidate_Law": "When uninterrupted concentration on the Supreme Lord is not possible, regulated practice of bhakti-yoga provides an alternative means of developing devotional aspiration.",
+            "Condition_C": "When a practitioner is unable to fix the mind on the Supreme Lord without deviation.",
+            "Relation_R": "Regulated practice of bhakti-yoga gradually cultivates the desire to attain the Supreme Lord.",
+            "Effect_E": "The practitioner develops the aspiration to attain Him.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_12_009"
+            ],
+            "Supporting_Text": "TEXT 9: My dear Arjuna, O winner of wealth, if you cannot fix your mind upon Me without deviation, then follow the regulative principles of bhakti-yoga. In this way develop a desire to attain Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_008",
+            "Chapter": 12,
+            "Candidate_Law": "When regulated bhakti-yoga is not practicable, working for the Supreme Lord provides an alternative path toward perfection.",
+            "Condition_C": "When a practitioner is unable to follow the regulations of bhakti-yoga.",
+            "Relation_R": "Actions performed for the Supreme Lord become a means of devotional engagement and spiritual progress.",
+            "Effect_E": "The practitioner advances toward the perfect stage.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_12_010"
+            ],
+            "Supporting_Text": "TEXT 10: If you cannot practice the regulations of bhakti-yoga, then just try to work for Me, because by working for Me you will come to the perfect stage.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_009",
+            "Chapter": 12,
+            "Candidate_Law": "When working directly for the Supreme Lord is not possible, renouncing the fruits of one's actions provides an alternative discipline.",
+            "Condition_C": "When a practitioner is unable to perform work in devotional consciousness for the Supreme Lord.",
+            "Relation_R": "Performing action while relinquishing attachment to its results cultivates self-situatedness.",
+            "Effect_E": "The practitioner progresses toward self-discipline and spiritual steadiness.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_12_011"
+            ],
+            "Supporting_Text": "TEXT 11: If, however, you are unable to work in this consciousness of Me, then try to act giving up all results of your work and try to be self-situated.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_010",
+            "Chapter": 12,
+            "Candidate_Law": "Knowledge, meditation, and renunciation of the fruits of action constitute progressively higher practices for attaining mental peace when direct devotional practice is unavailable.",
+            "Condition_C": "When a practitioner cannot undertake the preceding forms of devotional discipline.",
+            "Relation_R": "Cultivation of knowledge is preferable to an inability to practice, meditation is superior to knowledge, and renunciation of the fruits of action is superior to meditation.",
+            "Effect_E": "Renunciation of action's fruits leads to peace of mind.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_12_012"
+            ],
+            "Supporting_Text": "TEXT 12: If you cannot take to this practice, then engage yourself in the cultivation of knowledge. Better than knowledge, however, is meditation, and better than meditation is renunciation of the fruits of action, for by such renunciation one can attain peace of mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_011",
+            "Chapter": 12,
+            "Candidate_Law": "Freedom from envy and kindness toward all living beings are essential characteristics of a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee is free from envy and acts as a kind friend toward all living entities.",
+            "Relation_R": "Universal benevolence and non-envious disposition express the ethical character of genuine devotion.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_012",
+            "Chapter": 12,
+            "Candidate_Law": "Freedom from possessiveness and false ego is a defining quality of a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee does not consider oneself the proprietor and remains free from false ego.",
+            "Relation_R": "Renunciation of possessiveness and false identification expresses spiritual humility.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_013",
+            "Chapter": 12,
+            "Candidate_Law": "Equanimity in happiness and distress, together with tolerance, is a characteristic of a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains equal in happiness and distress and practices tolerance.",
+            "Relation_R": "Emotional balance and endurance demonstrate freedom from excessive dependence on changing circumstances.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_014",
+            "Chapter": 12,
+            "Candidate_Law": "Contentment, self-control, and determined devotional engagement characterize a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains satisfied, exercises self-control, and engages in devotional service with determination.",
+            "Relation_R": "Steadfast devotional discipline supported by contentment and self-regulation expresses committed spiritual practice.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_015",
+            "Chapter": 12,
+            "Candidate_Law": "A devotee whose mind and intelligence are fixed on the Supreme Lord is dear to Him.",
+            "Condition_C": "When a devotee directs both mind and intelligence toward the Supreme Lord.",
+            "Relation_R": "Concentrated mental and intellectual commitment establishes an enduring orientation toward the Supreme.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_016",
+            "Chapter": 12,
+            "Candidate_Law": "A devotee who neither causes distress to others nor becomes disturbed by others is dear to the Supreme Lord.",
+            "Condition_C": "When a person does not place others in difficulty and remains undisturbed by the actions of others.",
+            "Relation_R": "Non-harmful conduct combined with emotional composure expresses a harmonious relationship with other beings.",
+            "Effect_E": "The person becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_12_015"
+            ],
+            "Supporting_Text": "TEXT 15: He by whom no one is put into difficulty and who is not disturbed by anyone, who is equipoised in happiness and distress, fear and anxiety, is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_017",
+            "Chapter": 12,
+            "Candidate_Law": "Equanimity in happiness and distress, fear and anxiety characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains balanced amid happiness, distress, fear, and anxiety.",
+            "Relation_R": "Emotional equipoise prevents external circumstances from destabilizing the devotee's inner disposition.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_12_015"
+            ],
+            "Supporting_Text": "TEXT 15: He by whom no one is put into difficulty and who is not disturbed by anyone, who is equipoised in happiness and distress, fear and anxiety, is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_018",
+            "Chapter": 12,
+            "Candidate_Law": "Independence from ordinary worldly routines and purity of conduct characterize a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee is not dependent on the ordinary course of activities and maintains purity.",
+            "Relation_R": "Detachment from ordinary worldly dependence and purity of conduct express spiritual discipline.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_12_016"
+            ],
+            "Supporting_Text": "TEXT 16: My devotee who is not dependent on the ordinary course of activities, who is pure, expert, without cares, free from all pains, and not striving for some result, is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_019",
+            "Chapter": 12,
+            "Candidate_Law": "Expertise, freedom from worldly anxiety, freedom from distress, and absence of result-seeking characterize a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee acts competently, remains free from cares and distress, and does not strive for personal results.",
+            "Relation_R": "Competent action combined with freedom from anxiety and fruitive motivation reflects disciplined devotion.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_12_016"
+            ],
+            "Supporting_Text": "TEXT 16: My devotee who is not dependent on the ordinary course of activities, who is pure, expert, without cares, free from all pains, and not striving for some result, is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_020",
+            "Chapter": 12,
+            "Candidate_Law": "Freedom from excessive rejoicing, grieving, lamentation, and desire characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee neither rejoices nor grieves excessively and is free from lamentation and desire.",
+            "Relation_R": "Detachment from fluctuating emotional reactions and personal cravings establishes psychological equanimity.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_12_017"
+            ],
+            "Supporting_Text": "TEXT 17: One who neither rejoices nor grieves, who neither laments nor desires, and who renounces both auspicious and inauspicious things – such a devotee is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_021",
+            "Chapter": 12,
+            "Candidate_Law": "Renunciation of both auspicious and inauspicious material attachments characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee renounces attachment to both auspicious and inauspicious material outcomes.",
+            "Relation_R": "Transcendence of attachment to favorable and unfavorable material classifications reflects spiritual detachment.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_12_017"
+            ],
+            "Supporting_Text": "TEXT 17: One who neither rejoices nor grieves, who neither laments nor desires, and who renounces both auspicious and inauspicious things – such a devotee is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_022",
+            "Chapter": 12,
+            "Candidate_Law": "Equal disposition toward friends and enemies characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee maintains the same disposition toward friends and enemies.",
+            "Relation_R": "Devotional equanimity transcends personal divisions based on friendship and hostility.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXTS 18-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_023",
+            "Chapter": 12,
+            "Candidate_Law": "Equanimity in honor and dishonor, heat and cold, happiness and distress characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains balanced amid honor and dishonor, heat and cold, happiness and distress.",
+            "Relation_R": "Equanimity toward opposing external conditions demonstrates freedom from circumstantial dependence.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 18-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_024",
+            "Chapter": 12,
+            "Candidate_Law": "Equanimity in fame and infamy characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains balanced in the face of fame and infamy.",
+            "Relation_R": "Detachment from public recognition and criticism protects the devotee from dependence on social evaluation.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 18-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_025",
+            "Chapter": 12,
+            "Candidate_Law": "Freedom from contaminating association characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains free from contaminating association.",
+            "Relation_R": "Detachment from associations that compromise spiritual orientation preserves devotional purity.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 18-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_026",
+            "Chapter": 12,
+            "Candidate_Law": "Silence and contentment with whatever is obtained characterize a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains silent and satisfied with whatever is available.",
+            "Relation_R": "Restraint in speech and contentment with circumstances express moderation and freedom from excessive demands.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 18-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_027",
+            "Chapter": 12,
+            "Candidate_Law": "Freedom from attachment to a particular residence characterizes a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee does not depend emotionally or materially on a particular residence.",
+            "Relation_R": "Non-attachment to a fixed place of residence expresses freedom from possessive identification with material surroundings.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 18-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_028",
+            "Chapter": 12,
+            "Candidate_Law": "Firmness in knowledge and engagement in devotional service characterize a devotee dear to the Supreme Lord.",
+            "Condition_C": "When a devotee remains fixed in knowledge and actively engages in devotional service.",
+            "Relation_R": "Stable spiritual understanding combined with devotional practice sustains a mature devotional disposition.",
+            "Effect_E": "The devotee becomes dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 18-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_029",
+            "Chapter": 12,
+            "Candidate_Law": "Faithful adherence to the imperishable path of devotional service, with the Supreme Lord as the highest goal, makes devotees especially dear to Him.",
+            "Condition_C": "When practitioners faithfully follow the imperishable path of devotional service and accept the Supreme Lord as their supreme goal.",
+            "Relation_R": "Complete faith and exclusive orientation toward the Supreme Lord define committed adherence to the devotional path.",
+            "Effect_E": "Such practitioners become especially dear to the Supreme Lord.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_12_020"
+            ],
+            "Supporting_Text": "TEXT 20: Those who follow this imperishable path of devotional service and who completely engage themselves with faith, making Me the supreme goal, are very, very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_030",
+            "Chapter": 12,
+            "Candidate_Law": "Personal devotion to the Supreme Lord is presented as a more perfect path than impersonal worship.",
+            "Condition_C": "When comparing practitioners devoted to the personal form of the Supreme Lord with those worshipping the unmanifested Absolute.",
+            "Relation_R": "The Supreme Lord identifies personal devotion characterized by fixed-minded worship and transcendental faith as the more perfect practice.",
+            "Effect_E": "Personal devotional practitioners are considered the most perfect.",
+            "Relation_Nature": "Comparative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 1-2",
+            "Supporting_Verse_IDs": [
+                "BG_12_001",
+                "BG_12_002"
+            ],
+            "Supporting_Text": "TEXT 1: Arjuna inquired: Which are considered to be more perfect, those who are always properly engaged in Your devotional service or those who worship the impersonal Brahman, the unmanifested?\nTEXT 2: The Supreme Personality of Godhead said: Those who fix their minds on My personal form and are always engaged in worshiping Me with great and transcendental faith are considered by Me to be most perfect.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_031",
+            "Chapter": 12,
+            "Candidate_Law": "The impersonal path can lead to the Supreme, although it is difficult for embodied practitioners.",
+            "Condition_C": "When practitioners worship the unmanifested Absolute through sensory control, equal disposition, and universal welfare.",
+            "Relation_R": "Impersonal worship is a valid means of attaining the Supreme, but its practice is particularly difficult for embodied beings.",
+            "Effect_E": "Qualified practitioners ultimately attain the Supreme through this path.",
+            "Relation_Nature": "Comparative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 3-5",
+            "Supporting_Verse_IDs": [
+                "BG_12_003",
+                "BG_12_004",
+                "BG_12_005"
+            ],
+            "Supporting_Text": "TEXTS 3-4: But those who fully worship the unmanifested, that which lies beyond the perception of the senses, the all-pervading, inconceivable, unchanging, fixed and immovable – the impersonal conception of the Absolute Truth – by controlling the various senses and being equally disposed to everyone, such persons, engaged in the welfare of all, at last achieve Me.\nTEXT 5: For those whose minds are attached to the unmanifested, impersonal feature of the Supreme, advancement is very troublesome. To make progress in that discipline is always difficult for those who are embodied.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_032",
+            "Chapter": 12,
+            "Candidate_Law": "Devotional practice can be approached through a graded sequence of disciplines according to the practitioner's capacity.",
+            "Condition_C": "When a practitioner is unable to perform a more direct or demanding form of devotional discipline.",
+            "Relation_R": "The Supreme Lord provides alternative practices, including regulated bhakti-yoga, work for Him, renunciation of results, knowledge, and meditation.",
+            "Effect_E": "The practitioner is given accessible means for progressing toward spiritual realization and peace.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 9-12",
+            "Supporting_Verse_IDs": [
+                "BG_12_009",
+                "BG_12_010",
+                "BG_12_011",
+                "BG_12_012"
+            ],
+            "Supporting_Text": "TEXT 9: My dear Arjuna, O winner of wealth, if you cannot fix your mind upon Me without deviation, then follow the regulative principles of bhakti-yoga. In this way develop a desire to attain Me.\nTEXT 10: If you cannot practice the regulations of bhakti-yoga, then just try to work for Me, because by working for Me you will come to the perfect stage.\nTEXT 11: If, however, you are unable to work in this consciousness of Me, then try to act giving up all results of your work and try to be self-situated.\nTEXT 12: If you cannot take to this practice, then engage yourself in the cultivation of knowledge. Better than knowledge, however, is meditation, and better than meditation is renunciation of the fruits of action, for by such renunciation one can attain peace of mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_033",
+            "Chapter": 12,
+            "Candidate_Law": "Renunciation of the fruits of action produces peace of mind.",
+            "Condition_C": "When a person performs actions without attachment to their fruits.",
+            "Relation_R": "Renunciation of the results of action reduces attachment to outcomes and the disturbances associated with them.",
+            "Effect_E": "The person attains peace of mind.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_12_012"
+            ],
+            "Supporting_Text": "TEXT 12: If you cannot take to this practice, then engage yourself in the cultivation of knowledge. Better than knowledge, however, is meditation, and better than meditation is renunciation of the fruits of action, for by such renunciation one can attain peace of mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_034",
+            "Chapter": 12,
+            "Candidate_Law": "The qualities of a devotee dear to the Supreme Lord encompass ethical benevolence, psychological equanimity, spiritual detachment, and determined devotion.",
+            "Condition_C": "When a devotee cultivates non-envy, kindness, humility, tolerance, contentment, self-control, equanimity, and steadfast devotional engagement.",
+            "Relation_R": "Integrated ethical, psychological, and spiritual qualities express the character of a mature devotee.",
+            "Effect_E": "The devotee is regarded as dear to the Supreme Lord.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 13-19",
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014",
+                "BG_12_015",
+                "BG_12_016",
+                "BG_12_017",
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.\nTEXT 15: He by whom no one is put into difficulty and who is not disturbed by anyone, who is equipoised in happiness and distress, fear and anxiety, is very dear to Me.\nTEXT 16: My devotee who is not dependent on the ordinary course of activities, who is pure, expert, without cares, free from all pains, and not striving for some result, is very dear to Me.\nTEXT 17: One who neither rejoices nor grieves, who neither laments nor desires, and who renounces both auspicious and inauspicious things – such a devotee is very dear to Me.\nTEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH12_035",
+            "Chapter": 12,
+            "Candidate_Law": "The imperishable path of devotional service is grounded in faith and the Supreme Lord as its ultimate goal.",
+            "Condition_C": "When practitioners follow devotional service with complete faith and make the Supreme Lord their supreme goal.",
+            "Relation_R": "Faithful and exclusive commitment defines adherence to the imperishable devotional path.",
+            "Effect_E": "The practitioners become very dear to the Supreme Lord.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_12_020"
+            ],
+            "Supporting_Text": "TEXT 20: Those who follow this imperishable path of devotional service and who completely engage themselves with faith, making Me the supreme goal, are very, very dear to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH12_01"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH12_01",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Personal Devotion and Supreme Attainment",
+            "Description": "Personal devotion characterized by fixing the mind and intelligence on the Supreme Lord, transcendental faith, continuous worship, and exclusive spiritual orientation constitutes the most perfect devotional path and establishes the devotee in the Supreme.",
+            "Constituent_FGLs": [
+                "FGL_CH12_001",
+                "FGL_CH12_005",
+                "FGL_CH12_006",
+                "FGL_CH12_029",
+                "FGL_CH12_030",
+                "FGL_CH12_035"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_12_001",
+                "BG_12_002",
+                "BG_12_006",
+                "BG_12_007",
+                "BG_12_008",
+                "BG_12_020"
+            ],
+            "Supporting_Text": "TEXT 1: Arjuna inquired: Which are considered to be more perfect, those who are always properly engaged in Your devotional service or those who worship the impersonal Brahman, the unmanifested?\nTEXT 2: The Supreme Personality of Godhead said: Those who fix their minds on My personal form and are always engaged in worshiping Me with great and transcendental faith are considered by Me to be most perfect.\nTEXTS 6-7: But those who worship Me, giving up all their activities unto Me and being devoted to Me without deviation, engaged in devotional service and always meditating upon Me, having fixed their minds upon Me, O son of Pṛthā – for them I am the swift deliverer from the ocean of birth and death.\nTEXT 8: Just fix your mind upon Me, the Supreme Personality of Godhead, and engage all your intelligence in Me. Thus you will live in Me always, without a doubt.\nTEXT 20: Those who follow this imperishable path of devotional service and who completely engage themselves with faith, making Me the supreme goal, are very, very dear to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH12_02",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of the Unmanifested Path and Its Difficulty",
+            "Description": "The unmanifested Absolute is beyond sensory perception and possesses unchanging, all-pervading, and inconceivable attributes. Qualified practitioners can attain the Supreme through disciplined impersonal worship, although this path is especially difficult for embodied beings.",
+            "Constituent_FGLs": [
+                "FGL_CH12_002",
+                "FGL_CH12_003",
+                "FGL_CH12_004",
+                "FGL_CH12_031"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_12_003",
+                "BG_12_004",
+                "BG_12_005"
+            ],
+            "Supporting_Text": "TEXTS 3-4: But those who fully worship the unmanifested, that which lies beyond the perception of the senses, the all-pervading, inconceivable, unchanging, fixed and immovable – the impersonal conception of the Absolute Truth – by controlling the various senses and being equally disposed to everyone, such persons, engaged in the welfare of all, at last achieve Me.\nTEXT 5: For those whose minds are attached to the unmanifested, impersonal feature of the Supreme, advancement is very troublesome. To make progress in that discipline is always difficult for those who are embodied."
+        },
+        {
+            "CPL_ID": "CPL_CH12_03",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Graded Spiritual Practice",
+            "Description": "When direct or more demanding devotional practices are beyond a practitioner's capacity, alternative disciplines—including regulated bhakti-yoga, work for the Supreme, renunciation of results, knowledge, and meditation—provide progressively accessible means of spiritual advancement.",
+            "Constituent_FGLs": [
+                "FGL_CH12_007",
+                "FGL_CH12_008",
+                "FGL_CH12_009",
+                "FGL_CH12_010",
+                "FGL_CH12_032"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_12_009",
+                "BG_12_010",
+                "BG_12_011",
+                "BG_12_012"
+            ],
+            "Supporting_Text": "TEXT 9: My dear Arjuna, O winner of wealth, if you cannot fix your mind upon Me without deviation, then follow the regulative principles of bhakti-yoga. In this way develop a desire to attain Me.\nTEXT 10: If you cannot practice the regulations of bhakti-yoga, then just try to work for Me, because by working for Me you will come to the perfect stage.\nTEXT 11: If, however, you are unable to work in this consciousness of Me, then try to act giving up all results of your work and try to be self-situated.\nTEXT 12: If you cannot take to this practice, then engage yourself in the cultivation of knowledge. Better than knowledge, however, is meditation, and better than meditation is renunciation of the fruits of action, for by such renunciation one can attain peace of mind."
+        },
+        {
+            "CPL_ID": "CPL_CH12_04",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Renunciation and Mental Peace",
+            "Description": "Renouncing attachment to the fruits of action reduces dependence on outcomes and leads to peace of mind.",
+            "Constituent_FGLs": [
+                "FGL_CH12_033"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_12_012"
+            ],
+            "Supporting_Text": "TEXT 12: If you cannot take to this practice, then engage yourself in the cultivation of knowledge. Better than knowledge, however, is meditation, and better than meditation is renunciation of the fruits of action, for by such renunciation one can attain peace of mind."
+        },
+        {
+            "CPL_ID": "CPL_CH12_05",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Ethical Benevolence and Non-Harm",
+            "Description": "A devotee's spiritual maturity is expressed through freedom from envy, kindness toward all beings, non-possessiveness, humility, and conduct that neither causes distress to others nor responds with disturbance.",
+            "Constituent_FGLs": [
+                "FGL_CH12_011",
+                "FGL_CH12_012",
+                "FGL_CH12_016"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014",
+                "BG_12_015"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.\nTEXT 15: He by whom no one is put into difficulty and who is not disturbed by anyone, who is equipoised in happiness and distress, fear and anxiety, is very dear to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH12_06",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Psychological Equanimity",
+            "Description": "A devotee develops inner stability by remaining balanced amid happiness and distress, fear and anxiety, opposing social judgments, changing physical conditions, and fluctuating emotional experiences.",
+            "Constituent_FGLs": [
+                "FGL_CH12_013",
+                "FGL_CH12_017",
+                "FGL_CH12_020",
+                "FGL_CH12_023",
+                "FGL_CH12_024"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014",
+                "BG_12_015",
+                "BG_12_017",
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.\nTEXT 15: He by whom no one is put into difficulty and who is not disturbed by anyone, who is equipoised in happiness and distress, fear and anxiety, is very dear to Me.\nTEXT 17: One who neither rejoices nor grieves, who neither laments nor desires, and who renounces both auspicious and inauspicious things – such a devotee is very dear to Me.\nTEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH12_07",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Spiritual Detachment and Self-Regulation",
+            "Description": "Devotional maturity requires freedom from false ego, possessiveness, fruitive motivation, contaminating association, excessive desire, and attachment to material circumstances, together with contentment and self-control.",
+            "Constituent_FGLs": [
+                "FGL_CH12_018",
+                "FGL_CH12_019",
+                "FGL_CH12_021",
+                "FGL_CH12_025",
+                "FGL_CH12_026",
+                "FGL_CH12_027"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_12_016",
+                "BG_12_017",
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXT 16: My devotee who is not dependent on the ordinary course of activities, who is pure, expert, without cares, free from all pains, and not striving for some result, is very dear to Me.\nTEXT 17: One who neither rejoices nor grieves, who neither laments nor desires, and who renounces both auspicious and inauspicious things – such a devotee is very dear to Me.\nTEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH12_08",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Steadfast Devotional Discipline",
+            "Description": "Determined devotional service, stable spiritual knowledge, and the fixing of mind and intelligence on the Supreme Lord sustain the devotee's spiritual orientation and make the devotee dear to Him.",
+            "Constituent_FGLs": [
+                "FGL_CH12_014",
+                "FGL_CH12_015",
+                "FGL_CH12_028"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014",
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.\nTEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH12_09",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of Universal Equanimity",
+            "Description": "Devotional realization transcends distinctions based on personal relationships, treating friends and enemies with equal disposition.",
+            "Constituent_FGLs": [
+                "FGL_CH12_022"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH12_10",
+            "Chapter": 12,
+            "Canonical_Philosophical_Law": "Law of the Integrated Character of a Devotee",
+            "Description": "The devotee dear to the Supreme Lord embodies an integrated disposition combining ethical benevolence, psychological equanimity, spiritual detachment, contentment, self-control, and unwavering devotion.",
+            "Constituent_FGLs": [
+                "FGL_CH12_034"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_12_013",
+                "BG_12_014",
+                "BG_12_015",
+                "BG_12_016",
+                "BG_12_017",
+                "BG_12_018",
+                "BG_12_019"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, who is tolerant, always satisfied, self-controlled, and engaged in devotional service with determination, his mind and intelligence fixed on Me – such a devotee of Mine is very dear to Me.\nTEXT 15: He by whom no one is put into difficulty and who is not disturbed by anyone, who is equipoised in happiness and distress, fear and anxiety, is very dear to Me.\nTEXT 16: My devotee who is not dependent on the ordinary course of activities, who is pure, expert, without cares, free from all pains, and not striving for some result, is very dear to Me.\nTEXT 17: One who neither rejoices nor grieves, who neither laments nor desires, and who renounces both auspicious and inauspicious things – such a devotee is very dear to Me.\nTEXTS 18-19: One who is equal to friends and enemies, who is equipoised in honor and dishonor, heat and cold, happiness and distress, fame and infamy, who is always free from contaminating association, always silent and satisfied with anything, who doesn’t care for any residence, who is fixed in knowledge and who is engaged in devotional service – such a person is very dear to Me."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH12_001",
+            "CPL_ID": "CPL_CH12_01"
+        },
+        {
+            "FGL_ID": "FGL_CH12_002",
+            "CPL_ID": "CPL_CH12_02"
+        },
+        {
+            "FGL_ID": "FGL_CH12_003",
+            "CPL_ID": "CPL_CH12_02"
+        },
+        {
+            "FGL_ID": "FGL_CH12_004",
+            "CPL_ID": "CPL_CH12_02"
+        },
+        {
+            "FGL_ID": "FGL_CH12_005",
+            "CPL_ID": "CPL_CH12_01"
+        },
+        {
+            "FGL_ID": "FGL_CH12_006",
+            "CPL_ID": "CPL_CH12_01"
+        },
+        {
+            "FGL_ID": "FGL_CH12_007",
+            "CPL_ID": "CPL_CH12_03"
+        },
+        {
+            "FGL_ID": "FGL_CH12_008",
+            "CPL_ID": "CPL_CH12_03"
+        },
+        {
+            "FGL_ID": "FGL_CH12_009",
+            "CPL_ID": "CPL_CH12_03"
+        },
+        {
+            "FGL_ID": "FGL_CH12_010",
+            "CPL_ID": "CPL_CH12_03"
+        },
+        {
+            "FGL_ID": "FGL_CH12_011",
+            "CPL_ID": "CPL_CH12_05"
+        },
+        {
+            "FGL_ID": "FGL_CH12_012",
+            "CPL_ID": "CPL_CH12_05"
+        },
+        {
+            "FGL_ID": "FGL_CH12_013",
+            "CPL_ID": "CPL_CH12_06"
+        },
+        {
+            "FGL_ID": "FGL_CH12_014",
+            "CPL_ID": "CPL_CH12_08"
+        },
+        {
+            "FGL_ID": "FGL_CH12_015",
+            "CPL_ID": "CPL_CH12_08"
+        },
+        {
+            "FGL_ID": "FGL_CH12_016",
+            "CPL_ID": "CPL_CH12_05"
+        },
+        {
+            "FGL_ID": "FGL_CH12_017",
+            "CPL_ID": "CPL_CH12_06"
+        },
+        {
+            "FGL_ID": "FGL_CH12_018",
+            "CPL_ID": "CPL_CH12_07"
+        },
+        {
+            "FGL_ID": "FGL_CH12_019",
+            "CPL_ID": "CPL_CH12_07"
+        },
+        {
+            "FGL_ID": "FGL_CH12_020",
+            "CPL_ID": "CPL_CH12_06"
+        },
+        {
+            "FGL_ID": "FGL_CH12_021",
+            "CPL_ID": "CPL_CH12_07"
+        },
+        {
+            "FGL_ID": "FGL_CH12_022",
+            "CPL_ID": "CPL_CH12_09"
+        },
+        {
+            "FGL_ID": "FGL_CH12_023",
+            "CPL_ID": "CPL_CH12_06"
+        },
+        {
+            "FGL_ID": "FGL_CH12_024",
+            "CPL_ID": "CPL_CH12_06"
+        },
+        {
+            "FGL_ID": "FGL_CH12_025",
+            "CPL_ID": "CPL_CH12_07"
+        },
+        {
+            "FGL_ID": "FGL_CH12_026",
+            "CPL_ID": "CPL_CH12_07"
+        },
+        {
+            "FGL_ID": "FGL_CH12_027",
+            "CPL_ID": "CPL_CH12_07"
+        },
+        {
+            "FGL_ID": "FGL_CH12_028",
+            "CPL_ID": "CPL_CH12_08"
+        },
+        {
+            "FGL_ID": "FGL_CH12_029",
+            "CPL_ID": "CPL_CH12_01"
+        },
+        {
+            "FGL_ID": "FGL_CH12_030",
+            "CPL_ID": "CPL_CH12_01"
+        },
+        {
+            "FGL_ID": "FGL_CH12_031",
+            "CPL_ID": "CPL_CH12_02"
+        },
+        {
+            "FGL_ID": "FGL_CH12_032",
+            "CPL_ID": "CPL_CH12_03"
+        },
+        {
+            "FGL_ID": "FGL_CH12_033",
+            "CPL_ID": "CPL_CH12_04"
+        },
+        {
+            "FGL_ID": "FGL_CH12_034",
+            "CPL_ID": "CPL_CH12_10"
+        },
+        {
+            "FGL_ID": "FGL_CH12_035",
+            "CPL_ID": "CPL_CH12_01"
+        }
+    ]
+}

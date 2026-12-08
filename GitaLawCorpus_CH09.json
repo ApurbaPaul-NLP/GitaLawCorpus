@@ -1,0 +1,1449 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 9,
+    "Statistics": {
+        "Total_FGLs": 53,
+        "Total_CPLs": 10,
+        "Total_Mappings": 53,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 0,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 53,
+        "CPL_Verse_Associations": 34,
+        "Distinct_Supporting_Verses": 34
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH09_001",
+            "Chapter": 9,
+            "Candidate_Law": "Confidential Knowledge as a Means of Relief from Material Misery",
+            "Condition_C": "When a person is non-envious of the Supreme Lord and receives confidential knowledge and realization",
+            "Relation_R": "The knowledge enables the person to understand the Supreme Lord and become relieved of material miseries",
+            "Effect_E": "Knowledge of the Supreme Lord provides a means of relief from material existence",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_09_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: My dear Arjuna, because you are never envious of Me, I shall impart to you this most confidential knowledge and realization, knowing which you shall be relieved of the miseries of material existence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_002",
+            "Chapter": 9,
+            "Candidate_Law": "Supremacy of Confidential Spiritual Knowledge",
+            "Condition_C": "When knowledge is evaluated in terms of its spiritual significance and capacity for self-realization",
+            "Relation_R": "It is identified as the king of education, the most secret, purest and everlasting knowledge, and the perfection of religion",
+            "Effect_E": "Realized spiritual knowledge is presented as the highest form of knowledge",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_09_002"
+            ],
+            "Supporting_Text": "TEXT 2: This knowledge is the king of education, the most secret of all secrets. It is the purest knowledge, and because it gives direct perception of the self by realization, it is the perfection of religion. It is everlasting, and it is joyfully performed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_003",
+            "Chapter": 9,
+            "Candidate_Law": "Direct Self-Perception through Spiritual Realization",
+            "Condition_C": "When a person acquires and realizes this confidential knowledge",
+            "Relation_R": "It provides direct perception of the self through realization",
+            "Effect_E": "Self-realization becomes accessible through realized spiritual knowledge",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_09_002"
+            ],
+            "Supporting_Text": "TEXT 2: This knowledge is the king of education, the most secret of all secrets. It is the purest knowledge, and because it gives direct perception of the self by realization, it is the perfection of religion. It is everlasting, and it is joyfully performed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_004",
+            "Chapter": 9,
+            "Candidate_Law": "Devotional Faith as a Requirement for Attaining the Supreme",
+            "Condition_C": "When a person lacks faith in devotional service",
+            "Relation_R": "The person cannot attain the Supreme Lord and returns to the cycle of birth and death",
+            "Effect_E": "Faith in devotional service is necessary for attaining the Supreme Lord",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_09_003"
+            ],
+            "Supporting_Text": "TEXT 3: Those who are not faithful in this devotional service cannot attain Me, O conqueror of enemies. Therefore they return to the path of birth and death in this material world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_005",
+            "Chapter": 9,
+            "Candidate_Law": "Universal Pervasion of the Supreme Lord",
+            "Condition_C": "When the entire universe is considered in relation to the Supreme Lord's unmanifested form",
+            "Relation_R": "The Supreme Lord pervades the entire universe",
+            "Effect_E": "The universe is pervaded by the Supreme Lord",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_09_004"
+            ],
+            "Supporting_Text": "TEXT 4: By Me, in My unmanifested form, this entire universe is pervaded. All beings are in Me, but I am not in them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_006",
+            "Chapter": 9,
+            "Candidate_Law": "All Beings Existing within the Supreme Lord",
+            "Condition_C": "When the relationship between living beings and the Supreme Lord is considered",
+            "Relation_R": "All beings exist in the Supreme Lord",
+            "Effect_E": "All living beings are situated within the Supreme Lord",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_09_004"
+            ],
+            "Supporting_Text": "TEXT 4: By Me, in My unmanifested form, this entire universe is pervaded. All beings are in Me, but I am not in them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_007",
+            "Chapter": 9,
+            "Candidate_Law": "Transcendence of the Supreme Lord beyond His Creation",
+            "Condition_C": "When the Supreme Lord's relationship with created beings is considered",
+            "Relation_R": "Although all beings are in Him, He is not contained within them",
+            "Effect_E": "The Supreme Lord transcends the limitations of His creation",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_09_004"
+            ],
+            "Supporting_Text": "TEXT 4: By Me, in My unmanifested form, this entire universe is pervaded. All beings are in Me, but I am not in them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_008",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as Maintainer without Material Participation",
+            "Condition_C": "When the Supreme Lord maintains all living entities and pervades existence",
+            "Relation_R": "He remains distinct from and is not a part of the cosmic manifestation",
+            "Effect_E": "The Supreme Lord sustains creation without becoming a material component of it",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_09_005"
+            ],
+            "Supporting_Text": "TEXT 5: And yet everything that is created does not rest in Me. Behold My mystic opulence! Although I am the maintainer of all living entities and although I am everywhere, I am not a part of this cosmic manifestation, for My Self is the very source of creation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_009",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Source of Creation",
+            "Condition_C": "When the origin of the cosmic manifestation is considered",
+            "Relation_R": "The Supreme Lord's own Self is the source of creation",
+            "Effect_E": "All creation originates from the Supreme Lord",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_09_005"
+            ],
+            "Supporting_Text": "TEXT 5: And yet everything that is created does not rest in Me. Behold My mystic opulence! Although I am the maintainer of all living entities and although I am everywhere, I am not a part of this cosmic manifestation, for My Self is the very source of creation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_010",
+            "Chapter": 9,
+            "Candidate_Law": "All Created Beings Resting in the Supreme Lord",
+            "Condition_C": "When created beings are compared with the wind resting in the sky",
+            "Relation_R": "All created beings rest in the Supreme Lord",
+            "Effect_E": "All created beings depend upon the Supreme Lord as their sustaining basis",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_09_006"
+            ],
+            "Supporting_Text": "TEXT 6: Understand that as the mighty wind, blowing everywhere, rests always in the sky, all created beings rest in Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_011",
+            "Chapter": 9,
+            "Candidate_Law": "Cosmic Dissolution into the Supreme Lord's Nature",
+            "Condition_C": "When a millennium comes to an end",
+            "Relation_R": "All material manifestations enter into the Supreme Lord's nature",
+            "Effect_E": "Material creation undergoes periodic dissolution into the Supreme Lord's nature",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_09_007"
+            ],
+            "Supporting_Text": "TEXT 7: O son of Kuntī, at the end of the millennium all material manifestations enter into My nature, and at the beginning of another millennium, by My potency, I create them again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_012",
+            "Chapter": 9,
+            "Candidate_Law": "Recreation through Divine Potency",
+            "Condition_C": "When a new millennium begins",
+            "Relation_R": "The Supreme Lord recreates material manifestations through His potency",
+            "Effect_E": "Cosmic manifestation recommences through divine potency",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_09_007"
+            ],
+            "Supporting_Text": "TEXT 7: O son of Kuntī, at the end of the millennium all material manifestations enter into My nature, and at the beginning of another millennium, by My potency, I create them again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_013",
+            "Chapter": 9,
+            "Candidate_Law": "Divine Will as the Governing Principle of Cosmic Manifestation",
+            "Condition_C": "When the cosmic order undergoes manifestation and annihilation",
+            "Relation_R": "It operates under the Supreme Lord's will",
+            "Effect_E": "Cosmic creation and dissolution are governed by divine will",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_09_008"
+            ],
+            "Supporting_Text": "TEXT 8: The whole cosmic order is under Me. Under My will it is automatically manifested again and again, and under My will it is annihilated at the end.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_014",
+            "Chapter": 9,
+            "Candidate_Law": "Non-Binding Nature of the Supreme Lord's Material Activities",
+            "Condition_C": "When the Supreme Lord performs or governs material activities",
+            "Relation_R": "Those activities do not bind Him",
+            "Effect_E": "The Supreme Lord remains unaffected by the activities of creation and maintenance",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_09_009"
+            ],
+            "Supporting_Text": "TEXT 9: O Dhanañjaya, all this work cannot bind Me. I am ever detached from all these material activities, seated as though neutral.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_015",
+            "Chapter": 9,
+            "Candidate_Law": "Divine Detachment from Material Activities",
+            "Condition_C": "When the Supreme Lord engages in cosmic activities",
+            "Relation_R": "He remains detached and situated as though neutral",
+            "Effect_E": "Divine activity does not compromise the Supreme Lord's transcendental detachment",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_09_009"
+            ],
+            "Supporting_Text": "TEXT 9: O Dhanañjaya, all this work cannot bind Me. I am ever detached from all these material activities, seated as though neutral.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_016",
+            "Chapter": 9,
+            "Candidate_Law": "Material Nature as an Instrument of Divine Direction",
+            "Condition_C": "When material nature operates under the direction of the Supreme Lord",
+            "Relation_R": "It produces moving and nonmoving beings",
+            "Effect_E": "Material nature functions as an instrument of divine direction",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_09_010"
+            ],
+            "Supporting_Text": "TEXT 10: This material nature, which is one of My energies, is working under My direction, O son of Kuntī, producing all moving and nonmoving beings. Under its rule this manifestation is created and annihilated again and again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_017",
+            "Chapter": 9,
+            "Candidate_Law": "Repeated Creation and Annihilation under Material Nature",
+            "Condition_C": "When material nature operates under the Supreme Lord's direction",
+            "Relation_R": "The material manifestation is created and annihilated repeatedly",
+            "Effect_E": "Cosmic existence undergoes recurring creation and dissolution",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_09_010"
+            ],
+            "Supporting_Text": "TEXT 10: This material nature, which is one of My energies, is working under My direction, O son of Kuntī, producing all moving and nonmoving beings. Under its rule this manifestation is created and annihilated again and again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_018",
+            "Chapter": 9,
+            "Candidate_Law": "Misrecognition of the Supreme Lord's Transcendental Nature",
+            "Condition_C": "When people regard the Supreme Lord's human-like descent as an ordinary human appearance",
+            "Relation_R": "They deride Him because they fail to recognize His transcendental nature",
+            "Effect_E": "Failure to understand divine transcendence produces contempt toward the Supreme Lord",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_09_011"
+            ],
+            "Supporting_Text": "TEXT 11: Fools deride Me when I descend in the human form. They do not know My transcendental nature as the Supreme Lord of all that be.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_019",
+            "Chapter": 9,
+            "Candidate_Law": "Delusion as the Cause of Defeated Spiritual Endeavours",
+            "Condition_C": "When people are bewildered by demonic and atheistic views",
+            "Relation_R": "Their hopes for liberation, fruitive activities and cultivation of knowledge are defeated",
+            "Effect_E": "Deluded understanding undermines spiritual and intellectual pursuits",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_09_012"
+            ],
+            "Supporting_Text": "TEXT 12: Those who are thus bewildered are attracted by demonic and atheistic views. In that deluded condition, their hopes for liberation, their fruitive activities, and their culture of knowledge are all defeated.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_020",
+            "Chapter": 9,
+            "Candidate_Law": "Divine Nature as the Protection of Great Souls",
+            "Condition_C": "When great souls are free from delusion and recognize the Supreme Lord as the original and inexhaustible Supreme Personality of Godhead",
+            "Relation_R": "They remain under the protection of the divine nature",
+            "Effect_E": "Recognition of the Supreme Lord is associated with divine protection",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_09_013"
+            ],
+            "Supporting_Text": "TEXT 13: O son of Pṛthā, those who are not deluded, the great souls, are under the protection of the divine nature. They are fully engaged in devotional service because they know Me as the Supreme Personality of Godhead, original and inexhaustible.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_021",
+            "Chapter": 9,
+            "Candidate_Law": "Devotional Service as the Orientation of Great Souls",
+            "Condition_C": "When great souls recognize the Supreme Lord's original and inexhaustible nature",
+            "Relation_R": "They engage fully in devotional service",
+            "Effect_E": "Knowledge of the Supreme Lord leads great souls toward devotional engagement",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_09_013"
+            ],
+            "Supporting_Text": "TEXT 13: O son of Pṛthā, those who are not deluded, the great souls, are under the protection of the divine nature. They are fully engaged in devotional service because they know Me as the Supreme Personality of Godhead, original and inexhaustible.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_022",
+            "Chapter": 9,
+            "Candidate_Law": "Perpetual Worship through Chanting and Determination",
+            "Condition_C": "When great souls worship the Supreme Lord",
+            "Relation_R": "They continually chant His glories, act with determination and offer obeisances",
+            "Effect_E": "Devotion is expressed through persistent worship and reverential practice",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_09_014"
+            ],
+            "Supporting_Text": "TEXT 14: Always chanting My glories, endeavoring with great determination, bowing down before Me, these great souls perpetually worship Me with devotion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_023",
+            "Chapter": 9,
+            "Candidate_Law": "Multiple Modes of Worship through the Cultivation of Knowledge",
+            "Condition_C": "When people perform sacrifice through the cultivation of knowledge",
+            "Relation_R": "They worship the Supreme Lord as one without a second, as diverse in many forms, or as the universal form",
+            "Effect_E": "Knowledge-based worship may adopt different conceptions of the Supreme Lord",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_09_015"
+            ],
+            "Supporting_Text": "TEXT 15: Others, who engage in sacrifice by the cultivation of knowledge, worship the Supreme Lord as the one without a second, as diverse in many, and in the universal form.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_024",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Essence of Sacrificial Ritual",
+            "Condition_C": "When the components and activities of sacrifice are considered",
+            "Relation_R": "The Supreme Lord is the ritual, sacrifice, offering to ancestors, healing herb, transcendental chant, butter, fire and offering",
+            "Effect_E": "All principal elements of sacrificial activity are identified with the Supreme Lord",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_09_016"
+            ],
+            "Supporting_Text": "TEXT 16: But it is I who am the ritual, I the sacrifice, the offering to the ancestors, the healing herb, the transcendental chant. I am the butter and the fire and the offering.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_025",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Parental and Ancestral Source of the Universe",
+            "Condition_C": "When the origin and familial relationship of the universe are considered",
+            "Relation_R": "The Supreme Lord is its father, mother and grandsire",
+            "Effect_E": "The Supreme Lord is the universal parental and ancestral source",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_09_017"
+            ],
+            "Supporting_Text": "TEXT 17: I am the father of this universe, the mother, the support and the grandsire. I am the object of knowledge, the purifier and the syllable oṁ. I am also the Ṛg, the Sāma and the Yajur Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_026",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Support and Object of Knowledge",
+            "Condition_C": "When the sustaining and knowable foundations of existence are considered",
+            "Relation_R": "The Supreme Lord is the support, object of knowledge and purifier",
+            "Effect_E": "The Supreme Lord provides the basis of existence and spiritual knowledge",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_09_017"
+            ],
+            "Supporting_Text": "TEXT 17: I am the father of this universe, the mother, the support and the grandsire. I am the object of knowledge, the purifier and the syllable oṁ. I am also the Ṛg, the Sāma and the Yajur Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_027",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Source of the Vedic Sacred Syllable and Scriptures",
+            "Condition_C": "When the sacred syllable om and the Ṛg, Sāma and Yajur Vedas are considered",
+            "Relation_R": "The Supreme Lord is identified with them",
+            "Effect_E": "The Supreme Lord is the source and essence of these sacred expressions",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_09_017"
+            ],
+            "Supporting_Text": "TEXT 17: I am the father of this universe, the mother, the support and the grandsire. I am the object of knowledge, the purifier and the syllable oṁ. I am also the Ṛg, the Sāma and the Yajur Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_028",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as Goal, Sustainer and Master",
+            "Condition_C": "When the ultimate destination and governance of existence are considered",
+            "Relation_R": "The Supreme Lord is the goal, sustainer and master of all",
+            "Effect_E": "The Supreme Lord occupies the ultimate position in existence and governance",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_09_018"
+            ],
+            "Supporting_Text": "TEXT 18: I am the goal, the sustainer, the master, the witness, the abode, the refuge and the most dear friend. I am the creation and the annihilation, the basis of everything, the resting place and the eternal seed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_029",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as Witness, Abode, Refuge and Friend",
+            "Condition_C": "When the relationship between living beings and the Supreme Lord is considered",
+            "Relation_R": "He is their witness, abode, refuge and most dear friend",
+            "Effect_E": "The Supreme Lord is the ultimate spiritual refuge and companion",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_09_018"
+            ],
+            "Supporting_Text": "TEXT 18: I am the goal, the sustainer, the master, the witness, the abode, the refuge and the most dear friend. I am the creation and the annihilation, the basis of everything, the resting place and the eternal seed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_030",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Basis of Creation and Annihilation",
+            "Condition_C": "When the processes of creation, annihilation and cosmic continuity are considered",
+            "Relation_R": "The Supreme Lord is their source, basis, resting place and eternal seed",
+            "Effect_E": "All cosmic processes and existence depend upon the Supreme Lord",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_09_018"
+            ],
+            "Supporting_Text": "TEXT 18: I am the goal, the sustainer, the master, the witness, the abode, the refuge and the most dear friend. I am the creation and the annihilation, the basis of everything, the resting place and the eternal seed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_031",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Controller of Heat and Rain",
+            "Condition_C": "When the natural processes of heat and rainfall occur",
+            "Relation_R": "The Supreme Lord gives heat and withholds or sends forth rain",
+            "Effect_E": "Natural climatic processes are governed by the Supreme Lord's power",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_09_019"
+            ],
+            "Supporting_Text": "TEXT 19: O Arjuna, I give heat, and I withhold and send forth the rain. I am immortality, and I am also death personified. Both spirit and matter are in Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_032",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Source of Immortality and Death",
+            "Condition_C": "When immortality and death are considered",
+            "Relation_R": "The Supreme Lord is identified with both",
+            "Effect_E": "Opposing conditions of life and death are encompassed by the Supreme Lord",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_09_019"
+            ],
+            "Supporting_Text": "TEXT 19: O Arjuna, I give heat, and I withhold and send forth the rain. I am immortality, and I am also death personified. Both spirit and matter are in Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_033",
+            "Chapter": 9,
+            "Candidate_Law": "Spirit and Matter Existing within the Supreme Lord",
+            "Condition_C": "When spiritual and material existence are considered",
+            "Relation_R": "Both spirit and matter exist within the Supreme Lord",
+            "Effect_E": "All spiritual and material reality is situated within the Supreme Lord",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_09_019"
+            ],
+            "Supporting_Text": "TEXT 19: O Arjuna, I give heat, and I withhold and send forth the rain. I am immortality, and I am also death personified. Both spirit and matter are in Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_034",
+            "Chapter": 9,
+            "Candidate_Law": "Heavenly Attainment through Vedic Sacrifice and Pious Practice",
+            "Condition_C": "When people study the Vedas, drink soma and worship for heavenly enjoyment",
+            "Relation_R": "They attain the heavenly planet of Indra after purification from sinful reactions",
+            "Effect_E": "Vedic ritualistic worship directed toward heavenly rewards leads to temporary heavenly attainment",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_09_020"
+            ],
+            "Supporting_Text": "TEXT 20: Those who study the Vedas and drink the soma juice, seeking the heavenly planets, worship Me indirectly. Purified of sinful reactions, they take birth on the pious, heavenly planet of Indra, where they enjoy godly delights.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_035",
+            "Chapter": 9,
+            "Candidate_Law": "Exhaustion of Pious Results and Return to the Mortal World",
+            "Condition_C": "When heavenly enjoyment consumes the results of accumulated pious activities",
+            "Relation_R": "The individual returns to the mortal world",
+            "Effect_E": "Heavenly rewards are temporary and end when their supporting merit is exhausted",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_09_021"
+            ],
+            "Supporting_Text": "TEXT 21: When they have thus enjoyed vast heavenly sense pleasure and the results of their pious activities are exhausted, they return to this mortal planet again. Thus those who seek sense enjoyment by adhering to the principles of the three Vedas achieve only repeated birth and death.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_036",
+            "Chapter": 9,
+            "Candidate_Law": "Sense-Seeking as a Cause of Repeated Birth and Death",
+            "Condition_C": "When people seek sense enjoyment through adherence to the three Vedas",
+            "Relation_R": "They undergo repeated birth and death",
+            "Effect_E": "Ritualistic pursuit of material enjoyment does not end material rebirth",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_09_021"
+            ],
+            "Supporting_Text": "TEXT 21: When they have thus enjoyed vast heavenly sense pleasure and the results of their pious activities are exhausted, they return to this mortal planet again. Thus those who seek sense enjoyment by adhering to the principles of the three Vedas achieve only repeated birth and death.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_037",
+            "Chapter": 9,
+            "Candidate_Law": "Divine Provision and Preservation through Exclusive Devotion",
+            "Condition_C": "When people worship the Supreme Lord with exclusive devotion and meditate on His transcendental form",
+            "Relation_R": "He provides what they lack and preserves what they possess",
+            "Effect_E": "Exclusive devotion is associated with divine provision and protection",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_09_022"
+            ],
+            "Supporting_Text": "TEXT 22: But those who always worship Me with exclusive devotion, meditating on My transcendental form – to them I carry what they lack, and I preserve what they have.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_038",
+            "Chapter": 9,
+            "Candidate_Law": "Other-Deity Worship as Indirect Worship of the Supreme Lord",
+            "Condition_C": "When people worship other gods with faith",
+            "Relation_R": "They actually worship the Supreme Lord, although in an improper manner",
+            "Effect_E": "Other-deity worship is understood as indirect but improperly directed worship of the Supreme Lord",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_09_023"
+            ],
+            "Supporting_Text": "TEXT 23: Those who are devotees of other gods and who worship them with faith actually worship only Me, O son of Kuntī, but they do so in a wrong way.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_039",
+            "Chapter": 9,
+            "Candidate_Law": "The Supreme Lord as the Sole Enjoyer and Master of Sacrifices",
+            "Condition_C": "When sacrificial activities and their results are considered",
+            "Relation_R": "The Supreme Lord alone is their enjoyer and master",
+            "Effect_E": "All sacrifices ultimately belong to the Supreme Lord",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_09_024"
+            ],
+            "Supporting_Text": "TEXT 24: I am the only enjoyer and master of all sacrifices. Therefore, those who do not recognize My true transcendental nature fall down.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_040",
+            "Chapter": 9,
+            "Candidate_Law": "Fall from Spiritual Attainment through Ignorance of Divine Nature",
+            "Condition_C": "When people fail to recognize the Supreme Lord's true transcendental nature",
+            "Relation_R": "They fall from their spiritual position",
+            "Effect_E": "Failure to recognize the Supreme Lord's supremacy leads to spiritual downfall",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_09_024"
+            ],
+            "Supporting_Text": "TEXT 24: I am the only enjoyer and master of all sacrifices. Therefore, those who do not recognize My true transcendental nature fall down.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_041",
+            "Chapter": 9,
+            "Candidate_Law": "Destination Determined by the Object of Worship",
+            "Condition_C": "When people worship demigods, ancestors, ghosts, spirits or the Supreme Lord",
+            "Relation_R": "They attain the corresponding destination associated with the object of worship",
+            "Effect_E": "The object of worship determines the worshipper's post-death destination",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_09_025"
+            ],
+            "Supporting_Text": "TEXT 25: Those who worship the demigods will take birth among the demigods; those who worship the ancestors go to the ancestors; those who worship ghosts and spirits will take birth among such beings; and those who worship Me will live with Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_042",
+            "Chapter": 9,
+            "Candidate_Law": "Acceptance of Simple Offerings Made with Love and Devotion",
+            "Condition_C": "When a person offers a leaf, flower, fruit or water with love and devotion to the Supreme Lord",
+            "Relation_R": "The Supreme Lord accepts the offering",
+            "Effect_E": "Sincere devotion, rather than the material value of an offering, is central to its acceptance",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_09_026"
+            ],
+            "Supporting_Text": "TEXT 26: If one offers Me with love and devotion a leaf, a flower, a fruit or water, I will accept it.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_043",
+            "Chapter": 9,
+            "Candidate_Law": "Dedication of All Activities to the Supreme Lord",
+            "Condition_C": "When a person performs actions, eats, makes offerings, gives charity or practises austerity",
+            "Relation_R": "Those activities should be performed as offerings to the Supreme Lord",
+            "Effect_E": "All aspects of ordinary and religious activity are to be oriented toward devotion",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_09_027"
+            ],
+            "Supporting_Text": "TEXT 27: Whatever you do, whatever you eat, whatever you offer or give away, and whatever austerities you perform – do that, O son of Kuntī, as an offering to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_044",
+            "Chapter": 9,
+            "Candidate_Law": "Freedom from Karmic Bondage through Renunciation in Devotion",
+            "Condition_C": "When a person dedicates all activities to the Supreme Lord and fixes the mind on Him through the principle of renunciation",
+            "Relation_R": "The person becomes free from bondage to work and its auspicious and inauspicious results",
+            "Effect_E": "Devotional renunciation liberates the individual from karmic consequences",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_09_028"
+            ],
+            "Supporting_Text": "TEXT 28: In this way you will be freed from bondage to work and its auspicious and inauspicious results. With your mind fixed on Me in this principle of renunciation, you will be liberated and come to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_045",
+            "Chapter": 9,
+            "Candidate_Law": "Liberation through Devotional Renunciation",
+            "Condition_C": "When a person follows the principle of renunciation with the mind fixed on the Supreme Lord",
+            "Relation_R": "The person becomes liberated and attains the Supreme Lord",
+            "Effect_E": "Devotional renunciation leads to liberation and divine attainment",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_09_028"
+            ],
+            "Supporting_Text": "TEXT 28: In this way you will be freed from bondage to work and its auspicious and inauspicious results. With your mind fixed on Me in this principle of renunciation, you will be liberated and come to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_046",
+            "Chapter": 9,
+            "Candidate_Law": "Divine Equality and Impartiality",
+            "Condition_C": "When the Supreme Lord's relationship with all living beings is considered",
+            "Relation_R": "He is equal to all and envies or favours no one",
+            "Effect_E": "The Supreme Lord is impartial toward all living beings",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_09_029"
+            ],
+            "Supporting_Text": "TEXT 29: I envy no one, nor am I partial to anyone. I am equal to all. But whoever renders service unto Me in devotion is a friend, is in Me, and I am also a friend to him.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_047",
+            "Chapter": 9,
+            "Candidate_Law": "Reciprocal Relationship between the Supreme Lord and Devotee",
+            "Condition_C": "When a person renders devotional service to the Supreme Lord",
+            "Relation_R": "The devotee becomes His friend and exists in Him, and He reciprocates as the devotee's friend",
+            "Effect_E": "Devotional service establishes a reciprocal relationship between the Supreme Lord and the devotee",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_09_029"
+            ],
+            "Supporting_Text": "TEXT 29: I envy no one, nor am I partial to anyone. I am equal to all. But whoever renders service unto Me in devotion is a friend, is in Me, and I am also a friend to him.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_048",
+            "Chapter": 9,
+            "Candidate_Law": "Devotional Determination as the Basis for Recognizing a Person as Saintly",
+            "Condition_C": "When a person performs even an extremely abominable action but remains engaged in devotional service with proper determination",
+            "Relation_R": "The person is to be considered saintly",
+            "Effect_E": "Steadfast devotional determination is the basis for recognizing the person's spiritual orientation",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_09_030"
+            ],
+            "Supporting_Text": "TEXT 30: Even if one commits the most abominable action, if he is engaged in devotional service he is to be considered saintly because he is properly situated in his determination.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_049",
+            "Chapter": 9,
+            "Candidate_Law": "Rapid Righteousness and Lasting Peace through Devotion",
+            "Condition_C": "When a person remains firmly engaged in devotional service despite previous wrongdoing",
+            "Relation_R": "The person quickly becomes righteous and attains lasting peace",
+            "Effect_E": "Devotional commitment leads toward moral transformation and lasting peace",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 31",
+            "Supporting_Verse_IDs": [
+                "BG_09_031"
+            ],
+            "Supporting_Text": "TEXT 31: He quickly becomes righteous and attains lasting peace. O son of Kuntī, declare it boldly that My devotee never perishes.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_050",
+            "Chapter": 9,
+            "Candidate_Law": "Assurance of the Devotee's Non-Perishing",
+            "Condition_C": "When a person becomes a devotee of the Supreme Lord",
+            "Relation_R": "The devotee never perishes",
+            "Effect_E": "Devotional commitment is accompanied by the assurance of ultimate spiritual preservation",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 31",
+            "Supporting_Verse_IDs": [
+                "BG_09_031"
+            ],
+            "Supporting_Text": "TEXT 31: He quickly becomes righteous and attains lasting peace. O son of Kuntī, declare it boldly that My devotee never perishes.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_051",
+            "Chapter": 9,
+            "Candidate_Law": "Attainment of the Supreme Destination through Taking Shelter in the Lord",
+            "Condition_C": "When people take shelter in the Supreme Lord, regardless of the social or birth categories specified in the text",
+            "Relation_R": "They can attain the supreme destination",
+            "Effect_E": "Access to the supreme spiritual destination is not restricted by those social categories",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_09_032"
+            ],
+            "Supporting_Text": "TEXT 32: O son of Pṛthā, those who take shelter in Me, though they be of lower birth – women, vaiśyas [merchants] and śūdras [workers] – can attain the supreme destination.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_052",
+            "Chapter": 9,
+            "Candidate_Law": "Call to Loving Devotional Service in the Temporary World",
+            "Condition_C": "When people have come into the temporary and miserable material world",
+            "Relation_R": "They are instructed to engage in loving service to the Supreme Lord",
+            "Effect_E": "Loving devotional service is prescribed as the spiritual response to material existence",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_09_033"
+            ],
+            "Supporting_Text": "TEXT 33: How much more this is so of the righteous brāhmaṇas, the devotees and the saintly kings. Therefore, having come to this temporary, miserable world, engage in loving service unto Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH09_053",
+            "Chapter": 9,
+            "Candidate_Law": "Attainment through Complete Absorption in the Supreme Lord",
+            "Condition_C": "When a person constantly thinks of the Supreme Lord, becomes His devotee, offers obeisances and worships Him",
+            "Relation_R": "The person becomes completely absorbed in Him and surely attains Him",
+            "Effect_E": "Complete devotional absorption leads to attainment of the Supreme Lord",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_09_034"
+            ],
+            "Supporting_Text": "TEXT 34: Engage your mind always in thinking of Me, become My devotee, offer obeisances to Me and worship Me. Being completely absorbed in Me, surely you will come to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH09_10"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH09_01",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Supremacy of Confidential Knowledge and Faith-Based Devotion",
+            "Description": "Confidential spiritual knowledge enables self-realization and relief from material misery, while faith in devotional service is necessary for attaining the Supreme Lord.",
+            "Constituent_FGLs": [
+                "FGL_CH09_001",
+                "FGL_CH09_002",
+                "FGL_CH09_003",
+                "FGL_CH09_004"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_09_001",
+                "BG_09_002",
+                "BG_09_003"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: My dear Arjuna, because you are never envious of Me, I shall impart to you this most confidential knowledge and realization, knowing which you shall be relieved of the miseries of material existence.\nTEXT 2: This knowledge is the king of education, the most secret of all secrets. It is the purest knowledge, and because it gives direct perception of the self by realization, it is the perfection of religion. It is everlasting, and it is joyfully performed.\nTEXT 3: Those who are not faithful in this devotional service cannot attain Me, O conqueror of enemies. Therefore they return to the path of birth and death in this material world."
+        },
+        {
+            "CPL_ID": "CPL_CH09_02",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Divine Immanence and Transcendence of the Supreme Lord",
+            "Description": "The Supreme Lord pervades and sustains all beings while remaining distinct from material creation; all created existence rests within Him.",
+            "Constituent_FGLs": [
+                "FGL_CH09_005",
+                "FGL_CH09_006",
+                "FGL_CH09_007",
+                "FGL_CH09_008",
+                "FGL_CH09_009",
+                "FGL_CH09_010"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_09_004",
+                "BG_09_005",
+                "BG_09_006"
+            ],
+            "Supporting_Text": "TEXT 4: By Me, in My unmanifested form, this entire universe is pervaded. All beings are in Me, but I am not in them.\nTEXT 5: And yet everything that is created does not rest in Me. Behold My mystic opulence! Although I am the maintainer of all living entities and although I am everywhere, I am not a part of this cosmic manifestation, for My Self is the very source of creation.\nTEXT 6: Understand that as the mighty wind, blowing everywhere, rests always in the sky, all created beings rest in Me."
+        },
+        {
+            "CPL_ID": "CPL_CH09_03",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Divine Governance and Cyclical Nature of Cosmic Existence",
+            "Description": "The Supreme Lord governs material nature through His will and potency, directing the recurring processes of cosmic creation and dissolution while remaining detached from material activities.",
+            "Constituent_FGLs": [
+                "FGL_CH09_011",
+                "FGL_CH09_012",
+                "FGL_CH09_013",
+                "FGL_CH09_014",
+                "FGL_CH09_015",
+                "FGL_CH09_016",
+                "FGL_CH09_017"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_09_007",
+                "BG_09_008",
+                "BG_09_009",
+                "BG_09_010"
+            ],
+            "Supporting_Text": "TEXT 7: O son of Kuntī, at the end of the millennium all material manifestations enter into My nature, and at the beginning of another millennium, by My potency, I create them again.\nTEXT 8: The whole cosmic order is under Me. Under My will it is automatically manifested again and again, and under My will it is annihilated at the end.\nTEXT 9: O Dhanañjaya, all this work cannot bind Me. I am ever detached from all these material activities, seated as though neutral.\nTEXT 10: This material nature, which is one of My energies, is working under My direction, O son of Kuntī, producing all moving and nonmoving beings. Under its rule this manifestation is created and annihilated again and again."
+        },
+        {
+            "CPL_ID": "CPL_CH09_04",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Recognition of Divine Nature and the Practice of Devotional Worship",
+            "Description": "Failure to recognize the transcendental nature of the Supreme Lord produces delusion and spiritual failure, whereas great souls recognize Him and engage in determined devotional worship.",
+            "Constituent_FGLs": [
+                "FGL_CH09_018",
+                "FGL_CH09_019",
+                "FGL_CH09_020",
+                "FGL_CH09_021",
+                "FGL_CH09_022",
+                "FGL_CH09_023"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_09_011",
+                "BG_09_012",
+                "BG_09_013",
+                "BG_09_014",
+                "BG_09_015"
+            ],
+            "Supporting_Text": "TEXT 11: Fools deride Me when I descend in the human form. They do not know My transcendental nature as the Supreme Lord of all that be.\nTEXT 12: Those who are thus bewildered are attracted by demonic and atheistic views. In that deluded condition, their hopes for liberation, their fruitive activities, and their culture of knowledge are all defeated.\nTEXT 13: O son of Pṛthā, those who are not deluded, the great souls, are under the protection of the divine nature. They are fully engaged in devotional service because they know Me as the Supreme Personality of Godhead, original and inexhaustible.\nTEXT 14: Always chanting My glories, endeavoring with great determination, bowing down before Me, these great souls perpetually worship Me with devotion.\nTEXT 15: Others, who engage in sacrifice by the cultivation of knowledge, worship the Supreme Lord as the one without a second, as diverse in many, and in the universal form."
+        },
+        {
+            "CPL_ID": "CPL_CH09_05",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of the Supreme Lord as the Universal Source, Support and Essence of Reality",
+            "Description": "The Supreme Lord is identified with the components of sacrifice, the parental source, the object of knowledge, the Vedic expressions, the ultimate goal, the witness, the refuge and the basis of all existence.",
+            "Constituent_FGLs": [
+                "FGL_CH09_024",
+                "FGL_CH09_025",
+                "FGL_CH09_026",
+                "FGL_CH09_027",
+                "FGL_CH09_028",
+                "FGL_CH09_029",
+                "FGL_CH09_030",
+                "FGL_CH09_031",
+                "FGL_CH09_032",
+                "FGL_CH09_033"
+            ],
+            "Constituent_Count": 10,
+            "Supporting_Verse_IDs": [
+                "BG_09_016",
+                "BG_09_017",
+                "BG_09_018",
+                "BG_09_019"
+            ],
+            "Supporting_Text": "TEXT 16: But it is I who am the ritual, I the sacrifice, the offering to the ancestors, the healing herb, the transcendental chant. I am the butter and the fire and the offering.\nTEXT 17: I am the father of this universe, the mother, the support and the grandsire. I am the object of knowledge, the purifier and the syllable oṁ. I am also the Ṛg, the Sāma and the Yajur Vedas.\nTEXT 18: I am the goal, the sustainer, the master, the witness, the abode, the refuge and the most dear friend. I am the creation and the annihilation, the basis of everything, the resting place and the eternal seed.\nTEXT 19: O Arjuna, I give heat, and I withhold and send forth the rain. I am immortality, and I am also death personified. Both spirit and matter are in Me."
+        },
+        {
+            "CPL_ID": "CPL_CH09_06",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Limitations of Ritualistic Worship and Temporary Material Attainment",
+            "Description": "Ritualistic worship and the pursuit of heavenly enjoyment produce temporary results, which are exhausted and lead to return to mortal existence and repeated birth and death.",
+            "Constituent_FGLs": [
+                "FGL_CH09_034",
+                "FGL_CH09_035",
+                "FGL_CH09_036"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_09_020",
+                "BG_09_021"
+            ],
+            "Supporting_Text": "TEXT 20: Those who study the Vedas and drink the soma juice, seeking the heavenly planets, worship Me indirectly. Purified of sinful reactions, they take birth on the pious, heavenly planet of Indra, where they enjoy godly delights.\nTEXT 21: When they have thus enjoyed vast heavenly sense pleasure and the results of their pious activities are exhausted, they return to this mortal planet again. Thus those who seek sense enjoyment by adhering to the principles of the three Vedas achieve only repeated birth and death."
+        },
+        {
+            "CPL_ID": "CPL_CH09_07",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Supremacy of Exclusive Devotion and Divine Reciprocity",
+            "Description": "Exclusive devotion brings divine provision and preservation, while the Supreme Lord remains the ultimate enjoyer of sacrifices; failure to recognize His transcendental nature leads to spiritual downfall.",
+            "Constituent_FGLs": [
+                "FGL_CH09_037",
+                "FGL_CH09_038",
+                "FGL_CH09_039",
+                "FGL_CH09_040"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_09_022",
+                "BG_09_023",
+                "BG_09_024"
+            ],
+            "Supporting_Text": "TEXT 22: But those who always worship Me with exclusive devotion, meditating on My transcendental form – to them I carry what they lack, and I preserve what they have.\nTEXT 23: Those who are devotees of other gods and who worship them with faith actually worship only Me, O son of Kuntī, but they do so in a wrong way.\nTEXT 24: I am the only enjoyer and master of all sacrifices. Therefore, those who do not recognize My true transcendental nature fall down."
+        },
+        {
+            "CPL_ID": "CPL_CH09_08",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Worship, Action and Devotional Renunciation as Paths to Liberation",
+            "Description": "The object of worship determines the destination, while sincere offerings and dedication of all activities to the Supreme Lord free the individual from karmic bondage and lead to liberation.",
+            "Constituent_FGLs": [
+                "FGL_CH09_041",
+                "FGL_CH09_042",
+                "FGL_CH09_043",
+                "FGL_CH09_044",
+                "FGL_CH09_045"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_09_025",
+                "BG_09_026",
+                "BG_09_027",
+                "BG_09_028"
+            ],
+            "Supporting_Text": "TEXT 25: Those who worship the demigods will take birth among the demigods; those who worship the ancestors go to the ancestors; those who worship ghosts and spirits will take birth among such beings; and those who worship Me will live with Me.\nTEXT 26: If one offers Me with love and devotion a leaf, a flower, a fruit or water, I will accept it.\nTEXT 27: Whatever you do, whatever you eat, whatever you offer or give away, and whatever austerities you perform – do that, O son of Kuntī, as an offering to Me.\nTEXT 28: In this way you will be freed from bondage to work and its auspicious and inauspicious results. With your mind fixed on Me in this principle of renunciation, you will be liberated and come to Me."
+        },
+        {
+            "CPL_ID": "CPL_CH09_09",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Divine Impartiality and the Transformative Power of Devotion",
+            "Description": "The Supreme Lord is impartial to all, yet establishes a reciprocal relationship with devotees; determined devotional service can transform a person, lead to righteousness and peace, and assure spiritual preservation.",
+            "Constituent_FGLs": [
+                "FGL_CH09_046",
+                "FGL_CH09_047",
+                "FGL_CH09_048",
+                "FGL_CH09_049",
+                "FGL_CH09_050"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_09_029",
+                "BG_09_030",
+                "BG_09_031"
+            ],
+            "Supporting_Text": "TEXT 29: I envy no one, nor am I partial to anyone. I am equal to all. But whoever renders service unto Me in devotion is a friend, is in Me, and I am also a friend to him.\nTEXT 30: Even if one commits the most abominable action, if he is engaged in devotional service he is to be considered saintly because he is properly situated in his determination.\nTEXT 31: He quickly becomes righteous and attains lasting peace. O son of Kuntī, declare it boldly that My devotee never perishes."
+        },
+        {
+            "CPL_ID": "CPL_CH09_10",
+            "Chapter": 9,
+            "Canonical_Philosophical_Law": "Law of Universal Accessibility and Complete Absorption in Devotional Service",
+            "Description": "Taking shelter in the Supreme Lord enables attainment of the supreme destination, and complete absorption in loving devotional service leads to the Supreme Lord.",
+            "Constituent_FGLs": [
+                "FGL_CH09_051",
+                "FGL_CH09_052",
+                "FGL_CH09_053"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_09_032",
+                "BG_09_033",
+                "BG_09_034"
+            ],
+            "Supporting_Text": "TEXT 32: O son of Pṛthā, those who take shelter in Me, though they be of lower birth – women, vaiśyas [merchants] and śūdras [workers] – can attain the supreme destination.\nTEXT 33: How much more this is so of the righteous brāhmaṇas, the devotees and the saintly kings. Therefore, having come to this temporary, miserable world, engage in loving service unto Me.\nTEXT 34: Engage your mind always in thinking of Me, become My devotee, offer obeisances to Me and worship Me. Being completely absorbed in Me, surely you will come to Me."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH09_001",
+            "CPL_ID": "CPL_CH09_01"
+        },
+        {
+            "FGL_ID": "FGL_CH09_002",
+            "CPL_ID": "CPL_CH09_01"
+        },
+        {
+            "FGL_ID": "FGL_CH09_003",
+            "CPL_ID": "CPL_CH09_01"
+        },
+        {
+            "FGL_ID": "FGL_CH09_004",
+            "CPL_ID": "CPL_CH09_01"
+        },
+        {
+            "FGL_ID": "FGL_CH09_005",
+            "CPL_ID": "CPL_CH09_02"
+        },
+        {
+            "FGL_ID": "FGL_CH09_006",
+            "CPL_ID": "CPL_CH09_02"
+        },
+        {
+            "FGL_ID": "FGL_CH09_007",
+            "CPL_ID": "CPL_CH09_02"
+        },
+        {
+            "FGL_ID": "FGL_CH09_008",
+            "CPL_ID": "CPL_CH09_02"
+        },
+        {
+            "FGL_ID": "FGL_CH09_009",
+            "CPL_ID": "CPL_CH09_02"
+        },
+        {
+            "FGL_ID": "FGL_CH09_010",
+            "CPL_ID": "CPL_CH09_02"
+        },
+        {
+            "FGL_ID": "FGL_CH09_011",
+            "CPL_ID": "CPL_CH09_03"
+        },
+        {
+            "FGL_ID": "FGL_CH09_012",
+            "CPL_ID": "CPL_CH09_03"
+        },
+        {
+            "FGL_ID": "FGL_CH09_013",
+            "CPL_ID": "CPL_CH09_03"
+        },
+        {
+            "FGL_ID": "FGL_CH09_014",
+            "CPL_ID": "CPL_CH09_03"
+        },
+        {
+            "FGL_ID": "FGL_CH09_015",
+            "CPL_ID": "CPL_CH09_03"
+        },
+        {
+            "FGL_ID": "FGL_CH09_016",
+            "CPL_ID": "CPL_CH09_03"
+        },
+        {
+            "FGL_ID": "FGL_CH09_017",
+            "CPL_ID": "CPL_CH09_03"
+        },
+        {
+            "FGL_ID": "FGL_CH09_018",
+            "CPL_ID": "CPL_CH09_04"
+        },
+        {
+            "FGL_ID": "FGL_CH09_019",
+            "CPL_ID": "CPL_CH09_04"
+        },
+        {
+            "FGL_ID": "FGL_CH09_020",
+            "CPL_ID": "CPL_CH09_04"
+        },
+        {
+            "FGL_ID": "FGL_CH09_021",
+            "CPL_ID": "CPL_CH09_04"
+        },
+        {
+            "FGL_ID": "FGL_CH09_022",
+            "CPL_ID": "CPL_CH09_04"
+        },
+        {
+            "FGL_ID": "FGL_CH09_023",
+            "CPL_ID": "CPL_CH09_04"
+        },
+        {
+            "FGL_ID": "FGL_CH09_024",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_025",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_026",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_027",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_028",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_029",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_030",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_031",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_032",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_033",
+            "CPL_ID": "CPL_CH09_05"
+        },
+        {
+            "FGL_ID": "FGL_CH09_034",
+            "CPL_ID": "CPL_CH09_06"
+        },
+        {
+            "FGL_ID": "FGL_CH09_035",
+            "CPL_ID": "CPL_CH09_06"
+        },
+        {
+            "FGL_ID": "FGL_CH09_036",
+            "CPL_ID": "CPL_CH09_06"
+        },
+        {
+            "FGL_ID": "FGL_CH09_037",
+            "CPL_ID": "CPL_CH09_07"
+        },
+        {
+            "FGL_ID": "FGL_CH09_038",
+            "CPL_ID": "CPL_CH09_07"
+        },
+        {
+            "FGL_ID": "FGL_CH09_039",
+            "CPL_ID": "CPL_CH09_07"
+        },
+        {
+            "FGL_ID": "FGL_CH09_040",
+            "CPL_ID": "CPL_CH09_07"
+        },
+        {
+            "FGL_ID": "FGL_CH09_041",
+            "CPL_ID": "CPL_CH09_08"
+        },
+        {
+            "FGL_ID": "FGL_CH09_042",
+            "CPL_ID": "CPL_CH09_08"
+        },
+        {
+            "FGL_ID": "FGL_CH09_043",
+            "CPL_ID": "CPL_CH09_08"
+        },
+        {
+            "FGL_ID": "FGL_CH09_044",
+            "CPL_ID": "CPL_CH09_08"
+        },
+        {
+            "FGL_ID": "FGL_CH09_045",
+            "CPL_ID": "CPL_CH09_08"
+        },
+        {
+            "FGL_ID": "FGL_CH09_046",
+            "CPL_ID": "CPL_CH09_09"
+        },
+        {
+            "FGL_ID": "FGL_CH09_047",
+            "CPL_ID": "CPL_CH09_09"
+        },
+        {
+            "FGL_ID": "FGL_CH09_048",
+            "CPL_ID": "CPL_CH09_09"
+        },
+        {
+            "FGL_ID": "FGL_CH09_049",
+            "CPL_ID": "CPL_CH09_09"
+        },
+        {
+            "FGL_ID": "FGL_CH09_050",
+            "CPL_ID": "CPL_CH09_09"
+        },
+        {
+            "FGL_ID": "FGL_CH09_051",
+            "CPL_ID": "CPL_CH09_10"
+        },
+        {
+            "FGL_ID": "FGL_CH09_052",
+            "CPL_ID": "CPL_CH09_10"
+        },
+        {
+            "FGL_ID": "FGL_CH09_053",
+            "CPL_ID": "CPL_CH09_10"
+        }
+    ]
+}

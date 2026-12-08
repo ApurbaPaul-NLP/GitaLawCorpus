@@ -1,0 +1,2486 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 2,
+    "Statistics": {
+        "Total_FGLs": 86,
+        "Total_CPLs": 23,
+        "Total_Mappings": 94,
+        "FGLs_with_Multiple_CPLs": 7,
+        "Singleton_CPLs": 3,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 88,
+        "CPL_Verse_Associations": 73,
+        "Distinct_Supporting_Verses": 63
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH02_001",
+            "Chapter": 2,
+            "Candidate_Law": "Wise persons do not lament for the living or the dead",
+            "Condition_C": "When a person possesses wisdom concerning life and death",
+            "Relation_R": "Wisdom distinguishes the transient bodily condition from the enduring self",
+            "Effect_E": "Lamentation for the living or the dead is unwarranted",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 11",
+            "Supporting_Verse_IDs": [
+                "BG_02_011"
+            ],
+            "Supporting_Text": "TEXT 11: The Supreme Personality of Godhead said: While speaking learned words, you are mourning for what is not worthy of grief. Those who are wise lament neither for the living nor for the dead.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_002",
+            "Chapter": 2,
+            "Candidate_Law": "The self exists across past, present, and future",
+            "Condition_C": "When considering the existence of the self across time",
+            "Relation_R": "The self maintains continuity of existence across temporal states",
+            "Effect_E": "Neither the self nor the addressed persons cease to exist",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 12",
+            "Supporting_Verse_IDs": [
+                "BG_02_012"
+            ],
+            "Supporting_Text": "TEXT 12: Never was there a time when I did not exist, nor you, nor all these kings; nor in the future shall any of us cease to be.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_003",
+            "Chapter": 2,
+            "Candidate_Law": "The embodied soul passes through successive bodily stages and into another body",
+            "Condition_C": "When the embodied soul undergoes bodily development and death",
+            "Relation_R": "The soul passes from boyhood to youth to old age and subsequently into another body",
+            "Effect_E": "The transition into another body at death is analogous to the preceding bodily transitions",
+            "Relation_Nature": "Sequential",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 13",
+            "Supporting_Verse_IDs": [
+                "BG_02_013"
+            ],
+            "Supporting_Text": "TEXT 13: As the embodied soul continuously passes, in this body, from boyhood to youth to old age, the soul similarly passes into another body at death. A sober person is not bewildered by such a change.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_004",
+            "Chapter": 2,
+            "Candidate_Law": "Sense-derived happiness and distress are temporary",
+            "Condition_C": "When happiness and distress arise from sense perception",
+            "Relation_R": "Their appearance and disappearance follow a temporary pattern",
+            "Effect_E": "Happiness and distress do not endure permanently",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 14",
+            "Supporting_Verse_IDs": [
+                "BG_02_014"
+            ],
+            "Supporting_Text": "TEXT 14: O son of Kuntī, the nonpermanent appearance of happiness and distress, and their disappearance in due course, are like the appearance and disappearance of winter and summer seasons. They arise from sense perception, O scion of Bharata, and one must learn to tolerate them without being disturbed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_005",
+            "Chapter": 2,
+            "Candidate_Law": "Temporary happiness and distress should be tolerated",
+            "Condition_C": "When temporary happiness and distress arise from sense perception",
+            "Relation_R": "Their temporary nature provides a basis for disciplined endurance",
+            "Effect_E": "One should tolerate them without becoming disturbed",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 14",
+            "Supporting_Verse_IDs": [
+                "BG_02_014"
+            ],
+            "Supporting_Text": "TEXT 14: O son of Kuntī, the nonpermanent appearance of happiness and distress, and their disappearance in due course, are like the appearance and disappearance of winter and summer seasons. They arise from sense perception, O scion of Bharata, and one must learn to tolerate them without being disturbed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_006",
+            "Chapter": 2,
+            "Candidate_Law": "Equanimity in happiness and distress is associated with eligibility for liberation",
+            "Condition_C": "When a person remains undisturbed and steady in happiness and distress",
+            "Relation_R": "Steadiness in both conditions is associated with eligibility for liberation",
+            "Effect_E": "The person becomes eligible for liberation",
+            "Relation_Nature": "Enabling",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 15",
+            "Supporting_Verse_IDs": [
+                "BG_02_015"
+            ],
+            "Supporting_Text": "TEXT 15: O best among men [Arjuna], the person who is not disturbed by happiness and distress and is steady in both is certainly eligible for liberation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_007",
+            "Chapter": 2,
+            "Candidate_Law": "The material body is non-enduring while the soul is eternal",
+            "Condition_C": "When the nature of the material body and soul is examined",
+            "Relation_R": "The body is characterized by non-endurance, whereas the soul is characterized by permanence",
+            "Effect_E": "The body does not endure, while the soul does not undergo change",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 16",
+            "Supporting_Verse_IDs": [
+                "BG_02_016"
+            ],
+            "Supporting_Text": "TEXT 16: Those who are seers of the truth have concluded that of the nonexistent [the material body] there is no endurance and of the eternal [the soul] there is no change. This they have concluded by studying the nature of both.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_008",
+            "Chapter": 2,
+            "Candidate_Law": "The soul pervading the body is indestructible",
+            "Condition_C": "When the imperishable soul pervades the body",
+            "Relation_R": "Pervasion of the body is attributed to the indestructible soul",
+            "Effect_E": "The soul cannot be destroyed",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 17",
+            "Supporting_Verse_IDs": [
+                "BG_02_017"
+            ],
+            "Supporting_Text": "TEXT 17: That which pervades the entire body you should know to be indestructible. No one is able to destroy that imperishable soul.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_009",
+            "Chapter": 2,
+            "Candidate_Law": "The material body of the eternal living entity comes to an end",
+            "Condition_C": "When an eternal living entity is embodied in a material body",
+            "Relation_R": "The material body is subject to termination",
+            "Effect_E": "The body eventually comes to an end",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 18",
+            "Supporting_Verse_IDs": [
+                "BG_02_018"
+            ],
+            "Supporting_Text": "TEXT 18: The material body of the indestructible, immeasurable and eternal living entity is sure to come to an end; therefore, fight, O descendant of Bharata.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_010",
+            "Chapter": 2,
+            "Candidate_Law": "The self neither kills nor is killed",
+            "Condition_C": "When the self is considered in relation to killing",
+            "Relation_R": "The self is neither the slayer nor the object of ultimate destruction",
+            "Effect_E": "The self neither kills nor is killed",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 19",
+            "Supporting_Verse_IDs": [
+                "BG_02_019"
+            ],
+            "Supporting_Text": "TEXT 19: Neither he who thinks the living entity the slayer nor he who thinks it slain is in knowledge, for the self slays not nor is slain.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_011",
+            "Chapter": 2,
+            "Candidate_Law": "The soul is unborn and does not undergo birth or death",
+            "Condition_C": "When the nature of the soul is considered",
+            "Relation_R": "The soul is characterized by the absence of birth and death",
+            "Effect_E": "The soul remains unborn and beyond birth and death",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 20",
+            "Supporting_Verse_IDs": [
+                "BG_02_020"
+            ],
+            "Supporting_Text": "TEXT 20: For the soul there is neither birth nor death at any time. He has not come into being, does not come into being, and will not come into being. He is unborn, eternal, ever-existing and primeval. He is not slain when the body is slain.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_012",
+            "Chapter": 2,
+            "Candidate_Law": "The soul is eternal and ever-existing",
+            "Condition_C": "When the soul is considered in its intrinsic nature",
+            "Relation_R": "Eternity and primordial existence characterize the soul",
+            "Effect_E": "The soul is eternal, ever-existing, and primeval",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 20",
+            "Supporting_Verse_IDs": [
+                "BG_02_020"
+            ],
+            "Supporting_Text": "TEXT 20: For the soul there is neither birth nor death at any time. He has not come into being, does not come into being, and will not come into being. He is unborn, eternal, ever-existing and primeval. He is not slain when the body is slain.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_013",
+            "Chapter": 2,
+            "Candidate_Law": "The destruction of the body does not destroy the soul",
+            "Condition_C": "When the material body is destroyed",
+            "Relation_R": "The destruction of the body does not extend to the soul",
+            "Effect_E": "The soul remains unslain",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 20",
+            "Supporting_Verse_IDs": [
+                "BG_02_020"
+            ],
+            "Supporting_Text": "TEXT 20: For the soul there is neither birth nor death at any time. He has not come into being, does not come into being, and will not come into being. He is unborn, eternal, ever-existing and primeval. He is not slain when the body is slain.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_014",
+            "Chapter": 2,
+            "Candidate_Law": "The soul relinquishes old bodies and accepts new bodies",
+            "Condition_C": "When an embodied soul leaves an old body",
+            "Relation_R": "The transition from an old body to a new one is compared to changing garments",
+            "Effect_E": "The soul accepts a new material body",
+            "Relation_Nature": "Analogical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 22",
+            "Supporting_Verse_IDs": [
+                "BG_02_022"
+            ],
+            "Supporting_Text": "TEXT 22: As a person puts on new garments, giving up old ones, the soul similarly accepts new material bodies, giving up the old and useless ones.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_015",
+            "Chapter": 2,
+            "Candidate_Law": "The soul cannot be destroyed by physical elements",
+            "Condition_C": "When the soul is considered in relation to weapons, fire, water, and wind",
+            "Relation_R": "Physical destructive processes do not affect the soul",
+            "Effect_E": "The soul cannot be cut, burned, moistened, or withered",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 23",
+            "Supporting_Verse_IDs": [
+                "BG_02_023"
+            ],
+            "Supporting_Text": "TEXT 23: The soul can never be cut to pieces by any weapon, nor burned by fire, nor moistened by water, nor withered by the wind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_016",
+            "Chapter": 2,
+            "Candidate_Law": "The soul is unbreakable, insoluble, and unchangeable",
+            "Condition_C": "When the intrinsic properties of the individual soul are considered",
+            "Relation_R": "These properties characterize the soul's enduring nature",
+            "Effect_E": "The soul remains unbreakable, insoluble, everlasting, and unchanged",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 24",
+            "Supporting_Verse_IDs": [
+                "BG_02_024"
+            ],
+            "Supporting_Text": "TEXT 24: This individual soul is unbreakable and insoluble, and can be neither burned nor dried. He is everlasting, present everywhere, unchangeable, immovable and eternally the same.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_017",
+            "Chapter": 2,
+            "Candidate_Law": "The soul is invisible, inconceivable, and immutable",
+            "Condition_C": "When the soul is considered beyond ordinary sensory apprehension",
+            "Relation_R": "Its nature is characterized by invisibility, inconceivability, and immutability",
+            "Effect_E": "The soul is understood as invisible, inconceivable, and immutable",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 25",
+            "Supporting_Verse_IDs": [
+                "BG_02_025"
+            ],
+            "Supporting_Text": "TEXT 25: It is said that the soul is invisible, inconceivable and immutable. Knowing this, you should not grieve for the body.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_018",
+            "Chapter": 2,
+            "Candidate_Law": "Lamentation is unwarranted even under the assumption of repeated birth and death",
+            "Condition_C": "Even if one assumes that the soul or symptoms of life repeatedly undergo birth and death",
+            "Relation_R": "The assumed cycle of birth and death does not provide sufficient reason for lamentation",
+            "Effect_E": "One should not lament",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 26",
+            "Supporting_Verse_IDs": [
+                "BG_02_026"
+            ],
+            "Supporting_Text": "TEXT 26: If, however, you think that the soul [or the symptoms of life] will always be born and die forever, you still have no reason to lament, O mighty-armed.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_019",
+            "Chapter": 2,
+            "Candidate_Law": "Birth is followed by death and death by rebirth",
+            "Condition_C": "When a being takes birth",
+            "Relation_R": "The cycle of embodied existence connects birth with death and death with subsequent birth",
+            "Effect_E": "One who is born is certain to die and to take birth again",
+            "Relation_Nature": "Sequential",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 27",
+            "Supporting_Verse_IDs": [
+                "BG_02_027"
+            ],
+            "Supporting_Text": "TEXT 27: One who has taken his birth is sure to die, and after death one is sure to take birth again. Therefore, in the unavoidable discharge of your duty, you should not lament.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_020",
+            "Chapter": 2,
+            "Candidate_Law": "Created beings pass through unmanifest and manifest states",
+            "Condition_C": "When created beings are considered across their existence",
+            "Relation_R": "Their existence proceeds from an unmanifest beginning to a manifest interval and back to an unmanifest state",
+            "Effect_E": "Created beings are unmanifest before and after their manifest existence",
+            "Relation_Nature": "Sequential",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 28",
+            "Supporting_Verse_IDs": [
+                "BG_02_028"
+            ],
+            "Supporting_Text": "TEXT 28: All created beings are unmanifest in their beginning, manifest in their interim state, and unmanifest again when annihilated. So what need is there for lamentation?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_021",
+            "Chapter": 2,
+            "Candidate_Law": "The soul is difficult for many to understand",
+            "Condition_C": "When people encounter descriptions or accounts of the soul",
+            "Relation_R": "The soul's nature is difficult to comprehend despite hearing or describing it",
+            "Effect_E": "Some people remain unable to understand the soul",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Epistemological",
+            "Supporting_Verse_Reference": "Text 29",
+            "Supporting_Verse_IDs": [
+                "BG_02_029"
+            ],
+            "Supporting_Text": "TEXT 29: Some look on the soul as amazing, some describe him as amazing, and some hear of him as amazing, while others, even after hearing about him, cannot understand him at all.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_022",
+            "Chapter": 2,
+            "Candidate_Law": "The indwelling self cannot be slain",
+            "Condition_C": "When the self is understood as the indwelling entity within the body",
+            "Relation_R": "The indwelling self is not subject to bodily destruction",
+            "Effect_E": "The self cannot be slain",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "Text 30",
+            "Supporting_Verse_IDs": [
+                "BG_02_030"
+            ],
+            "Supporting_Text": "TEXT 30: O descendant of Bharata, he who dwells in the body can never be slain. Therefore you need not grieve for any living being.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_023",
+            "Chapter": 2,
+            "Candidate_Law": "Specific prescribed duty determines appropriate engagement",
+            "Condition_C": "When a person considers their specific prescribed duty as a kshatriya",
+            "Relation_R": "Duty provides the normative basis for determining appropriate engagement",
+            "Effect_E": "One should recognize and undertake the prescribed duty of fighting on religious principles",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 31",
+            "Supporting_Verse_IDs": [
+                "BG_02_031"
+            ],
+            "Supporting_Text": "TEXT 31: Considering your specific duty as a kṣatriya, you should know that there is no better engagement for you than fighting on religious principles; and so there is no need for hesitation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_024",
+            "Chapter": 2,
+            "Candidate_Law": "An unsought opportunity for righteous fighting can open access to heavenly attainment",
+            "Condition_C": "When a kshatriya encounters an unsought opportunity for such fighting",
+            "Relation_R": "Such an opportunity is associated with access to higher attainment",
+            "Effect_E": "The opportunity can open the way to the heavenly planets",
+            "Relation_Nature": "Enabling",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 32",
+            "Supporting_Verse_IDs": [
+                "BG_02_032"
+            ],
+            "Supporting_Text": "TEXT 32: O Pārtha, happy are the kṣatriyas to whom such fighting opportunities come unsought, opening for them the doors of the heavenly planets.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_025",
+            "Chapter": 2,
+            "Candidate_Law": "Neglecting the prescribed religious duty of fighting leads to sin and loss of reputation",
+            "Condition_C": "When a person fails to perform the prescribed religious duty of fighting",
+            "Relation_R": "Neglect of this duty is associated with sinful consequence and reputational loss",
+            "Effect_E": "The person incurs sin and loses reputation",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 33",
+            "Supporting_Verse_IDs": [
+                "BG_02_033"
+            ],
+            "Supporting_Text": "TEXT 33: If, however, you do not perform your religious duty of fighting, then you will certainly incur sins for neglecting your duties and thus lose your reputation as a fighter.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_026",
+            "Chapter": 2,
+            "Candidate_Law": "Dishonor can be worse than death for a respectable person",
+            "Condition_C": "When a respectable person is subjected to dishonor",
+            "Relation_R": "Dishonor is evaluated as more severe than death",
+            "Effect_E": "Disgrace can be worse than death",
+            "Relation_Nature": "Comparative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 34",
+            "Supporting_Verse_IDs": [
+                "BG_02_034"
+            ],
+            "Supporting_Text": "TEXT 34: People will always speak of your infamy, and for a respectable person, dishonor is worse than death.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_027",
+            "Chapter": 2,
+            "Candidate_Law": "Abandoning duty out of fear damages one's standing among respected observers",
+            "Condition_C": "When a person leaves the battlefield out of fear",
+            "Relation_R": "Great generals who esteem the person's name and fame interpret the abandonment as evidence of fear and insignificance",
+            "Effect_E": "The person is regarded as insignificant by those observers",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "Text 35",
+            "Supporting_Verse_IDs": [
+                "BG_02_035"
+            ],
+            "Supporting_Text": "TEXT 35: The great generals who have highly esteemed your name and fame will think that you have left the battlefield out of fear only, and thus they will consider you insignificant.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_028",
+            "Chapter": 2,
+            "Candidate_Law": "Failure to perform expected duty invites criticism from adversaries",
+            "Condition_C": "When a person fails to perform the expected duty",
+            "Relation_R": "Adversaries respond with criticism and scorn",
+            "Effect_E": "The person becomes subject to painful criticism",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "Text 36",
+            "Supporting_Verse_IDs": [
+                "BG_02_036"
+            ],
+            "Supporting_Text": "TEXT 36: Your enemies will describe you in many unkind words and scorn your ability. What could be more painful for you?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_029",
+            "Chapter": 2,
+            "Candidate_Law": "Performing prescribed battlefield duty may lead to victory or heavenly attainment",
+            "Condition_C": "When a person performs the prescribed duty of fighting",
+            "Relation_R": "The possible outcomes include death followed by heavenly attainment or victory followed by earthly enjoyment",
+            "Effect_E": "The person may attain either of the stated outcomes",
+            "Relation_Nature": "Conditional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 37",
+            "Supporting_Verse_IDs": [
+                "BG_02_037"
+            ],
+            "Supporting_Text": "TEXT 37: O son of Kuntī, either you will be killed on the battlefield and attain the heavenly planets, or you will conquer and enjoy the earthly kingdom. Therefore, get up with determination and fight.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_030",
+            "Chapter": 2,
+            "Candidate_Law": "Equanimous performance of duty avoids sinful reaction",
+            "Condition_C": "When a person performs duty without considering happiness or distress, loss or gain, victory or defeat",
+            "Relation_R": "Equanimous action is associated with freedom from sinful reaction",
+            "Effect_E": "The person does not incur sin",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 38",
+            "Supporting_Verse_IDs": [
+                "BG_02_038"
+            ],
+            "Supporting_Text": "TEXT 38: Do thou fight for the sake of fighting, without considering happiness or distress, loss or gain, victory or defeat – and by so doing you shall never incur sin.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_05",
+                "CPL_CH02_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_031",
+            "Chapter": 2,
+            "Candidate_Law": "Work performed with knowledge and without attachment to results frees one from bondage",
+            "Condition_C": "When a person acts in the described knowledge and without attachment to fruitive results",
+            "Relation_R": "Detached action is associated with freedom from the bondage of work",
+            "Effect_E": "The person can become free from the bondage of work",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 39",
+            "Supporting_Verse_IDs": [
+                "BG_02_039"
+            ],
+            "Supporting_Text": "TEXT 39: Thus far I have described this knowledge to you through analytical study. Now listen as I explain it in terms of working without fruitive results. O son of Pṛthā, when you act in such knowledge you can free yourself from the bondage of works.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_032",
+            "Chapter": 2,
+            "Candidate_Law": "Advancement on the path of knowledge is not lost",
+            "Condition_C": "When a person makes progress in the described spiritual endeavour",
+            "Relation_R": "Progress on this path is not subject to loss or diminution",
+            "Effect_E": "Even partial progress is retained",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 40",
+            "Supporting_Verse_IDs": [
+                "BG_02_040"
+            ],
+            "Supporting_Text": "TEXT 40: In this endeavor there is no loss or diminution, and a little advancement on this path can protect one from the most dangerous type of fear.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_033",
+            "Chapter": 2,
+            "Candidate_Law": "Little advancement on the spiritual path can protect against great fear",
+            "Condition_C": "When a person makes even a small amount of advancement on the described path",
+            "Relation_R": "Such advancement provides protection against a serious form of fear",
+            "Effect_E": "The person can be protected from great fear",
+            "Relation_Nature": "Enabling",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 40",
+            "Supporting_Verse_IDs": [
+                "BG_02_040"
+            ],
+            "Supporting_Text": "TEXT 40: In this endeavor there is no loss or diminution, and a little advancement on this path can protect one from the most dangerous type of fear.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_034",
+            "Chapter": 2,
+            "Candidate_Law": "Those following the described path possess resolute determination",
+            "Condition_C": "When a person follows the described path",
+            "Relation_R": "The path is associated with resolute purpose and a unified aim",
+            "Effect_E": "The person's determination becomes single-pointed",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 41",
+            "Supporting_Verse_IDs": [
+                "BG_02_041"
+            ],
+            "Supporting_Text": "TEXT 41: Those who are on this path are resolute in purpose, and their aim is one. O beloved child of the Kurus, the intelligence of those who are irresolute is many-branched.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_035",
+            "Chapter": 2,
+            "Candidate_Law": "Irresolute intelligence is divided among multiple aims",
+            "Condition_C": "When a person's intelligence lacks resolute purpose",
+            "Relation_R": "The absence of unified determination is associated with multiplicity of aims",
+            "Effect_E": "The person's intelligence becomes many-branched",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 41",
+            "Supporting_Verse_IDs": [
+                "BG_02_041"
+            ],
+            "Supporting_Text": "TEXT 41: Those who are on this path are resolute in purpose, and their aim is one. O beloved child of the Kurus, the intelligence of those who are irresolute is many-branched.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_036",
+            "Chapter": 2,
+            "Candidate_Law": "Attachment to fruitive religious activities reflects limited knowledge",
+            "Condition_C": "When people of limited knowledge become attached to the fruitive recommendations of the Vedas",
+            "Relation_R": "Limited knowledge is associated with attachment to promised material and heavenly rewards",
+            "Effect_E": "People become attached to fruitive religious activities",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Epistemological",
+            "Supporting_Verse_Reference": "Texts 42-43",
+            "Supporting_Verse_IDs": [
+                "BG_02_042",
+                "BG_02_043"
+            ],
+            "Supporting_Text": "TEXTS 42-43: Men of small knowledge are very much attached to the flowery words of the Vedas, which recommend various fruitive activities for elevation to heavenly planets, resultant good birth, power, and so forth. Being desirous of sense gratification and opulent life, they say that there is nothing more than this.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_037",
+            "Chapter": 2,
+            "Candidate_Law": "Desire for sense gratification and opulence can make material enjoyment the highest goal",
+            "Condition_C": "When people desire sense gratification and material opulence",
+            "Relation_R": "These desires are associated with the belief that material enjoyment is the ultimate objective",
+            "Effect_E": "They regard material enjoyment as the highest goal",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Texts 42-43",
+            "Supporting_Verse_IDs": [
+                "BG_02_042",
+                "BG_02_043"
+            ],
+            "Supporting_Text": "TEXTS 42-43: Men of small knowledge are very much attached to the flowery words of the Vedas, which recommend various fruitive activities for elevation to heavenly planets, resultant good birth, power, and so forth. Being desirous of sense gratification and opulent life, they say that there is nothing more than this.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_038",
+            "Chapter": 2,
+            "Candidate_Law": "Attachment to sense enjoyment and material opulence obstructs devotional determination",
+            "Condition_C": "When a person's mind is excessively attached to sense enjoyment and material opulence and is bewildered by them",
+            "Relation_R": "Such attachment and bewilderment obstruct resolute determination for devotional service to the Supreme Lord",
+            "Effect_E": "Resolute devotional determination does not arise",
+            "Relation_Nature": "Inhibitory",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 44",
+            "Supporting_Verse_IDs": [
+                "BG_02_044"
+            ],
+            "Supporting_Text": "TEXT 44: In the minds of those who are too attached to sense enjoyment and material opulence, and who are bewildered by such things, the resolute determination for devotional service to the Supreme Lord does not take place.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_039",
+            "Chapter": 2,
+            "Candidate_Law": "The Vedas deal mainly with the three modes of material nature",
+            "Condition_C": "When the subject matter of the Vedas is considered",
+            "Relation_R": "The Vedas are described as dealing mainly with the three modes of material nature",
+            "Effect_E": "The three modes constitute their principal subject matter",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 45",
+            "Supporting_Verse_IDs": [
+                "BG_02_045"
+            ],
+            "Supporting_Text": "TEXT 45: The Vedas deal mainly with the subject of the three modes of material nature. O Arjuna, become transcendental to these three modes. Be free from all dualities and from all anxieties for gain and safety, and be established in the self.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_040",
+            "Chapter": 2,
+            "Candidate_Law": "Transcendence of the three modes involves freedom from dualities and anxieties",
+            "Condition_C": "When a person seeks to become transcendental to the three modes",
+            "Relation_R": "The prescribed orientation involves freedom from dualities and anxieties for gain and safety, together with establishment in the self",
+            "Effect_E": "The person should become established in the self beyond the three modes",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 45",
+            "Supporting_Verse_IDs": [
+                "BG_02_045"
+            ],
+            "Supporting_Text": "TEXT 45: The Vedas deal mainly with the subject of the three modes of material nature. O Arjuna, become transcendental to these three modes. Be free from all dualities and from all anxieties for gain and safety, and be established in the self.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_041",
+            "Chapter": 2,
+            "Candidate_Law": "Knowledge of the purpose of the Vedas encompasses the purposes of their individual prescriptions",
+            "Condition_C": "When a person understands the purpose behind the Vedas",
+            "Relation_R": "The comprehensive purpose is compared to a great reservoir that serves the purposes of smaller wells",
+            "Effect_E": "The person who knows the overall purpose understands the purposes served by individual prescriptions",
+            "Relation_Nature": "Analogical",
+            "Domain": "Epistemological",
+            "Supporting_Verse_Reference": "Text 46",
+            "Supporting_Verse_IDs": [
+                "BG_02_046"
+            ],
+            "Supporting_Text": "TEXT 46: All purposes served by a small well can at once be served by a great reservoir of water. Similarly, all the purposes of the Vedas can be served to one who knows the purpose behind them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_042",
+            "Chapter": 2,
+            "Candidate_Law": "One has the right to perform prescribed duty but is not entitled to its fruits",
+            "Condition_C": "When a person performs prescribed duty",
+            "Relation_R": "The right to action is distinguished from entitlement to the results of action",
+            "Effect_E": "One should perform duty without claiming its fruits",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 47",
+            "Supporting_Verse_IDs": [
+                "BG_02_047"
+            ],
+            "Supporting_Text": "TEXT 47: You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_043",
+            "Chapter": 2,
+            "Candidate_Law": "The individual should not regard themselves as the cause of the results of activities",
+            "Condition_C": "When a person performs an action and considers its results",
+            "Relation_R": "The performer is instructed not to consider themselves the cause of the results of their activities",
+            "Effect_E": "One should not consider oneself the cause of the results of activities",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 47",
+            "Supporting_Verse_IDs": [
+                "BG_02_047"
+            ],
+            "Supporting_Text": "TEXT 47: You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_044",
+            "Chapter": 2,
+            "Candidate_Law": "One should not become attached to abandoning prescribed duty",
+            "Condition_C": "When a person is responsible for performing prescribed duty",
+            "Relation_R": "Attachment to not performing duty is discouraged",
+            "Effect_E": "One should not become attached to inaction",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 47",
+            "Supporting_Verse_IDs": [
+                "BG_02_047"
+            ],
+            "Supporting_Text": "TEXT 47: You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_045",
+            "Chapter": 2,
+            "Candidate_Law": "Equanimity toward success and failure constitutes yoga",
+            "Condition_C": "When a person performs prescribed duty while abandoning attachment to success or failure",
+            "Relation_R": "Equanimity in action is identified with yoga",
+            "Effect_E": "Such equanimity is called yoga",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 48",
+            "Supporting_Verse_IDs": [
+                "BG_02_048"
+            ],
+            "Supporting_Text": "TEXT 48: Perform your duty equipoised, O Arjuna, abandoning all attachment to success or failure. Such equanimity is called yoga.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_05",
+                "CPL_CH02_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_046",
+            "Chapter": 2,
+            "Candidate_Law": "Devotional service keeps abominable activities at a distance",
+            "Condition_C": "When a person engages in devotional service and surrenders unto the Lord",
+            "Relation_R": "Devotional service is presented as a means of keeping abominable activities distant",
+            "Effect_E": "Abominable activities are kept far away",
+            "Relation_Nature": "Enabling",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 49",
+            "Supporting_Verse_IDs": [
+                "BG_02_049"
+            ],
+            "Supporting_Text": "TEXT 49: O Dhanañjaya, keep all abominable activities far distant by devotional service, and in that consciousness surrender unto the Lord. Those who want to enjoy the fruits of their work are misers.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_047",
+            "Chapter": 2,
+            "Candidate_Law": "Those seeking the fruits of work are described as misers",
+            "Condition_C": "When people want to enjoy the fruits of their work",
+            "Relation_R": "The pursuit of work-results is associated with the characterization of miserliness",
+            "Effect_E": "They are described as misers",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 49",
+            "Supporting_Verse_IDs": [
+                "BG_02_049"
+            ],
+            "Supporting_Text": "TEXT 49: O Dhanañjaya, keep all abominable activities far distant by devotional service, and in that consciousness surrender unto the Lord. Those who want to enjoy the fruits of their work are misers.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_048",
+            "Chapter": 2,
+            "Candidate_Law": "Devotional service frees a person from good and bad reactions",
+            "Condition_C": "When a person engages in devotional service",
+            "Relation_R": "Devotional service releases the person from both categories of material reaction",
+            "Effect_E": "The person becomes free from good and bad reactions in this life",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 50",
+            "Supporting_Verse_IDs": [
+                "BG_02_050"
+            ],
+            "Supporting_Text": "TEXT 50: A man engaged in devotional service rids himself of both good and bad reactions even in this life. Therefore strive for yoga, which is the art of all work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_049",
+            "Chapter": 2,
+            "Candidate_Law": "Yoga is the art of all work",
+            "Condition_C": "When the nature of yoga in relation to action is considered",
+            "Relation_R": "Yoga is characterized as the art of all work",
+            "Effect_E": "Yoga is the art of all work",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 50",
+            "Supporting_Verse_IDs": [
+                "BG_02_050"
+            ],
+            "Supporting_Text": "TEXT 50: A man engaged in devotional service rids himself of both good and bad reactions even in this life. Therefore strive for yoga, which is the art of all work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_050",
+            "Chapter": 2,
+            "Candidate_Law": "Devotional service frees a person from the results of material work",
+            "Condition_C": "When a person engages in devotional service to the Lord",
+            "Relation_R": "Devotional service releases the person from the results of work in the material world",
+            "Effect_E": "The person becomes free from material work-results",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 51",
+            "Supporting_Verse_IDs": [
+                "BG_02_051"
+            ],
+            "Supporting_Text": "TEXT 51: By thus engaging in devotional service to the Lord, great sages or devotees free themselves from the results of work in the material world. In this way they become free from the cycle of birth and death and attain the state beyond all miseries [by going back to Godhead].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_051",
+            "Chapter": 2,
+            "Candidate_Law": "Freedom from material work-results is associated with release from birth and death and attainment beyond misery",
+            "Condition_C": "When a person engages in devotional service and becomes free from material work-results",
+            "Relation_R": "Freedom from material work-results is associated with release from the cycle of birth and death and attainment beyond all miseries",
+            "Effect_E": "The person becomes free from birth and death and attains a state beyond misery",
+            "Relation_Nature": "Enabling",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 51",
+            "Supporting_Verse_IDs": [
+                "BG_02_051"
+            ],
+            "Supporting_Text": "TEXT 51: By thus engaging in devotional service to the Lord, great sages or devotees free themselves from the results of work in the material world. In this way they become free from the cycle of birth and death and attain the state beyond all miseries [by going back to Godhead].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_13",
+                "CPL_CH02_21"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_052",
+            "Chapter": 2,
+            "Candidate_Law": "Passing beyond delusion changes one's attitude toward received and future teachings",
+            "Condition_C": "When a person's intelligence passes beyond the dense forest of delusion",
+            "Relation_R": "Transcendence of delusion is associated with indifference toward what has been heard and what remains to be heard",
+            "Effect_E": "The person becomes indifferent to both",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Epistemological",
+            "Supporting_Verse_Reference": "Text 52",
+            "Supporting_Verse_IDs": [
+                "BG_02_052"
+            ],
+            "Supporting_Text": "TEXT 52: When your intelligence has passed out of the dense forest of delusion, you shall become indifferent to all that has been heard and all that is to be heard.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_053",
+            "Chapter": 2,
+            "Candidate_Law": "An undisturbed mind fixed in self-realization is associated with attainment of divine consciousness",
+            "Condition_C": "When the mind is no longer disturbed by the flowery language of the Vedas and remains fixed in the trance of self-realization",
+            "Relation_R": "These conditions are associated with attainment of divine consciousness",
+            "Effect_E": "The person attains divine consciousness",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 53",
+            "Supporting_Verse_IDs": [
+                "BG_02_053"
+            ],
+            "Supporting_Text": "TEXT 53: When your mind is no longer disturbed by the flowery language of the Vedas, and when it remains fixed in the trance of self-realization, then you will have attained the divine consciousness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_14"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_054",
+            "Chapter": 2,
+            "Candidate_Law": "Renunciation of sense-gratification desires is a condition of pure transcendental consciousness",
+            "Condition_C": "When a person gives up desires for sense gratification arising from mental concoction",
+            "Relation_R": "Renunciation of such desires is a defining condition of pure transcendental consciousness",
+            "Effect_E": "The person is characterized as situated in pure transcendental consciousness",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 55",
+            "Supporting_Verse_IDs": [
+                "BG_02_055"
+            ],
+            "Supporting_Text": "TEXT 55: The Supreme Personality of Godhead said: O Pārtha, when a man gives up all varieties of desire for sense gratification, which arise from mental concoction, and when his mind, thus purified, finds satisfaction in the self alone, then he is said to be in pure transcendental consciousness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_055",
+            "Chapter": 2,
+            "Candidate_Law": "Satisfaction in the self alone characterizes pure transcendental consciousness",
+            "Condition_C": "When the mind finds satisfaction in the self alone",
+            "Relation_R": "Self-satisfaction is a defining feature of pure transcendental consciousness",
+            "Effect_E": "The person is situated in pure transcendental consciousness",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 55",
+            "Supporting_Verse_IDs": [
+                "BG_02_055"
+            ],
+            "Supporting_Text": "TEXT 55: The Supreme Personality of Godhead said: O Pārtha, when a man gives up all varieties of desire for sense gratification, which arise from mental concoction, and when his mind, thus purified, finds satisfaction in the self alone, then he is said to be in pure transcendental consciousness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_056",
+            "Chapter": 2,
+            "Candidate_Law": "Freedom from disturbance, excessive elation, attachment, fear, and anger characterizes a sage of steady mind",
+            "Condition_C": "When a person remains undisturbed amid the threefold miseries, is not elated when there is happiness, and is free from attachment, fear, and anger",
+            "Relation_R": "These characteristics define the state of a sage of steady mind",
+            "Effect_E": "The person is described as a sage of steady mind",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 56",
+            "Supporting_Verse_IDs": [
+                "BG_02_056"
+            ],
+            "Supporting_Text": "TEXT 56: One who is not disturbed in mind even amidst the threefold miseries or elated when there is happiness, and who is free from attachment, fear and anger, is called a sage of steady mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_057",
+            "Chapter": 2,
+            "Candidate_Law": "Equanimity toward favourable and unfavourable outcomes indicates established knowledge",
+            "Condition_C": "When a person remains unaffected by whatever good or evil they may obtain, neither praising nor despising it",
+            "Relation_R": "Non-reactive evaluation of outcomes is associated with being firmly established in knowledge",
+            "Effect_E": "The person is firmly fixed in perfect knowledge",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 57",
+            "Supporting_Verse_IDs": [
+                "BG_02_057"
+            ],
+            "Supporting_Text": "TEXT 57: In the material world, one who is unaffected by whatever good or evil he may obtain, neither praising it nor despising it, is firmly fixed in perfect knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_15"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_058",
+            "Chapter": 2,
+            "Candidate_Law": "Withdrawal of the senses from sense objects characterizes firm consciousness",
+            "Condition_C": "When a person is able to withdraw the senses from their objects",
+            "Relation_R": "Sensory withdrawal is identified as a characteristic of firm consciousness",
+            "Effect_E": "The person is firmly fixed in perfect consciousness",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 58",
+            "Supporting_Verse_IDs": [
+                "BG_02_058"
+            ],
+            "Supporting_Text": "TEXT 58: One who is able to withdraw his senses from sense objects, as the tortoise draws its limbs within the shell, is firmly fixed in perfect consciousness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_15",
+                "CPL_CH02_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_059",
+            "Chapter": 2,
+            "Candidate_Law": "Experiencing a higher taste enables cessation of sense engagement and stability of consciousness",
+            "Condition_C": "When an embodied soul is restricted from sense enjoyment but experiences a higher taste",
+            "Relation_R": "Experience of a higher taste is associated with ceasing engagement with sense objects",
+            "Effect_E": "The person becomes fixed in consciousness",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 59",
+            "Supporting_Verse_IDs": [
+                "BG_02_059"
+            ],
+            "Supporting_Text": "TEXT 59: Though the embodied soul may be restricted from sense enjoyment, the taste for sense objects remains. But, ceasing such engagements by experiencing a higher taste, he is fixed in consciousness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_060",
+            "Chapter": 2,
+            "Candidate_Law": "The senses can overpower the mind despite attempted control",
+            "Condition_C": "When a person of discrimination attempts to control the senses",
+            "Relation_R": "The strength and impulsiveness of the senses can forcibly carry away the mind",
+            "Effect_E": "The mind can be forcibly carried away",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 60",
+            "Supporting_Verse_IDs": [
+                "BG_02_060"
+            ],
+            "Supporting_Text": "TEXT 60: The senses are so strong and impetuous, O Arjuna, that they forcibly carry away the mind even of a man of discrimination who is endeavoring to control them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_061",
+            "Chapter": 2,
+            "Candidate_Law": "Sense restraint and concentration on Krishna characterize steady intelligence",
+            "Condition_C": "When a person restrains and fully controls the senses while fixing consciousness upon Krishna",
+            "Relation_R": "This combination is identified with steady intelligence",
+            "Effect_E": "The person is known as one of steady intelligence",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 61",
+            "Supporting_Verse_IDs": [
+                "BG_02_061"
+            ],
+            "Supporting_Text": "TEXT 61: One who restrains his senses, keeping them under full control, and fixes his consciousness upon Me, is known as a man of steady intelligence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_15",
+                "CPL_CH02_16",
+                "CPL_CH02_18"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_062",
+            "Chapter": 2,
+            "Candidate_Law": "Contemplation of sense objects produces attachment",
+            "Condition_C": "When a person continually contemplates the objects of the senses",
+            "Relation_R": "Contemplation gives rise to attachment",
+            "Effect_E": "Attachment develops",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 62",
+            "Supporting_Verse_IDs": [
+                "BG_02_062"
+            ],
+            "Supporting_Text": "TEXT 62: While contemplating the objects of the senses, a person develops attachment for them, and from such attachment lust develops, and from lust anger arises.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_063",
+            "Chapter": 2,
+            "Candidate_Law": "Attachment gives rise to lust",
+            "Condition_C": "When attachment to sense objects develops",
+            "Relation_R": "Attachment is followed by the arising of lust",
+            "Effect_E": "Lust develops",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 62",
+            "Supporting_Verse_IDs": [
+                "BG_02_062"
+            ],
+            "Supporting_Text": "TEXT 62: While contemplating the objects of the senses, a person develops attachment for them, and from such attachment lust develops, and from lust anger arises.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_064",
+            "Chapter": 2,
+            "Candidate_Law": "Lust gives rise to anger",
+            "Condition_C": "When lust develops",
+            "Relation_R": "Lust is followed by the arising of anger",
+            "Effect_E": "Anger arises",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 62",
+            "Supporting_Verse_IDs": [
+                "BG_02_062"
+            ],
+            "Supporting_Text": "TEXT 62: While contemplating the objects of the senses, a person develops attachment for them, and from such attachment lust develops, and from lust anger arises.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_065",
+            "Chapter": 2,
+            "Candidate_Law": "Anger gives rise to delusion",
+            "Condition_C": "When anger arises",
+            "Relation_R": "Anger produces complete delusion",
+            "Effect_E": "Complete delusion arises",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 63",
+            "Supporting_Verse_IDs": [
+                "BG_02_063"
+            ],
+            "Supporting_Text": "TEXT 63: From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost one falls down again into the material pool.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_066",
+            "Chapter": 2,
+            "Candidate_Law": "Delusion leads to bewilderment of memory",
+            "Condition_C": "When delusion arises",
+            "Relation_R": "Delusion produces bewilderment of memory",
+            "Effect_E": "Memory becomes bewildered",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 63",
+            "Supporting_Verse_IDs": [
+                "BG_02_063"
+            ],
+            "Supporting_Text": "TEXT 63: From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost one falls down again into the material pool.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_067",
+            "Chapter": 2,
+            "Candidate_Law": "Bewildered memory leads to loss of intelligence",
+            "Condition_C": "When memory becomes bewildered",
+            "Relation_R": "Bewilderment of memory is followed by loss of intelligence",
+            "Effect_E": "Intelligence is lost",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 63",
+            "Supporting_Verse_IDs": [
+                "BG_02_063"
+            ],
+            "Supporting_Text": "TEXT 63: From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost one falls down again into the material pool.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_068",
+            "Chapter": 2,
+            "Candidate_Law": "Loss of intelligence leads to downfall",
+            "Condition_C": "When intelligence is lost",
+            "Relation_R": "Loss of intelligence is followed by downfall",
+            "Effect_E": "The person falls into the material pool",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 63",
+            "Supporting_Verse_IDs": [
+                "BG_02_063"
+            ],
+            "Supporting_Text": "TEXT 63: From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost one falls down again into the material pool.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_17"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_069",
+            "Chapter": 2,
+            "Candidate_Law": "Freedom from attachment and aversion with regulated sense control enables attainment of the Lord's mercy",
+            "Condition_C": "When a person is free from attachment and aversion and controls the senses through regulative principles",
+            "Relation_R": "Such regulated freedom is associated with obtaining the complete mercy of the Lord",
+            "Effect_E": "The person can obtain the complete mercy of the Lord",
+            "Relation_Nature": "Enabling",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 64",
+            "Supporting_Verse_IDs": [
+                "BG_02_064"
+            ],
+            "Supporting_Text": "TEXT 64: But a person free from all attachment and aversion and able to control his senses through regulative principles of freedom can obtain the complete mercy of the Lord.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_070",
+            "Chapter": 2,
+            "Candidate_Law": "Satisfaction in Krishna consciousness is associated with the disappearance of the threefold miseries",
+            "Condition_C": "When a person is satisfied in Krishna consciousness",
+            "Relation_R": "Such satisfaction is associated with the disappearance of the threefold miseries",
+            "Effect_E": "The threefold miseries of material existence no longer remain",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 65",
+            "Supporting_Verse_IDs": [
+                "BG_02_065"
+            ],
+            "Supporting_Text": "TEXT 65: For one thus satisfied [in Kṛṣṇa consciousness], the threefold miseries of material existence exist no longer; in such satisfied consciousness, one’s intelligence is soon well established.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_18"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_071",
+            "Chapter": 2,
+            "Candidate_Law": "Satisfaction in Krishna consciousness stabilizes intelligence",
+            "Condition_C": "When a person is established in satisfaction in Krishna consciousness",
+            "Relation_R": "Such satisfied consciousness is associated with the stabilization of intelligence",
+            "Effect_E": "Intelligence becomes well established",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 65",
+            "Supporting_Verse_IDs": [
+                "BG_02_065"
+            ],
+            "Supporting_Text": "TEXT 65: For one thus satisfied [in Kṛṣṇa consciousness], the threefold miseries of material existence exist no longer; in such satisfied consciousness, one’s intelligence is soon well established.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_18"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_072",
+            "Chapter": 2,
+            "Candidate_Law": "Without connection with the Supreme, transcendental intelligence and a steady mind are absent",
+            "Condition_C": "When a person is not connected with the Supreme in Krishna consciousness",
+            "Relation_R": "Such disconnection is associated with the absence of transcendental intelligence and a steady mind",
+            "Effect_E": "The person lacks transcendental intelligence and a steady mind",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 66",
+            "Supporting_Verse_IDs": [
+                "BG_02_066"
+            ],
+            "Supporting_Text": "TEXT 66: One who is not connected with the Supreme [in Kṛṣṇa consciousness] can have neither transcendental intelligence nor a steady mind, without which there is no possibility of peace. And how can there be any happiness without peace?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_18"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_073",
+            "Chapter": 2,
+            "Candidate_Law": "A steady mind is necessary for peace",
+            "Condition_C": "When a person seeks peace",
+            "Relation_R": "A steady mind is presented as a necessary condition for peace",
+            "Effect_E": "Without a steady mind, peace is not possible",
+            "Relation_Nature": "Conditional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 66",
+            "Supporting_Verse_IDs": [
+                "BG_02_066"
+            ],
+            "Supporting_Text": "TEXT 66: One who is not connected with the Supreme [in Kṛṣṇa consciousness] can have neither transcendental intelligence nor a steady mind, without which there is no possibility of peace. And how can there be any happiness without peace?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_074",
+            "Chapter": 2,
+            "Candidate_Law": "Peace is necessary for happiness",
+            "Condition_C": "When a person seeks happiness",
+            "Relation_R": "Peace is presented as a necessary condition for happiness",
+            "Effect_E": "Without peace, happiness is not possible",
+            "Relation_Nature": "Conditional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 66",
+            "Supporting_Verse_IDs": [
+                "BG_02_066"
+            ],
+            "Supporting_Text": "TEXT 66: One who is not connected with the Supreme [in Kṛṣṇa consciousness] can have neither transcendental intelligence nor a steady mind, without which there is no possibility of peace. And how can there be any happiness without peace?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_075",
+            "Chapter": 2,
+            "Candidate_Law": "A sense on which the mind focuses can carry away intelligence",
+            "Condition_C": "When the mind focuses on even one roaming sense",
+            "Relation_R": "That sense can overpower intelligence like a strong wind sweeping away a boat",
+            "Effect_E": "The person's intelligence can be carried away",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 67",
+            "Supporting_Verse_IDs": [
+                "BG_02_067"
+            ],
+            "Supporting_Text": "TEXT 67: As a strong wind sweeps away a boat on the water, even one of the roaming senses on which the mind focuses can carry away a man’s intelligence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_076",
+            "Chapter": 2,
+            "Candidate_Law": "Restraint of the senses from their objects characterizes steady intelligence",
+            "Condition_C": "When a person's senses are restrained from their objects",
+            "Relation_R": "Sensory restraint is identified as a characteristic of steady intelligence",
+            "Effect_E": "The person is of steady intelligence",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 68",
+            "Supporting_Verse_IDs": [
+                "BG_02_068"
+            ],
+            "Supporting_Text": "TEXT 68: Therefore, O mighty-armed, one whose senses are restrained from their objects is certainly of steady intelligence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_15",
+                "CPL_CH02_16"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_077",
+            "Chapter": 2,
+            "Candidate_Law": "The self-controlled sage and ordinary beings have different orientations toward wakefulness",
+            "Condition_C": "When the experience of wakefulness and night is considered from the perspectives of ordinary beings and the self-controlled sage",
+            "Relation_R": "Their orientations toward what is perceived as wakefulness and night are reversed",
+            "Effect_E": "What is night for ordinary beings is awakening for the self-controlled sage, and vice versa",
+            "Relation_Nature": "Comparative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 69",
+            "Supporting_Verse_IDs": [
+                "BG_02_069"
+            ],
+            "Supporting_Text": "TEXT 69: What is night for all beings is the time of awakening for the self-controlled; and the time of awakening for all beings is night for the introspective sage.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_20"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_078",
+            "Chapter": 2,
+            "Candidate_Law": "One undisturbed by the flow of desires can attain peace",
+            "Condition_C": "When a person remains undisturbed by the continuous flow of desires",
+            "Relation_R": "The ability to remain undisturbed is associated with attaining peace",
+            "Effect_E": "The person can attain peace",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 70",
+            "Supporting_Verse_IDs": [
+                "BG_02_070"
+            ],
+            "Supporting_Text": "TEXT 70: A person who is not disturbed by the incessant flow of desires – that enter like rivers into the ocean, which is ever being filled but is always still – can alone achieve peace, and not the man who strives to satisfy such desires.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_079",
+            "Chapter": 2,
+            "Candidate_Law": "Striving to satisfy desires does not lead to peace",
+            "Condition_C": "When a person strives to satisfy continuously arising desires",
+            "Relation_R": "The pursuit of desire-satisfaction is contrasted with the attainment of peace",
+            "Effect_E": "The person does not attain peace through such striving",
+            "Relation_Nature": "Inhibitory",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "Text 70",
+            "Supporting_Verse_IDs": [
+                "BG_02_070"
+            ],
+            "Supporting_Text": "TEXT 70: A person who is not disturbed by the incessant flow of desires – that enter like rivers into the ocean, which is ever being filled but is always still – can alone achieve peace, and not the man who strives to satisfy such desires.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_080",
+            "Chapter": 2,
+            "Candidate_Law": "Renunciation of sense-gratification desires, possessiveness, and false ego is associated with real peace",
+            "Condition_C": "When a person gives up desires for sense gratification, the sense of proprietorship, and false ego",
+            "Relation_R": "Such renunciation is associated with attaining real peace",
+            "Effect_E": "The person can attain real peace",
+            "Relation_Nature": "Enabling",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 71",
+            "Supporting_Verse_IDs": [
+                "BG_02_071"
+            ],
+            "Supporting_Text": "TEXT 71: A person who has given up all desires for sense gratification, who lives free from desires, who has given up all sense of proprietorship and is devoid of false ego – he alone can attain real peace.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_19"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_081",
+            "Chapter": 2,
+            "Candidate_Law": "Attainment of spiritual and godly life removes bewilderment",
+            "Condition_C": "When a person attains the described spiritual and godly state",
+            "Relation_R": "Attainment of that state is associated with freedom from bewilderment",
+            "Effect_E": "The person is no longer bewildered",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 72",
+            "Supporting_Verse_IDs": [
+                "BG_02_072"
+            ],
+            "Supporting_Text": "TEXT 72: That is the way of the spiritual and godly life, after attaining which a man is not bewildered. If one is thus situated even at the hour of death, one can enter into the kingdom of God.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_21"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_082",
+            "Chapter": 2,
+            "Candidate_Law": "Being situated in the spiritual state at death enables entry into the kingdom of God",
+            "Condition_C": "When a person remains situated in the described spiritual state even at the hour of death",
+            "Relation_R": "Such a state at death is associated with the possibility of entering the kingdom of God",
+            "Effect_E": "The person can enter the kingdom of God",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "Text 72",
+            "Supporting_Verse_IDs": [
+                "BG_02_072"
+            ],
+            "Supporting_Text": "TEXT 72: That is the way of the spiritual and godly life, after attaining which a man is not bewildered. If one is thus situated even at the hour of death, one can enter into the kingdom of God.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_21"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_083",
+            "Chapter": 2,
+            "Candidate_Law": "Degrading impurities are incompatible with knowledge of the value of life and lead to infamy",
+            "Condition_C": "When degrading impurities arise in a person who should know the value of life",
+            "Relation_R": "Such impurities are described as unfitting and as leading neither to higher planets nor to an honourable outcome",
+            "Effect_E": "The person is exposed to infamy",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 2",
+            "Supporting_Verse_IDs": [
+                "BG_02_002"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: My dear Arjuna, how have these impurities come upon you? They are not at all befitting a man who knows the value of life. They lead not to higher planets but to infamy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_22"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_084",
+            "Chapter": 2,
+            "Candidate_Law": "One should not yield to degrading impotence",
+            "Condition_C": "When a person is confronted by degrading impotence",
+            "Relation_R": "Yielding to such weakness is explicitly discouraged",
+            "Effect_E": "The person should not surrender to it",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 3",
+            "Supporting_Verse_IDs": [
+                "BG_02_003"
+            ],
+            "Supporting_Text": "TEXT 3: O son of Pṛthā, do not yield to this degrading impotence. It does not become you. Give up such petty weakness of heart and arise, O chastiser of the enemy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_22"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_085",
+            "Chapter": 2,
+            "Candidate_Law": "One should abandon petty weakness of heart and rise to action",
+            "Condition_C": "When a person is overcome by petty weakness of heart",
+            "Relation_R": "Abandoning such weakness is prescribed as the appropriate response",
+            "Effect_E": "The person should give up the weakness and rise",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 3",
+            "Supporting_Verse_IDs": [
+                "BG_02_003"
+            ],
+            "Supporting_Text": "TEXT 3: O son of Pṛthā, do not yield to this degrading impotence. It does not become you. Give up such petty weakness of heart and arise, O chastiser of the enemy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_22"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH02_086",
+            "Chapter": 2,
+            "Candidate_Law": "Knowledge of the soul's indestructible nature is incompatible with regarding the self as a killer or causing another to kill",
+            "Condition_C": "When a person knows the soul to be indestructible, eternal, unborn, and immutable",
+            "Relation_R": "Such knowledge is presented as the basis for questioning the act of killing or causing another to kill",
+            "Effect_E": "The knowledgeable person does not regard the self as a killer or cause another to kill",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "Text 21",
+            "Supporting_Verse_IDs": [
+                "BG_02_021"
+            ],
+            "Supporting_Text": "TEXT 21: O Pārtha, how can a person who knows that the soul is indestructible, eternal, unborn and immutable kill anyone or cause anyone to kill?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH02_01",
+                "CPL_CH02_23"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH02_01",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Eternal and Indestructible Nature of the Self",
+            "Description": "The self is eternal, unborn, immutable, and unaffected by the destruction of the material body or physical elements.",
+            "Constituent_FGLs": [
+                "FGL_CH02_002",
+                "FGL_CH02_007",
+                "FGL_CH02_008",
+                "FGL_CH02_010",
+                "FGL_CH02_011",
+                "FGL_CH02_012",
+                "FGL_CH02_013",
+                "FGL_CH02_015",
+                "FGL_CH02_016",
+                "FGL_CH02_017",
+                "FGL_CH02_022",
+                "FGL_CH02_086"
+            ],
+            "Constituent_Count": 12,
+            "Supporting_Verse_IDs": [
+                "BG_02_012",
+                "BG_02_016",
+                "BG_02_017",
+                "BG_02_019",
+                "BG_02_020",
+                "BG_02_021",
+                "BG_02_023",
+                "BG_02_024",
+                "BG_02_025",
+                "BG_02_030"
+            ],
+            "Supporting_Text": "TEXT 12: Never was there a time when I did not exist, nor you, nor all these kings; nor in the future shall any of us cease to be.\nTEXT 16: Those who are seers of the truth have concluded that of the nonexistent [the material body] there is no endurance and of the eternal [the soul] there is no change. This they have concluded by studying the nature of both.\nTEXT 17: That which pervades the entire body you should know to be indestructible. No one is able to destroy that imperishable soul.\nTEXT 19: Neither he who thinks the living entity the slayer nor he who thinks it slain is in knowledge, for the self slays not nor is slain.\nTEXT 20: For the soul there is neither birth nor death at any time. He has not come into being, does not come into being, and will not come into being. He is unborn, eternal, ever-existing and primeval. He is not slain when the body is slain.\nTEXT 21: O Pārtha, how can a person who knows that the soul is indestructible, eternal, unborn and immutable kill anyone or cause anyone to kill?\nTEXT 23: The soul can never be cut to pieces by any weapon, nor burned by fire, nor moistened by water, nor withered by the wind.\nTEXT 24: This individual soul is unbreakable and insoluble, and can be neither burned nor dried. He is everlasting, present everywhere, unchangeable, immovable and eternally the same.\nTEXT 25: It is said that the soul is invisible, inconceivable and immutable. Knowing this, you should not grieve for the body.\nTEXT 30: O descendant of Bharata, he who dwells in the body can never be slain. Therefore you need not grieve for any living being."
+        },
+        {
+            "CPL_ID": "CPL_CH02_02",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Embodied Existence and Transmigration",
+            "Description": "Embodied existence involves bodily stages, bodily termination, and the transition of the soul through successive bodies.",
+            "Constituent_FGLs": [
+                "FGL_CH02_003",
+                "FGL_CH02_009",
+                "FGL_CH02_014",
+                "FGL_CH02_019",
+                "FGL_CH02_020"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_02_013",
+                "BG_02_018",
+                "BG_02_022",
+                "BG_02_027",
+                "BG_02_028"
+            ],
+            "Supporting_Text": "TEXT 13: As the embodied soul continuously passes, in this body, from boyhood to youth to old age, the soul similarly passes into another body at death. A sober person is not bewildered by such a change.\nTEXT 18: The material body of the indestructible, immeasurable and eternal living entity is sure to come to an end; therefore, fight, O descendant of Bharata.\nTEXT 22: As a person puts on new garments, giving up old ones, the soul similarly accepts new material bodies, giving up the old and useless ones.\nTEXT 27: One who has taken his birth is sure to die, and after death one is sure to take birth again. Therefore, in the unavoidable discharge of your duty, you should not lament.\nTEXT 28: All created beings are unmanifest in their beginning, manifest in their interim state, and unmanifest again when annihilated. So what need is there for lamentation?"
+        },
+        {
+            "CPL_ID": "CPL_CH02_03",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Epistemic Difficulty of Understanding the Soul",
+            "Description": "The soul remains difficult for many to understand, even when it is described or heard about.",
+            "Constituent_FGLs": [
+                "FGL_CH02_021"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_02_029"
+            ],
+            "Supporting_Text": "TEXT 29: Some look on the soul as amazing, some describe him as amazing, and some hear of him as amazing, while others, even after hearing about him, cannot understand him at all."
+        },
+        {
+            "CPL_ID": "CPL_CH02_04",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Non-lamentation in Light of the Nature of Existence",
+            "Description": "Understanding the nature of the self and the inevitability of embodied change provides the basis for non-lamentation.",
+            "Constituent_FGLs": [
+                "FGL_CH02_001",
+                "FGL_CH02_018"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_02_011",
+                "BG_02_026"
+            ],
+            "Supporting_Text": "TEXT 11: The Supreme Personality of Godhead said: While speaking learned words, you are mourning for what is not worthy of grief. Those who are wise lament neither for the living nor for the dead.\nTEXT 26: If, however, you think that the soul [or the symptoms of life] will always be born and die forever, you still have no reason to lament, O mighty-armed."
+        },
+        {
+            "CPL_ID": "CPL_CH02_05",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Equanimity toward Temporary Dualities",
+            "Description": "Temporary happiness and distress should be endured with equanimity; steadiness in these conditions is associated with eligibility for liberation.",
+            "Constituent_FGLs": [
+                "FGL_CH02_004",
+                "FGL_CH02_005",
+                "FGL_CH02_006",
+                "FGL_CH02_030",
+                "FGL_CH02_045"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_02_014",
+                "BG_02_015",
+                "BG_02_038",
+                "BG_02_048"
+            ],
+            "Supporting_Text": "TEXT 14: O son of Kuntī, the nonpermanent appearance of happiness and distress, and their disappearance in due course, are like the appearance and disappearance of winter and summer seasons. They arise from sense perception, O scion of Bharata, and one must learn to tolerate them without being disturbed.\nTEXT 15: O best among men [Arjuna], the person who is not disturbed by happiness and distress and is steady in both is certainly eligible for liberation.\nTEXT 38: Do thou fight for the sake of fighting, without considering happiness or distress, loss or gain, victory or defeat – and by so doing you shall never incur sin.\nTEXT 48: Perform your duty equipoised, O Arjuna, abandoning all attachment to success or failure. Such equanimity is called yoga."
+        },
+        {
+            "CPL_ID": "CPL_CH02_06",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Prescribed Duty and Its Stated Outcomes",
+            "Description": "The prescribed duty of a kshatriya is fighting on religious principles, and its performance is associated with the outcomes stated by Krishna.",
+            "Constituent_FGLs": [
+                "FGL_CH02_023",
+                "FGL_CH02_024",
+                "FGL_CH02_025",
+                "FGL_CH02_029"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_02_031",
+                "BG_02_032",
+                "BG_02_033",
+                "BG_02_037"
+            ],
+            "Supporting_Text": "TEXT 31: Considering your specific duty as a kṣatriya, you should know that there is no better engagement for you than fighting on religious principles; and so there is no need for hesitation.\nTEXT 32: O Pārtha, happy are the kṣatriyas to whom such fighting opportunities come unsought, opening for them the doors of the heavenly planets.\nTEXT 33: If, however, you do not perform your religious duty of fighting, then you will certainly incur sins for neglecting your duties and thus lose your reputation as a fighter.\nTEXT 37: O son of Kuntī, either you will be killed on the battlefield and attain the heavenly planets, or you will conquer and enjoy the earthly kingdom. Therefore, get up with determination and fight."
+        },
+        {
+            "CPL_ID": "CPL_CH02_07",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Social Consequences of Abandoning Duty",
+            "Description": "Abandoning prescribed duty can result in dishonour, loss of standing, and criticism from others.",
+            "Constituent_FGLs": [
+                "FGL_CH02_026",
+                "FGL_CH02_027",
+                "FGL_CH02_028"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_02_034",
+                "BG_02_035",
+                "BG_02_036"
+            ],
+            "Supporting_Text": "TEXT 34: People will always speak of your infamy, and for a respectable person, dishonor is worse than death.\nTEXT 35: The great generals who have highly esteemed your name and fame will think that you have left the battlefield out of fear only, and thus they will consider you insignificant.\nTEXT 36: Your enemies will describe you in many unkind words and scorn your ability. What could be more painful for you?"
+        },
+        {
+            "CPL_ID": "CPL_CH02_08",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Detached Duty and Non-appropriation of Results",
+            "Description": "One should perform prescribed duty without attachment to its fruits, without regarding oneself as the cause of its results, and without attachment to inaction.",
+            "Constituent_FGLs": [
+                "FGL_CH02_030",
+                "FGL_CH02_031",
+                "FGL_CH02_042",
+                "FGL_CH02_043",
+                "FGL_CH02_044",
+                "FGL_CH02_045"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_02_038",
+                "BG_02_039",
+                "BG_02_047",
+                "BG_02_048"
+            ],
+            "Supporting_Text": "TEXT 38: Do thou fight for the sake of fighting, without considering happiness or distress, loss or gain, victory or defeat – and by so doing you shall never incur sin.\nTEXT 39: Thus far I have described this knowledge to you through analytical study. Now listen as I explain it in terms of working without fruitive results. O son of Pṛthā, when you act in such knowledge you can free yourself from the bondage of works.\nTEXT 47: You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.\nTEXT 48: Perform your duty equipoised, O Arjuna, abandoning all attachment to success or failure. Such equanimity is called yoga."
+        },
+        {
+            "CPL_ID": "CPL_CH02_09",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Retention and Protective Value of Spiritual Advancement",
+            "Description": "Advancement on the spiritual path is not lost, and even limited advancement can protect against great fear.",
+            "Constituent_FGLs": [
+                "FGL_CH02_032",
+                "FGL_CH02_033"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_02_040"
+            ],
+            "Supporting_Text": "TEXT 40: In this endeavor there is no loss or diminution, and a little advancement on this path can protect one from the most dangerous type of fear."
+        },
+        {
+            "CPL_ID": "CPL_CH02_10",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Resolute and Unified Intelligence",
+            "Description": "Following the described path is associated with resolute, single-pointed determination, whereas irresolute intelligence is many-branched.",
+            "Constituent_FGLs": [
+                "FGL_CH02_034",
+                "FGL_CH02_035"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_02_041"
+            ],
+            "Supporting_Text": "TEXT 41: Those who are on this path are resolute in purpose, and their aim is one. O beloved child of the Kurus, the intelligence of those who are irresolute is many-branched."
+        },
+        {
+            "CPL_ID": "CPL_CH02_11",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Fruitive Attachment and the Obstruction of Devotional Determination",
+            "Description": "Attachment to fruitive religious activities, sense enjoyment, and material opulence is associated with limited knowledge and obstruction of devotional determination.",
+            "Constituent_FGLs": [
+                "FGL_CH02_036",
+                "FGL_CH02_037",
+                "FGL_CH02_038",
+                "FGL_CH02_047"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_02_042",
+                "BG_02_043",
+                "BG_02_044",
+                "BG_02_049"
+            ],
+            "Supporting_Text": "TEXTS 42-43: Men of small knowledge are very much attached to the flowery words of the Vedas, which recommend various fruitive activities for elevation to heavenly planets, resultant good birth, power, and so forth. Being desirous of sense gratification and opulent life, they say that there is nothing more than this.\nTEXT 44: In the minds of those who are too attached to sense enjoyment and material opulence, and who are bewildered by such things, the resolute determination for devotional service to the Supreme Lord does not take place.\nTEXT 49: O Dhanañjaya, keep all abominable activities far distant by devotional service, and in that consciousness surrender unto the Lord. Those who want to enjoy the fruits of their work are misers."
+        },
+        {
+            "CPL_ID": "CPL_CH02_12",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Scope of the Vedas and Transcendence of Material Modes",
+            "Description": "The Vedas principally address the three modes of material nature; understanding their purpose and transcending the modes represent a broader orientation.",
+            "Constituent_FGLs": [
+                "FGL_CH02_039",
+                "FGL_CH02_040",
+                "FGL_CH02_041"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_02_045",
+                "BG_02_046"
+            ],
+            "Supporting_Text": "TEXT 45: The Vedas deal mainly with the subject of the three modes of material nature. O Arjuna, become transcendental to these three modes. Be free from all dualities and from all anxieties for gain and safety, and be established in the self.\nTEXT 46: All purposes served by a small well can at once be served by a great reservoir of water. Similarly, all the purposes of the Vedas can be served to one who knows the purpose behind them."
+        },
+        {
+            "CPL_ID": "CPL_CH02_13",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Devotional Service and Freedom from Material Work-Reactions",
+            "Description": "Devotional service is associated with distancing oneself from abominable activities and freedom from material work-results and reactions.",
+            "Constituent_FGLs": [
+                "FGL_CH02_046",
+                "FGL_CH02_048",
+                "FGL_CH02_049",
+                "FGL_CH02_050",
+                "FGL_CH02_051"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_02_049",
+                "BG_02_050",
+                "BG_02_051"
+            ],
+            "Supporting_Text": "TEXT 49: O Dhanañjaya, keep all abominable activities far distant by devotional service, and in that consciousness surrender unto the Lord. Those who want to enjoy the fruits of their work are misers.\nTEXT 50: A man engaged in devotional service rids himself of both good and bad reactions even in this life. Therefore strive for yoga, which is the art of all work.\nTEXT 51: By thus engaging in devotional service to the Lord, great sages or devotees free themselves from the results of work in the material world. In this way they become free from the cycle of birth and death and attain the state beyond all miseries [by going back to Godhead]."
+        },
+        {
+            "CPL_ID": "CPL_CH02_14",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Transcending Delusion through Self-realization",
+            "Description": "Passing beyond delusion and becoming fixed in self-realization are associated with indifference toward received and future teachings and the attainment of divine consciousness.",
+            "Constituent_FGLs": [
+                "FGL_CH02_052",
+                "FGL_CH02_053"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_02_052",
+                "BG_02_053"
+            ],
+            "Supporting_Text": "TEXT 52: When your intelligence has passed out of the dense forest of delusion, you shall become indifferent to all that has been heard and all that is to be heard.\nTEXT 53: When your mind is no longer disturbed by the flowery language of the Vedas, and when it remains fixed in the trance of self-realization, then you will have attained the divine consciousness."
+        },
+        {
+            "CPL_ID": "CPL_CH02_15",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Characteristics of Steady Consciousness",
+            "Description": "Steady consciousness is characterized by renunciation of sense-gratification desires, satisfaction in the self, equanimity, and firm knowledge.",
+            "Constituent_FGLs": [
+                "FGL_CH02_054",
+                "FGL_CH02_055",
+                "FGL_CH02_056",
+                "FGL_CH02_057",
+                "FGL_CH02_058",
+                "FGL_CH02_061",
+                "FGL_CH02_076"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_02_055",
+                "BG_02_056",
+                "BG_02_057",
+                "BG_02_058",
+                "BG_02_061",
+                "BG_02_068"
+            ],
+            "Supporting_Text": "TEXT 55: The Supreme Personality of Godhead said: O Pārtha, when a man gives up all varieties of desire for sense gratification, which arise from mental concoction, and when his mind, thus purified, finds satisfaction in the self alone, then he is said to be in pure transcendental consciousness.\nTEXT 56: One who is not disturbed in mind even amidst the threefold miseries or elated when there is happiness, and who is free from attachment, fear and anger, is called a sage of steady mind.\nTEXT 57: In the material world, one who is unaffected by whatever good or evil he may obtain, neither praising it nor despising it, is firmly fixed in perfect knowledge.\nTEXT 58: One who is able to withdraw his senses from sense objects, as the tortoise draws its limbs within the shell, is firmly fixed in perfect consciousness.\nTEXT 61: One who restrains his senses, keeping them under full control, and fixes his consciousness upon Me, is known as a man of steady intelligence.\nTEXT 68: Therefore, O mighty-armed, one whose senses are restrained from their objects is certainly of steady intelligence."
+        },
+        {
+            "CPL_ID": "CPL_CH02_16",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Sensory Regulation and the Stability of Intelligence",
+            "Description": "Sensory restraint, higher orientation, and freedom from sensory attachment are associated with stability of consciousness, while uncontrolled senses can disturb the mind and intelligence.",
+            "Constituent_FGLs": [
+                "FGL_CH02_058",
+                "FGL_CH02_059",
+                "FGL_CH02_060",
+                "FGL_CH02_061",
+                "FGL_CH02_069",
+                "FGL_CH02_075",
+                "FGL_CH02_076"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_02_058",
+                "BG_02_059",
+                "BG_02_060",
+                "BG_02_061",
+                "BG_02_064",
+                "BG_02_067",
+                "BG_02_068"
+            ],
+            "Supporting_Text": "TEXT 58: One who is able to withdraw his senses from sense objects, as the tortoise draws its limbs within the shell, is firmly fixed in perfect consciousness.\nTEXT 59: Though the embodied soul may be restricted from sense enjoyment, the taste for sense objects remains. But, ceasing such engagements by experiencing a higher taste, he is fixed in consciousness.\nTEXT 60: The senses are so strong and impetuous, O Arjuna, that they forcibly carry away the mind even of a man of discrimination who is endeavoring to control them.\nTEXT 61: One who restrains his senses, keeping them under full control, and fixes his consciousness upon Me, is known as a man of steady intelligence.\nTEXT 64: But a person free from all attachment and aversion and able to control his senses through regulative principles of freedom can obtain the complete mercy of the Lord.\nTEXT 67: As a strong wind sweeps away a boat on the water, even one of the roaming senses on which the mind focuses can carry away a man’s intelligence.\nTEXT 68: Therefore, O mighty-armed, one whose senses are restrained from their objects is certainly of steady intelligence."
+        },
+        {
+            "CPL_ID": "CPL_CH02_17",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Psychological Chain of Degradation",
+            "Description": "Contemplation of sense objects initiates a sequence involving attachment, lust, anger, delusion, memory bewilderment, loss of intelligence, and downfall.",
+            "Constituent_FGLs": [
+                "FGL_CH02_062",
+                "FGL_CH02_063",
+                "FGL_CH02_064",
+                "FGL_CH02_065",
+                "FGL_CH02_066",
+                "FGL_CH02_067",
+                "FGL_CH02_068"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_02_062",
+                "BG_02_063"
+            ],
+            "Supporting_Text": "TEXT 62: While contemplating the objects of the senses, a person develops attachment for them, and from such attachment lust develops, and from lust anger arises.\nTEXT 63: From anger, complete delusion arises, and from delusion bewilderment of memory. When memory is bewildered, intelligence is lost, and when intelligence is lost one falls down again into the material pool."
+        },
+        {
+            "CPL_ID": "CPL_CH02_18",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Krishna Consciousness and the Stabilization of Intelligence",
+            "Description": "Satisfaction in Krishna consciousness is associated with relief from material miseries and the stabilization of intelligence; disconnection from the Supreme is associated with the absence of transcendental intelligence and a steady mind.",
+            "Constituent_FGLs": [
+                "FGL_CH02_061",
+                "FGL_CH02_070",
+                "FGL_CH02_071",
+                "FGL_CH02_072"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_02_061",
+                "BG_02_065",
+                "BG_02_066"
+            ],
+            "Supporting_Text": "TEXT 61: One who restrains his senses, keeping them under full control, and fixes his consciousness upon Me, is known as a man of steady intelligence.\nTEXT 65: For one thus satisfied [in Kṛṣṇa consciousness], the threefold miseries of material existence exist no longer; in such satisfied consciousness, one’s intelligence is soon well established.\nTEXT 66: One who is not connected with the Supreme [in Kṛṣṇa consciousness] can have neither transcendental intelligence nor a steady mind, without which there is no possibility of peace. And how can there be any happiness without peace?"
+        },
+        {
+            "CPL_ID": "CPL_CH02_19",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Desire Regulation and the Attainment of Peace",
+            "Description": "Remaining undisturbed by desires and relinquishing possessiveness and false ego are associated with peace, which is necessary for happiness.",
+            "Constituent_FGLs": [
+                "FGL_CH02_073",
+                "FGL_CH02_074",
+                "FGL_CH02_078",
+                "FGL_CH02_079",
+                "FGL_CH02_080"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_02_066",
+                "BG_02_070",
+                "BG_02_071"
+            ],
+            "Supporting_Text": "TEXT 66: One who is not connected with the Supreme [in Kṛṣṇa consciousness] can have neither transcendental intelligence nor a steady mind, without which there is no possibility of peace. And how can there be any happiness without peace?\nTEXT 70: A person who is not disturbed by the incessant flow of desires – that enter like rivers into the ocean, which is ever being filled but is always still – can alone achieve peace, and not the man who strives to satisfy such desires.\nTEXT 71: A person who has given up all desires for sense gratification, who lives free from desires, who has given up all sense of proprietorship and is devoid of false ego – he alone can attain real peace."
+        },
+        {
+            "CPL_ID": "CPL_CH02_20",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Distinct Orientation of the Self-controlled Sage",
+            "Description": "The self-controlled sage has a perspective on wakefulness and night that is reversed in relation to that of ordinary beings.",
+            "Constituent_FGLs": [
+                "FGL_CH02_077"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_02_069"
+            ],
+            "Supporting_Text": "TEXT 69: What is night for all beings is the time of awakening for the self-controlled; and the time of awakening for all beings is night for the introspective sage."
+        },
+        {
+            "CPL_ID": "CPL_CH02_21",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of the Spiritual State and Final Liberation",
+            "Description": "The spiritual and godly state is associated with freedom from bewilderment, and remaining situated in that state at death makes entry into the kingdom of God possible.",
+            "Constituent_FGLs": [
+                "FGL_CH02_051",
+                "FGL_CH02_081",
+                "FGL_CH02_082"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_02_051",
+                "BG_02_072"
+            ],
+            "Supporting_Text": "TEXT 51: By thus engaging in devotional service to the Lord, great sages or devotees free themselves from the results of work in the material world. In this way they become free from the cycle of birth and death and attain the state beyond all miseries [by going back to Godhead].\nTEXT 72: That is the way of the spiritual and godly life, after attaining which a man is not bewildered. If one is thus situated even at the hour of death, one can enter into the kingdom of God."
+        },
+        {
+            "CPL_ID": "CPL_CH02_22",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Rejecting Degrading Weakness and Resuming Righteous Action",
+            "Description": "Degrading weakness should be rejected, and one should rise to perform the appropriate action.",
+            "Constituent_FGLs": [
+                "FGL_CH02_083",
+                "FGL_CH02_084",
+                "FGL_CH02_085"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_02_002",
+                "BG_02_003"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: My dear Arjuna, how have these impurities come upon you? They are not at all befitting a man who knows the value of life. They lead not to higher planets but to infamy.\nTEXT 3: O son of Pṛthā, do not yield to this degrading impotence. It does not become you. Give up such petty weakness of heart and arise, O chastiser of the enemy."
+        },
+        {
+            "CPL_ID": "CPL_CH02_23",
+            "Chapter": 2,
+            "Canonical_Philosophical_Law": "Law of Knowledge-based Rejection of the Self as Killer",
+            "Description": "Knowledge of the soul's indestructible nature provides the basis for questioning the self's role as killer or as the cause of killing.",
+            "Constituent_FGLs": [
+                "FGL_CH02_086"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_02_021"
+            ],
+            "Supporting_Text": "TEXT 21: O Pārtha, how can a person who knows that the soul is indestructible, eternal, unborn and immutable kill anyone or cause anyone to kill?"
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH02_001",
+            "CPL_ID": "CPL_CH02_04"
+        },
+        {
+            "FGL_ID": "FGL_CH02_002",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_003",
+            "CPL_ID": "CPL_CH02_02"
+        },
+        {
+            "FGL_ID": "FGL_CH02_004",
+            "CPL_ID": "CPL_CH02_05"
+        },
+        {
+            "FGL_ID": "FGL_CH02_005",
+            "CPL_ID": "CPL_CH02_05"
+        },
+        {
+            "FGL_ID": "FGL_CH02_006",
+            "CPL_ID": "CPL_CH02_05"
+        },
+        {
+            "FGL_ID": "FGL_CH02_007",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_008",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_009",
+            "CPL_ID": "CPL_CH02_02"
+        },
+        {
+            "FGL_ID": "FGL_CH02_010",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_011",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_012",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_013",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_014",
+            "CPL_ID": "CPL_CH02_02"
+        },
+        {
+            "FGL_ID": "FGL_CH02_015",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_016",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_017",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_018",
+            "CPL_ID": "CPL_CH02_04"
+        },
+        {
+            "FGL_ID": "FGL_CH02_019",
+            "CPL_ID": "CPL_CH02_02"
+        },
+        {
+            "FGL_ID": "FGL_CH02_020",
+            "CPL_ID": "CPL_CH02_02"
+        },
+        {
+            "FGL_ID": "FGL_CH02_021",
+            "CPL_ID": "CPL_CH02_03"
+        },
+        {
+            "FGL_ID": "FGL_CH02_022",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_023",
+            "CPL_ID": "CPL_CH02_06"
+        },
+        {
+            "FGL_ID": "FGL_CH02_024",
+            "CPL_ID": "CPL_CH02_06"
+        },
+        {
+            "FGL_ID": "FGL_CH02_025",
+            "CPL_ID": "CPL_CH02_06"
+        },
+        {
+            "FGL_ID": "FGL_CH02_026",
+            "CPL_ID": "CPL_CH02_07"
+        },
+        {
+            "FGL_ID": "FGL_CH02_027",
+            "CPL_ID": "CPL_CH02_07"
+        },
+        {
+            "FGL_ID": "FGL_CH02_028",
+            "CPL_ID": "CPL_CH02_07"
+        },
+        {
+            "FGL_ID": "FGL_CH02_029",
+            "CPL_ID": "CPL_CH02_06"
+        },
+        {
+            "FGL_ID": "FGL_CH02_030",
+            "CPL_ID": "CPL_CH02_05"
+        },
+        {
+            "FGL_ID": "FGL_CH02_030",
+            "CPL_ID": "CPL_CH02_08"
+        },
+        {
+            "FGL_ID": "FGL_CH02_031",
+            "CPL_ID": "CPL_CH02_08"
+        },
+        {
+            "FGL_ID": "FGL_CH02_032",
+            "CPL_ID": "CPL_CH02_09"
+        },
+        {
+            "FGL_ID": "FGL_CH02_033",
+            "CPL_ID": "CPL_CH02_09"
+        },
+        {
+            "FGL_ID": "FGL_CH02_034",
+            "CPL_ID": "CPL_CH02_10"
+        },
+        {
+            "FGL_ID": "FGL_CH02_035",
+            "CPL_ID": "CPL_CH02_10"
+        },
+        {
+            "FGL_ID": "FGL_CH02_036",
+            "CPL_ID": "CPL_CH02_11"
+        },
+        {
+            "FGL_ID": "FGL_CH02_037",
+            "CPL_ID": "CPL_CH02_11"
+        },
+        {
+            "FGL_ID": "FGL_CH02_038",
+            "CPL_ID": "CPL_CH02_11"
+        },
+        {
+            "FGL_ID": "FGL_CH02_039",
+            "CPL_ID": "CPL_CH02_12"
+        },
+        {
+            "FGL_ID": "FGL_CH02_040",
+            "CPL_ID": "CPL_CH02_12"
+        },
+        {
+            "FGL_ID": "FGL_CH02_041",
+            "CPL_ID": "CPL_CH02_12"
+        },
+        {
+            "FGL_ID": "FGL_CH02_042",
+            "CPL_ID": "CPL_CH02_08"
+        },
+        {
+            "FGL_ID": "FGL_CH02_043",
+            "CPL_ID": "CPL_CH02_08"
+        },
+        {
+            "FGL_ID": "FGL_CH02_044",
+            "CPL_ID": "CPL_CH02_08"
+        },
+        {
+            "FGL_ID": "FGL_CH02_045",
+            "CPL_ID": "CPL_CH02_05"
+        },
+        {
+            "FGL_ID": "FGL_CH02_045",
+            "CPL_ID": "CPL_CH02_08"
+        },
+        {
+            "FGL_ID": "FGL_CH02_046",
+            "CPL_ID": "CPL_CH02_13"
+        },
+        {
+            "FGL_ID": "FGL_CH02_047",
+            "CPL_ID": "CPL_CH02_11"
+        },
+        {
+            "FGL_ID": "FGL_CH02_048",
+            "CPL_ID": "CPL_CH02_13"
+        },
+        {
+            "FGL_ID": "FGL_CH02_049",
+            "CPL_ID": "CPL_CH02_13"
+        },
+        {
+            "FGL_ID": "FGL_CH02_050",
+            "CPL_ID": "CPL_CH02_13"
+        },
+        {
+            "FGL_ID": "FGL_CH02_051",
+            "CPL_ID": "CPL_CH02_13"
+        },
+        {
+            "FGL_ID": "FGL_CH02_051",
+            "CPL_ID": "CPL_CH02_21"
+        },
+        {
+            "FGL_ID": "FGL_CH02_052",
+            "CPL_ID": "CPL_CH02_14"
+        },
+        {
+            "FGL_ID": "FGL_CH02_053",
+            "CPL_ID": "CPL_CH02_14"
+        },
+        {
+            "FGL_ID": "FGL_CH02_054",
+            "CPL_ID": "CPL_CH02_15"
+        },
+        {
+            "FGL_ID": "FGL_CH02_055",
+            "CPL_ID": "CPL_CH02_15"
+        },
+        {
+            "FGL_ID": "FGL_CH02_056",
+            "CPL_ID": "CPL_CH02_15"
+        },
+        {
+            "FGL_ID": "FGL_CH02_057",
+            "CPL_ID": "CPL_CH02_15"
+        },
+        {
+            "FGL_ID": "FGL_CH02_058",
+            "CPL_ID": "CPL_CH02_15"
+        },
+        {
+            "FGL_ID": "FGL_CH02_058",
+            "CPL_ID": "CPL_CH02_16"
+        },
+        {
+            "FGL_ID": "FGL_CH02_059",
+            "CPL_ID": "CPL_CH02_16"
+        },
+        {
+            "FGL_ID": "FGL_CH02_060",
+            "CPL_ID": "CPL_CH02_16"
+        },
+        {
+            "FGL_ID": "FGL_CH02_061",
+            "CPL_ID": "CPL_CH02_15"
+        },
+        {
+            "FGL_ID": "FGL_CH02_061",
+            "CPL_ID": "CPL_CH02_16"
+        },
+        {
+            "FGL_ID": "FGL_CH02_061",
+            "CPL_ID": "CPL_CH02_18"
+        },
+        {
+            "FGL_ID": "FGL_CH02_062",
+            "CPL_ID": "CPL_CH02_17"
+        },
+        {
+            "FGL_ID": "FGL_CH02_063",
+            "CPL_ID": "CPL_CH02_17"
+        },
+        {
+            "FGL_ID": "FGL_CH02_064",
+            "CPL_ID": "CPL_CH02_17"
+        },
+        {
+            "FGL_ID": "FGL_CH02_065",
+            "CPL_ID": "CPL_CH02_17"
+        },
+        {
+            "FGL_ID": "FGL_CH02_066",
+            "CPL_ID": "CPL_CH02_17"
+        },
+        {
+            "FGL_ID": "FGL_CH02_067",
+            "CPL_ID": "CPL_CH02_17"
+        },
+        {
+            "FGL_ID": "FGL_CH02_068",
+            "CPL_ID": "CPL_CH02_17"
+        },
+        {
+            "FGL_ID": "FGL_CH02_069",
+            "CPL_ID": "CPL_CH02_16"
+        },
+        {
+            "FGL_ID": "FGL_CH02_070",
+            "CPL_ID": "CPL_CH02_18"
+        },
+        {
+            "FGL_ID": "FGL_CH02_071",
+            "CPL_ID": "CPL_CH02_18"
+        },
+        {
+            "FGL_ID": "FGL_CH02_072",
+            "CPL_ID": "CPL_CH02_18"
+        },
+        {
+            "FGL_ID": "FGL_CH02_073",
+            "CPL_ID": "CPL_CH02_19"
+        },
+        {
+            "FGL_ID": "FGL_CH02_074",
+            "CPL_ID": "CPL_CH02_19"
+        },
+        {
+            "FGL_ID": "FGL_CH02_075",
+            "CPL_ID": "CPL_CH02_16"
+        },
+        {
+            "FGL_ID": "FGL_CH02_076",
+            "CPL_ID": "CPL_CH02_15"
+        },
+        {
+            "FGL_ID": "FGL_CH02_076",
+            "CPL_ID": "CPL_CH02_16"
+        },
+        {
+            "FGL_ID": "FGL_CH02_077",
+            "CPL_ID": "CPL_CH02_20"
+        },
+        {
+            "FGL_ID": "FGL_CH02_078",
+            "CPL_ID": "CPL_CH02_19"
+        },
+        {
+            "FGL_ID": "FGL_CH02_079",
+            "CPL_ID": "CPL_CH02_19"
+        },
+        {
+            "FGL_ID": "FGL_CH02_080",
+            "CPL_ID": "CPL_CH02_19"
+        },
+        {
+            "FGL_ID": "FGL_CH02_081",
+            "CPL_ID": "CPL_CH02_21"
+        },
+        {
+            "FGL_ID": "FGL_CH02_082",
+            "CPL_ID": "CPL_CH02_21"
+        },
+        {
+            "FGL_ID": "FGL_CH02_083",
+            "CPL_ID": "CPL_CH02_22"
+        },
+        {
+            "FGL_ID": "FGL_CH02_084",
+            "CPL_ID": "CPL_CH02_22"
+        },
+        {
+            "FGL_ID": "FGL_CH02_085",
+            "CPL_ID": "CPL_CH02_22"
+        },
+        {
+            "FGL_ID": "FGL_CH02_086",
+            "CPL_ID": "CPL_CH02_01"
+        },
+        {
+            "FGL_ID": "FGL_CH02_086",
+            "CPL_ID": "CPL_CH02_23"
+        }
+    ]
+}

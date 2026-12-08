@@ -1,0 +1,1069 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 14,
+    "Statistics": {
+        "Total_FGLs": 38,
+        "Total_CPLs": 7,
+        "Total_Mappings": 38,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 0,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 62,
+        "CPL_Verse_Associations": 26,
+        "Distinct_Supporting_Verses": 26
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH14_001",
+            "Chapter": 14,
+            "Candidate_Law": "Supreme wisdom enables sages to attain supreme perfection.",
+            "Condition_C": "When a person receives and understands the supreme wisdom declared by the Supreme Lord.",
+            "Relation_R": "Supreme wisdom provides the knowledge through which sages attain the highest spiritual perfection.",
+            "Effect_E": "The knower becomes capable of attaining supreme perfection.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_14_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: Again I shall declare to you this supreme wisdom, the best of all knowledge, knowing which all the sages have attained the supreme perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_002",
+            "Chapter": 14,
+            "Candidate_Law": "Establishment in supreme spiritual knowledge enables the living entity to attain a transcendental nature like that of the Supreme Lord.",
+            "Condition_C": "When a person becomes firmly established in the supreme knowledge.",
+            "Relation_R": "Stable realization of this knowledge elevates the living entity to a transcendental nature comparable to that of the Supreme Lord.",
+            "Effect_E": "The person attains a transcendental state and is no longer subject to birth at creation or disturbance at dissolution.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_14_002"
+            ],
+            "Supporting_Text": "TEXT 2: By becoming fixed in this knowledge, one can attain to the transcendental nature like My own. Thus established, one is not born at the time of creation or disturbed at the time of dissolution.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_003",
+            "Chapter": 14,
+            "Candidate_Law": "The total material substance is the source or field from which embodied births become possible.",
+            "Condition_C": "When the origin of embodied living beings is considered.",
+            "Relation_R": "The total material substance, described as Brahman in this context, provides the material source into which the Supreme Lord places the seed of life.",
+            "Effect_E": "The conditions for the birth of living beings are established.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_14_003"
+            ],
+            "Supporting_Text": "TEXT 3: The total material substance, called Brahman, is the source of birth, and it is that Brahman that I impregnate, making possible the births of all living beings, O son of Bharata.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_004",
+            "Chapter": 14,
+            "Candidate_Law": "The Supreme Lord is the seed-giving father of all species of life.",
+            "Condition_C": "When the origin of living beings across different species is considered.",
+            "Relation_R": "The Supreme Lord impregnates material nature with the seed of life and thereby acts as the father of all living beings.",
+            "Effect_E": "All species of life become possible through the combined roles of material nature and the Supreme Lord.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_14_004"
+            ],
+            "Supporting_Text": "TEXT 4: It should be understood that all species of life, O son of Kuntī, are made possible by birth in this material nature, and that I am the seed-giving father.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_005",
+            "Chapter": 14,
+            "Candidate_Law": "The eternal living entity becomes conditioned when it comes into contact with the three modes of material nature.",
+            "Condition_C": "When the eternal living entity comes into contact with material nature.",
+            "Relation_R": "The three modes—goodness, passion, and ignorance—condition the living entity through its association with material nature.",
+            "Effect_E": "The living entity experiences material conditioning.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_14_005"
+            ],
+            "Supporting_Text": "TEXT 5: Material nature consists of three modes – goodness, passion and ignorance. When the eternal living entity comes in contact with nature, O mighty-armed Arjuna, he becomes conditioned by these modes.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_006",
+            "Chapter": 14,
+            "Candidate_Law": "The mode of goodness is characterized by purity and illumination but conditions the living entity through attachment to happiness and knowledge.",
+            "Condition_C": "When the mode of goodness becomes predominant in an embodied living entity.",
+            "Relation_R": "The purity and illuminating quality of goodness free the individual from sinful reactions while attachment to happiness and knowledge produces material conditioning.",
+            "Effect_E": "The living entity experiences relative purity and illumination but remains conditioned by the mode of goodness.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_14_006"
+            ],
+            "Supporting_Text": "TEXT 6: O sinless one, the mode of goodness, being purer than the others, is illuminating, and it frees one from all sinful reactions. Those situated in that mode become conditioned by a sense of happiness and knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_007",
+            "Chapter": 14,
+            "Candidate_Law": "The mode of passion arises from unlimited desire and longing and binds the embodied living entity to fruitive action.",
+            "Condition_C": "When the mode of passion becomes active in an embodied living entity.",
+            "Relation_R": "Unlimited desires and longings generate attachment to action and its material results.",
+            "Effect_E": "The living entity becomes bound to fruitive activities.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_14_007"
+            ],
+            "Supporting_Text": "TEXT 7: The mode of passion is born of unlimited desires and longings, O son of Kuntī, and because of this the embodied living entity is bound to material fruitive actions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_008",
+            "Chapter": 14,
+            "Candidate_Law": "The mode of ignorance arises from ignorance and produces delusion, madness, indolence, and sleep.",
+            "Condition_C": "When the mode of ignorance predominates in an embodied living entity.",
+            "Relation_R": "Ignorance obscures understanding and gives rise to delusion, madness, indolence, and excessive sleep.",
+            "Effect_E": "The conditioned soul becomes bound by confusion and inertia.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_14_008"
+            ],
+            "Supporting_Text": "TEXT 8: O son of Bharata, know that the mode of darkness, born of ignorance, is the delusion of all embodied living entities. The results of this mode are madness, indolence and sleep, which bind the conditioned soul.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_009",
+            "Chapter": 14,
+            "Candidate_Law": "The three modes condition the living entity through distinct psychological and behavioral attachments.",
+            "Condition_C": "When the modes of goodness, passion, and ignorance operate in an embodied living entity.",
+            "Relation_R": "Goodness binds through happiness, passion through fruitive action, and ignorance through the covering of knowledge and resulting delusion.",
+            "Effect_E": "The living entity remains conditioned in mode-specific ways.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_14_009"
+            ],
+            "Supporting_Text": "TEXT 9: O son of Bharata, the mode of goodness conditions one to happiness; passion conditions one to fruitive action; and ignorance, covering one’s knowledge, binds one to madness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_010",
+            "Chapter": 14,
+            "Candidate_Law": "The three modes repeatedly compete for predominance within material nature.",
+            "Condition_C": "When goodness, passion, and ignorance operate together in material existence.",
+            "Relation_R": "Each mode can become prominent by overcoming the influence of the other two modes.",
+            "Effect_E": "The relative predominance of the modes continually changes.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_14_010"
+            ],
+            "Supporting_Text": "TEXT 10: Sometimes the mode of goodness becomes prominent, defeating the modes of passion and ignorance, O son of Bharata. Sometimes the mode of passion defeats goodness and ignorance, and at other times ignorance defeats goodness and passion. In this way there is always competition for supremacy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_011",
+            "Chapter": 14,
+            "Candidate_Law": "Illumination of the bodily gates by knowledge is a symptom of the predominance of goodness.",
+            "Condition_C": "When the mode of goodness increases within an embodied being.",
+            "Relation_R": "The increased presence of knowledge becomes manifest through the illumination of the body's sensory and cognitive gates.",
+            "Effect_E": "The predominance of goodness can be recognized through bodily illumination by knowledge.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_14_011"
+            ],
+            "Supporting_Text": "TEXT 11: The manifestation of the mode of goodness can be experienced when all the gates of the body are illuminated by knowledge.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_012",
+            "Chapter": 14,
+            "Candidate_Law": "Intense attachment, fruitive activity, endeavor, desire, and hankering are symptoms of the increased mode of passion.",
+            "Condition_C": "When the mode of passion increases within an embodied being.",
+            "Relation_R": "The increase of passion manifests through heightened attachment, action, effort, desire, and longing.",
+            "Effect_E": "The predominance of passion becomes recognizable through these symptoms.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_14_012"
+            ],
+            "Supporting_Text": "TEXT 12: O chief of the Bhāratas, when there is an increase in the mode of passion the symptoms of great attachment, fruitive activity, intense endeavor, and uncontrollable desire and hankering develop.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_013",
+            "Chapter": 14,
+            "Candidate_Law": "Darkness, inertia, madness, and illusion are symptoms of the increased mode of ignorance.",
+            "Condition_C": "When the mode of ignorance increases within an embodied being.",
+            "Relation_R": "The increase of ignorance manifests through obscured understanding, inactivity, madness, and delusion.",
+            "Effect_E": "The predominance of ignorance becomes recognizable through these symptoms.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_14_013"
+            ],
+            "Supporting_Text": "TEXT 13: When there is an increase in the mode of ignorance, O son of Kuru, darkness, inertia, madness and illusion are manifested.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_014",
+            "Chapter": 14,
+            "Candidate_Law": "Death while situated in goodness leads the living entity to the pure higher planets of the great sages.",
+            "Condition_C": "When a living entity dies while the mode of goodness predominates.",
+            "Relation_R": "The mode of goodness determines a favorable post-mortem destination associated with higher and purer realms.",
+            "Effect_E": "The living entity attains the higher planets of the great sages.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_14_014"
+            ],
+            "Supporting_Text": "TEXT 14: When one dies in the mode of goodness, he attains to the pure higher planets of the great sages.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_015",
+            "Chapter": 14,
+            "Candidate_Law": "Death while situated in passion leads the living entity to birth among those attached to fruitive activities.",
+            "Condition_C": "When a living entity dies while the mode of passion predominates.",
+            "Relation_R": "The mode of passion directs the living entity toward a subsequent birth characterized by fruitive activity.",
+            "Effect_E": "The living entity takes birth among those engaged in fruitive actions.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_14_015"
+            ],
+            "Supporting_Text": "TEXT 15: When one dies in the mode of passion, he takes birth among those engaged in fruitive activities; and when one dies in the mode of ignorance, he takes birth in the animal kingdom.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_016",
+            "Chapter": 14,
+            "Candidate_Law": "Death while situated in ignorance leads the living entity to birth in the animal kingdom.",
+            "Condition_C": "When a living entity dies while the mode of ignorance predominates.",
+            "Relation_R": "The mode of ignorance determines a lower form of subsequent embodiment.",
+            "Effect_E": "The living entity takes birth in the animal kingdom.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_14_015"
+            ],
+            "Supporting_Text": "TEXT 15: When one dies in the mode of passion, he takes birth among those engaged in fruitive activities; and when one dies in the mode of ignorance, he takes birth in the animal kingdom.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_017",
+            "Chapter": 14,
+            "Candidate_Law": "Pious action produces a pure result associated with the mode of goodness.",
+            "Condition_C": "When an action is performed in a pious manner.",
+            "Relation_R": "Pious action produces a result characterized by purity and goodness.",
+            "Effect_E": "The performer experiences a result associated with the mode of goodness.",
+            "Relation_Nature": "Causal",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_14_016"
+            ],
+            "Supporting_Text": "TEXT 16: The result of pious action is pure and is said to be in the mode of goodness. But action done in the mode of passion results in misery, and action performed in the mode of ignorance results in foolishness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_018",
+            "Chapter": 14,
+            "Candidate_Law": "Action performed in passion produces misery.",
+            "Condition_C": "When an action is performed under the influence of the mode of passion.",
+            "Relation_R": "The passionate orientation toward action and its results produces suffering.",
+            "Effect_E": "The performer experiences misery.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_14_016"
+            ],
+            "Supporting_Text": "TEXT 16: The result of pious action is pure and is said to be in the mode of goodness. But action done in the mode of passion results in misery, and action performed in the mode of ignorance results in foolishness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_019",
+            "Chapter": 14,
+            "Candidate_Law": "Action performed in ignorance produces foolishness.",
+            "Condition_C": "When an action is performed under the influence of the mode of ignorance.",
+            "Relation_R": "Ignorance obscures discernment and gives rise to foolish consequences.",
+            "Effect_E": "The performer experiences foolishness.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_14_016"
+            ],
+            "Supporting_Text": "TEXT 16: The result of pious action is pure and is said to be in the mode of goodness. But action done in the mode of passion results in misery, and action performed in the mode of ignorance results in foolishness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_020",
+            "Chapter": 14,
+            "Candidate_Law": "Real knowledge develops from the mode of goodness.",
+            "Condition_C": "When the mode of goodness becomes active in a living entity.",
+            "Relation_R": "The illuminating nature of goodness supports the emergence of genuine knowledge.",
+            "Effect_E": "Real knowledge develops.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_14_017"
+            ],
+            "Supporting_Text": "TEXT 17: From the mode of goodness, real knowledge develops; from the mode of passion, greed develops; and from the mode of ignorance develop foolishness, madness and illusion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_021",
+            "Chapter": 14,
+            "Candidate_Law": "Greed develops from the mode of passion.",
+            "Condition_C": "When the mode of passion becomes active in a living entity.",
+            "Relation_R": "Passionate desire and attachment generate increasing greed.",
+            "Effect_E": "Greed develops in the living entity.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_14_017"
+            ],
+            "Supporting_Text": "TEXT 17: From the mode of goodness, real knowledge develops; from the mode of passion, greed develops; and from the mode of ignorance develop foolishness, madness and illusion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_022",
+            "Chapter": 14,
+            "Candidate_Law": "Foolishness, madness, and illusion develop from the mode of ignorance.",
+            "Condition_C": "When the mode of ignorance becomes active in a living entity.",
+            "Relation_R": "Ignorance obscures knowledge and generates distorted understanding and behavior.",
+            "Effect_E": "Foolishness, madness, and illusion develop.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_14_017"
+            ],
+            "Supporting_Text": "TEXT 17: From the mode of goodness, real knowledge develops; from the mode of passion, greed develops; and from the mode of ignorance develop foolishness, madness and illusion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_023",
+            "Chapter": 14,
+            "Candidate_Law": "Those situated in goodness progress toward higher planetary destinations.",
+            "Condition_C": "When a living entity remains predominantly situated in the mode of goodness.",
+            "Relation_R": "The relatively elevated and pure nature of goodness directs the living entity toward higher realms.",
+            "Effect_E": "The living entity progresses to higher planets.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_14_018"
+            ],
+            "Supporting_Text": "TEXT 18: Those situated in the mode of goodness gradually go upward to the higher planets; those in the mode of passion live on the earthly planets; and those in the abominable mode of ignorance go down to the hellish worlds.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_024",
+            "Chapter": 14,
+            "Candidate_Law": "Those situated in passion remain associated with earthly existence.",
+            "Condition_C": "When a living entity remains predominantly situated in the mode of passion.",
+            "Relation_R": "The mode of passion sustains attachment to material action and earthly experience.",
+            "Effect_E": "The living entity remains on the earthly planets.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_14_018"
+            ],
+            "Supporting_Text": "TEXT 18: Those situated in the mode of goodness gradually go upward to the higher planets; those in the mode of passion live on the earthly planets; and those in the abominable mode of ignorance go down to the hellish worlds.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_025",
+            "Chapter": 14,
+            "Candidate_Law": "Those situated in ignorance descend toward hellish destinations.",
+            "Condition_C": "When a living entity remains predominantly situated in the mode of ignorance.",
+            "Relation_R": "The obscuring and degrading influence of ignorance directs the living entity toward lower destinations.",
+            "Effect_E": "The living entity descends to hellish worlds.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_14_018"
+            ],
+            "Supporting_Text": "TEXT 18: Those situated in the mode of goodness gradually go upward to the higher planets; those in the mode of passion live on the earthly planets; and those in the abominable mode of ignorance go down to the hellish worlds.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_026",
+            "Chapter": 14,
+            "Candidate_Law": "Recognizing the three modes as the performers of material activities and knowing the Supreme Lord as transcendental to them leads to spiritual realization.",
+            "Condition_C": "When a person understands that material activities are performed through the modes of nature and recognizes the Supreme Lord as beyond those modes.",
+            "Relation_R": "Correct discernment of material agency together with knowledge of the transcendental Supreme Lord enables spiritual attainment.",
+            "Effect_E": "The person attains the spiritual nature of the Supreme Lord.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_14_019"
+            ],
+            "Supporting_Text": "TEXT 19: When one properly sees that in all activities no other performer is at work than these modes of nature and he knows the Supreme Lord, who is transcendental to all these modes, he attains My spiritual nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_027",
+            "Chapter": 14,
+            "Candidate_Law": "Transcending the three modes frees the embodied living entity from birth, death, old age, and their associated suffering.",
+            "Condition_C": "When an embodied living entity rises beyond the three modes associated with the material body.",
+            "Relation_R": "Transcendence of material conditioning releases the living entity from the recurring limitations of embodied existence.",
+            "Effect_E": "The living entity becomes free from birth, death, old age, and their distress and experiences spiritual happiness.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_14_020"
+            ],
+            "Supporting_Text": "TEXT 20: When the embodied being is able to transcend these three modes associated with the material body, he can become free from birth, death, old age and their distresses and can enjoy nectar even in this life.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_028",
+            "Chapter": 14,
+            "Candidate_Law": "A person who has transcended the modes neither hates their manifestations nor longs for them when they disappear.",
+            "Condition_C": "When illumination, attachment, or delusion appears or disappears in the embodied condition.",
+            "Relation_R": "The transcendental person remains free from aversion toward the modes and from longing for their manifestations.",
+            "Effect_E": "The person maintains equanimity toward the changing manifestations of material nature.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_029",
+            "Chapter": 14,
+            "Candidate_Law": "A person who has transcended the modes remains unwavering and neutral toward their activities.",
+            "Condition_C": "When the three modes produce their characteristic reactions in material existence.",
+            "Relation_R": "The transcendental person recognizes that the modes alone are active and remains undisturbed and neutral toward their operation.",
+            "Effect_E": "The person remains established beyond material conditioning.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_030",
+            "Chapter": 14,
+            "Candidate_Law": "Remaining situated in the self and treating happiness and distress equally are characteristics of one who has transcended the modes.",
+            "Condition_C": "When a person has developed transcendental self-awareness.",
+            "Relation_R": "Inner stability prevents happiness and distress from determining the person's spiritual condition.",
+            "Effect_E": "The person remains equipoised beyond the influence of the modes.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_031",
+            "Chapter": 14,
+            "Candidate_Law": "Equal vision toward earth, stone, and gold characterizes one who has transcended the modes.",
+            "Condition_C": "When a person encounters material objects of different perceived values.",
+            "Relation_R": "Transcendental vision is not governed by distinctions of material worth or desirability.",
+            "Effect_E": "The person regards earth, stone, and gold with equal vision.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_032",
+            "Chapter": 14,
+            "Candidate_Law": "Equal disposition toward desirable and undesirable circumstances characterizes one who has transcended the modes.",
+            "Condition_C": "When a person encounters desirable and undesirable experiences.",
+            "Relation_R": "Transcendence removes dependence on preference and aversion toward material circumstances.",
+            "Effect_E": "The person remains balanced toward both desirable and undesirable conditions.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_033",
+            "Chapter": 14,
+            "Candidate_Law": "Steadiness amid praise and blame, honor and dishonor characterizes one who has transcended the modes.",
+            "Condition_C": "When a person receives praise or blame, honor or dishonor.",
+            "Relation_R": "Transcendental stability prevents social evaluation from disturbing the person's inner state.",
+            "Effect_E": "The person remains steady despite changes in social recognition.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_034",
+            "Chapter": 14,
+            "Candidate_Law": "Equal treatment of friends and enemies characterizes one who has transcended the modes.",
+            "Condition_C": "When a person relates to friends and enemies.",
+            "Relation_R": "Transcendental equanimity overcomes attachment and hostility arising from personal relationships.",
+            "Effect_E": "The person treats friends and enemies alike.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_035",
+            "Chapter": 14,
+            "Candidate_Law": "Renunciation of material activities is a characteristic of one who has transcended the modes.",
+            "Condition_C": "When a person has attained transcendental detachment from material conditioning.",
+            "Relation_R": "Renunciation of material activities expresses freedom from the binding influence of the modes.",
+            "Effect_E": "The person is recognized as having transcended the modes.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 22-25",
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_036",
+            "Chapter": 14,
+            "Candidate_Law": "Unfailing and complete devotional service enables immediate transcendence of the three modes.",
+            "Condition_C": "When a person engages in full devotional service without failure under all circumstances.",
+            "Relation_R": "Unwavering devotional service elevates the practitioner beyond the conditioning influence of material nature.",
+            "Effect_E": "The practitioner transcends the three modes and attains the Brahman level.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_14_026"
+            ],
+            "Supporting_Text": "TEXT 26: One who engages in full devotional service, unfailing in all circumstances, at once transcends the modes of material nature and thus comes to the level of Brahman.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_037",
+            "Chapter": 14,
+            "Candidate_Law": "The Supreme Lord is the basis of the impersonal Brahman, which is immortal, imperishable, and eternal.",
+            "Condition_C": "When the relationship between the Supreme Lord and impersonal Brahman is considered.",
+            "Relation_R": "The Supreme Lord is the foundation of Brahman, whose nature is immortal, imperishable, and eternal.",
+            "Effect_E": "The ontological dependence of Brahman upon the Supreme Lord is established.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_14_027"
+            ],
+            "Supporting_Text": "TEXT 27: And I am the basis of the impersonal Brahman, which is immortal, imperishable and eternal and is the constitutional position of ultimate happiness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH14_038",
+            "Chapter": 14,
+            "Candidate_Law": "The impersonal Brahman is the constitutional basis of ultimate happiness.",
+            "Condition_C": "When the nature of impersonal Brahman is considered in relation to spiritual fulfillment.",
+            "Relation_R": "Brahman is characterized as the eternal and imperishable basis of ultimate happiness.",
+            "Effect_E": "Ultimate happiness is understood as grounded in the eternal spiritual reality.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_14_027"
+            ],
+            "Supporting_Text": "TEXT 27: And I am the basis of the impersonal Brahman, which is immortal, imperishable and eternal and is the constitutional position of ultimate happiness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH14_07"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH14_01",
+            "Chapter": 14,
+            "Canonical_Philosophical_Law": "Law of Supreme Knowledge and Transcendence",
+            "Description": "Supreme spiritual knowledge enables the living entity to attain transcendental realization. Recognition of the modes as the agents of material activity, knowledge of the Supreme Lord beyond those modes, and unwavering devotional service enable freedom from material conditioning and the suffering of embodied existence.",
+            "Constituent_FGLs": [
+                "FGL_CH14_001",
+                "FGL_CH14_002",
+                "FGL_CH14_026",
+                "FGL_CH14_027",
+                "FGL_CH14_036"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_14_001",
+                "BG_14_002",
+                "BG_14_019",
+                "BG_14_020",
+                "BG_14_026"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: Again I shall declare to you this supreme wisdom, the best of all knowledge, knowing which all the sages have attained the supreme perfection.\nTEXT 2: By becoming fixed in this knowledge, one can attain to the transcendental nature like My own. Thus established, one is not born at the time of creation or disturbed at the time of dissolution.\nTEXT 19: When one properly sees that in all activities no other performer is at work than these modes of nature and he knows the Supreme Lord, who is transcendental to all these modes, he attains My spiritual nature.\nTEXT 20: When the embodied being is able to transcend these three modes associated with the material body, he can become free from birth, death, old age and their distresses and can enjoy nectar even in this life.\nTEXT 26: One who engages in full devotional service, unfailing in all circumstances, at once transcends the modes of material nature and thus comes to the level of Brahman."
+        },
+        {
+            "CPL_ID": "CPL_CH14_02",
+            "Chapter": 14,
+            "Canonical_Philosophical_Law": "Law of the Supreme Lord as the Source of Embodied Life",
+            "Description": "Material nature provides the material source and field for the birth of living beings, while the Supreme Lord acts as the seed-giving father. The emergence of embodied life therefore involves the complementary roles of material nature and the Supreme Lord.",
+            "Constituent_FGLs": [
+                "FGL_CH14_003",
+                "FGL_CH14_004"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_14_003",
+                "BG_14_004"
+            ],
+            "Supporting_Text": "TEXT 3: The total material substance, called Brahman, is the source of birth, and it is that Brahman that I impregnate, making possible the births of all living beings, O son of Bharata.\nTEXT 4: It should be understood that all species of life, O son of Kuntī, are made possible by birth in this material nature, and that I am the seed-giving father."
+        },
+        {
+            "CPL_ID": "CPL_CH14_03",
+            "Chapter": 14,
+            "Canonical_Philosophical_Law": "Law of Material Conditioning through the Three Modes",
+            "Description": "The eternal living entity becomes conditioned through contact with goodness, passion, and ignorance. These modes bind the living entity through different attachments and psychological tendencies, while continually competing for predominance within material nature.",
+            "Constituent_FGLs": [
+                "FGL_CH14_005",
+                "FGL_CH14_006",
+                "FGL_CH14_007",
+                "FGL_CH14_008",
+                "FGL_CH14_009",
+                "FGL_CH14_010"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_14_005",
+                "BG_14_006",
+                "BG_14_007",
+                "BG_14_008",
+                "BG_14_009",
+                "BG_14_010"
+            ],
+            "Supporting_Text": "TEXT 5: Material nature consists of three modes – goodness, passion and ignorance. When the eternal living entity comes in contact with nature, O mighty-armed Arjuna, he becomes conditioned by these modes.\nTEXT 6: O sinless one, the mode of goodness, being purer than the others, is illuminating, and it frees one from all sinful reactions. Those situated in that mode become conditioned by a sense of happiness and knowledge.\nTEXT 7: The mode of passion is born of unlimited desires and longings, O son of Kuntī, and because of this the embodied living entity is bound to material fruitive actions.\nTEXT 8: O son of Bharata, know that the mode of darkness, born of ignorance, is the delusion of all embodied living entities. The results of this mode are madness, indolence and sleep, which bind the conditioned soul.\nTEXT 9: O son of Bharata, the mode of goodness conditions one to happiness; passion conditions one to fruitive action; and ignorance, covering one’s knowledge, binds one to madness.\nTEXT 10: Sometimes the mode of goodness becomes prominent, defeating the modes of passion and ignorance, O son of Bharata. Sometimes the mode of passion defeats goodness and ignorance, and at other times ignorance defeats goodness and passion. In this way there is always competition for supremacy."
+        },
+        {
+            "CPL_ID": "CPL_CH14_04",
+            "Chapter": 14,
+            "Canonical_Philosophical_Law": "Law of the Manifestations and Psychological Products of the Three Modes",
+            "Description": "Each mode produces characteristic manifestations and psychological consequences: goodness illuminates and develops knowledge, passion generates attachment, desire, and greed, while ignorance produces darkness, inertia, foolishness, madness, and illusion.",
+            "Constituent_FGLs": [
+                "FGL_CH14_011",
+                "FGL_CH14_012",
+                "FGL_CH14_013",
+                "FGL_CH14_020",
+                "FGL_CH14_021",
+                "FGL_CH14_022"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_14_011",
+                "BG_14_012",
+                "BG_14_013",
+                "BG_14_017"
+            ],
+            "Supporting_Text": "TEXT 11: The manifestation of the mode of goodness can be experienced when all the gates of the body are illuminated by knowledge.\nTEXT 12: O chief of the Bhāratas, when there is an increase in the mode of passion the symptoms of great attachment, fruitive activity, intense endeavor, and uncontrollable desire and hankering develop.\nTEXT 13: When there is an increase in the mode of ignorance, O son of Kuru, darkness, inertia, madness and illusion are manifested.\nTEXT 17: From the mode of goodness, real knowledge develops; from the mode of passion, greed develops; and from the mode of ignorance develop foolishness, madness and illusion."
+        },
+        {
+            "CPL_ID": "CPL_CH14_05",
+            "Chapter": 14,
+            "Canonical_Philosophical_Law": "Law of Karmic Consequences and Destinations of the Three Modes",
+            "Description": "The mode governing a living entity's actions and final condition influences the quality of its experiences and subsequent destination. Goodness is associated with purity, knowledge, and higher destinations; passion with misery, greed, fruitive activity, and earthly existence; and ignorance with foolishness, delusion, and lower destinations.",
+            "Constituent_FGLs": [
+                "FGL_CH14_014",
+                "FGL_CH14_015",
+                "FGL_CH14_016",
+                "FGL_CH14_017",
+                "FGL_CH14_018",
+                "FGL_CH14_019",
+                "FGL_CH14_023",
+                "FGL_CH14_024",
+                "FGL_CH14_025"
+            ],
+            "Constituent_Count": 9,
+            "Supporting_Verse_IDs": [
+                "BG_14_014",
+                "BG_14_015",
+                "BG_14_016",
+                "BG_14_018"
+            ],
+            "Supporting_Text": "TEXT 14: When one dies in the mode of goodness, he attains to the pure higher planets of the great sages.\nTEXT 15: When one dies in the mode of passion, he takes birth among those engaged in fruitive activities; and when one dies in the mode of ignorance, he takes birth in the animal kingdom.\nTEXT 16: The result of pious action is pure and is said to be in the mode of goodness. But action done in the mode of passion results in misery, and action performed in the mode of ignorance results in foolishness.\nTEXT 18: Those situated in the mode of goodness gradually go upward to the higher planets; those in the mode of passion live on the earthly planets; and those in the abominable mode of ignorance go down to the hellish worlds."
+        },
+        {
+            "CPL_ID": "CPL_CH14_06",
+            "Chapter": 14,
+            "Canonical_Philosophical_Law": "Law of Equanimity and Detachment in Transcendence",
+            "Description": "A person who transcends the modes remains neutral toward their manifestations, recognizes that the modes alone operate in material activities, and maintains equanimity toward happiness and distress, material objects, favorable and unfavorable circumstances, praise and blame, honor and dishonor, friends and enemies. Freedom from material attachment and renunciation of material activities characterize this transcendental state.",
+            "Constituent_FGLs": [
+                "FGL_CH14_028",
+                "FGL_CH14_029",
+                "FGL_CH14_030",
+                "FGL_CH14_031",
+                "FGL_CH14_032",
+                "FGL_CH14_033",
+                "FGL_CH14_034",
+                "FGL_CH14_035"
+            ],
+            "Constituent_Count": 8,
+            "Supporting_Verse_IDs": [
+                "BG_14_022",
+                "BG_14_023",
+                "BG_14_024",
+                "BG_14_025"
+            ],
+            "Supporting_Text": "TEXTS 22-25: The Supreme Personality of Godhead said: O son of Pāṇḍu, he who does not hate illumination, attachment and delusion when they are present or long for them when they disappear; who is unwavering and undisturbed through all these reactions of the material qualities, remaining neutral and transcendental, knowing that the modes alone are active; who is situated in the self and regards alike happiness and distress; who looks upon a lump of earth, a stone and a piece of gold with an equal eye; who is equal toward the desirable and the undesirable; who is steady, situated equally well in praise and blame, honor and dishonor; who treats alike both friend and enemy; and who has renounced all material activities – such a person is said to have transcended the modes of nature."
+        },
+        {
+            "CPL_ID": "CPL_CH14_07",
+            "Chapter": 14,
+            "Canonical_Philosophical_Law": "Law of the Supreme Lord as the Foundation of Brahman",
+            "Description": "The Supreme Lord is the ontological basis of impersonal Brahman, which is immortal, imperishable, eternal, and the constitutional foundation of ultimate happiness.",
+            "Constituent_FGLs": [
+                "FGL_CH14_037",
+                "FGL_CH14_038"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_14_027"
+            ],
+            "Supporting_Text": "TEXT 27: And I am the basis of the impersonal Brahman, which is immortal, imperishable and eternal and is the constitutional position of ultimate happiness."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH14_001",
+            "CPL_ID": "CPL_CH14_01"
+        },
+        {
+            "FGL_ID": "FGL_CH14_002",
+            "CPL_ID": "CPL_CH14_01"
+        },
+        {
+            "FGL_ID": "FGL_CH14_003",
+            "CPL_ID": "CPL_CH14_02"
+        },
+        {
+            "FGL_ID": "FGL_CH14_004",
+            "CPL_ID": "CPL_CH14_02"
+        },
+        {
+            "FGL_ID": "FGL_CH14_005",
+            "CPL_ID": "CPL_CH14_03"
+        },
+        {
+            "FGL_ID": "FGL_CH14_006",
+            "CPL_ID": "CPL_CH14_03"
+        },
+        {
+            "FGL_ID": "FGL_CH14_007",
+            "CPL_ID": "CPL_CH14_03"
+        },
+        {
+            "FGL_ID": "FGL_CH14_008",
+            "CPL_ID": "CPL_CH14_03"
+        },
+        {
+            "FGL_ID": "FGL_CH14_009",
+            "CPL_ID": "CPL_CH14_03"
+        },
+        {
+            "FGL_ID": "FGL_CH14_010",
+            "CPL_ID": "CPL_CH14_03"
+        },
+        {
+            "FGL_ID": "FGL_CH14_011",
+            "CPL_ID": "CPL_CH14_04"
+        },
+        {
+            "FGL_ID": "FGL_CH14_012",
+            "CPL_ID": "CPL_CH14_04"
+        },
+        {
+            "FGL_ID": "FGL_CH14_013",
+            "CPL_ID": "CPL_CH14_04"
+        },
+        {
+            "FGL_ID": "FGL_CH14_014",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_015",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_016",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_017",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_018",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_019",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_020",
+            "CPL_ID": "CPL_CH14_04"
+        },
+        {
+            "FGL_ID": "FGL_CH14_021",
+            "CPL_ID": "CPL_CH14_04"
+        },
+        {
+            "FGL_ID": "FGL_CH14_022",
+            "CPL_ID": "CPL_CH14_04"
+        },
+        {
+            "FGL_ID": "FGL_CH14_023",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_024",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_025",
+            "CPL_ID": "CPL_CH14_05"
+        },
+        {
+            "FGL_ID": "FGL_CH14_026",
+            "CPL_ID": "CPL_CH14_01"
+        },
+        {
+            "FGL_ID": "FGL_CH14_027",
+            "CPL_ID": "CPL_CH14_01"
+        },
+        {
+            "FGL_ID": "FGL_CH14_028",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_029",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_030",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_031",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_032",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_033",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_034",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_035",
+            "CPL_ID": "CPL_CH14_06"
+        },
+        {
+            "FGL_ID": "FGL_CH14_036",
+            "CPL_ID": "CPL_CH14_01"
+        },
+        {
+            "FGL_ID": "FGL_CH14_037",
+            "CPL_ID": "CPL_CH14_07"
+        },
+        {
+            "FGL_ID": "FGL_CH14_038",
+            "CPL_ID": "CPL_CH14_07"
+        }
+    ]
+}

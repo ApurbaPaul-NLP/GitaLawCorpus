@@ -1,0 +1,1380 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 13,
+    "Statistics": {
+        "Total_FGLs": 47,
+        "Total_CPLs": 12,
+        "Total_Mappings": 47,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 5,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 97,
+        "CPL_Verse_Associations": 35,
+        "Distinct_Supporting_Verses": 35
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH13_001",
+            "Chapter": 13,
+            "Candidate_Law": "The body is the field of material activity, and the entity who knows the body is its knower.",
+            "Condition_C": "When an embodied entity is considered in relation to its body.",
+            "Relation_R": "The body functions as the field in which material activities and experiences occur, while the entity aware of it is the knower of that field.",
+            "Effect_E": "The distinction between the body and its knower is established.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 1-2",
+            "Supporting_Verse_IDs": [
+                "BG_13_001",
+                "BG_13_002"
+            ],
+            "Supporting_Text": "TEXTS 1-2: Arjuna said: O my dear Kṛṣṇa, I wish to know about prakṛti [nature], puruṣa [the enjoyer], and the field and the knower of the field, and of knowledge and the object of knowledge. The Supreme Personality of Godhead said: This body, O son of Kuntī, is called the field, and one who knows this body is called the knower of the field.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_002",
+            "Chapter": 13,
+            "Candidate_Law": "The Supreme Lord is the knower present in all bodies.",
+            "Condition_C": "When the field and its knower are considered across all embodied beings.",
+            "Relation_R": "The Supreme Lord is also the knower of every field, beyond the individual entity who knows a particular body.",
+            "Effect_E": "The Supreme is recognized as the universal knower of all bodies.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_13_003"
+            ],
+            "Supporting_Text": "TEXT 3: O scion of Bharata, you should understand that I am also the knower in all bodies, and to understand this body and its knower is called knowledge. That is My opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_003",
+            "Chapter": 13,
+            "Candidate_Law": "Knowledge consists in understanding the body, its individual knower, and the Supreme Lord as the universal knower.",
+            "Condition_C": "When a person seeks genuine knowledge of embodied existence.",
+            "Relation_R": "Knowledge requires understanding both the field and its knowers, including the Supreme Lord's presence as knower in all bodies.",
+            "Effect_E": "The person acquires the foundational understanding of the field and its knowers.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_13_003"
+            ],
+            "Supporting_Text": "TEXT 3: O scion of Bharata, you should understand that I am also the knower in all bodies, and to understand this body and its knower is called knowledge. That is My opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_004",
+            "Chapter": 13,
+            "Candidate_Law": "The field of activity must be understood in terms of its constitution, transformations, origin, knower, and influence.",
+            "Condition_C": "When investigating the nature of the field of material activity.",
+            "Relation_R": "A complete account of the field requires examining its components, changes, source, knower, and effects.",
+            "Effect_E": "The structure and operation of the field can be understood systematically.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_13_004"
+            ],
+            "Supporting_Text": "TEXT 4: Now please hear My brief description of this field of activity and how it is constituted, what its changes are, whence it is produced, who that knower of the field of activities is, and what his influences are.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_005",
+            "Chapter": 13,
+            "Candidate_Law": "Knowledge of the field and its knower is supported by authoritative philosophical and Vedic inquiry into cause and effect.",
+            "Condition_C": "When the field and its knower are investigated through established philosophical knowledge.",
+            "Relation_R": "Sages and Vedic writings explain these subjects through reasoned accounts of causation and its consequences.",
+            "Effect_E": "The understanding of the field and its knower is grounded in an established philosophical tradition.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_13_005"
+            ],
+            "Supporting_Text": "TEXT 5: That knowledge of the field of activities and of the knower of activities is described by various sages in various Vedic writings. It is especially presented in Vedānta-sūtra with all reasoning as to cause and effect.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_006",
+            "Chapter": 13,
+            "Candidate_Law": "The field of activity comprises material elements, mental faculties, sensory capacities, sense objects, and experiential conditions.",
+            "Condition_C": "When the constitution of the field of activity is examined.",
+            "Relation_R": "The five great elements, false ego, intelligence, the unmanifested, ten senses, mind, five sense objects, desire, hatred, happiness, distress, the aggregate, life symptoms, and convictions constitute the field and its interactions.",
+            "Effect_E": "The field is understood as a composite of material, cognitive, sensory, and experiential components.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 6-7",
+            "Supporting_Verse_IDs": [
+                "BG_13_006",
+                "BG_13_007"
+            ],
+            "Supporting_Text": "TEXTS 6-7: The five great elements, false ego, intelligence, the unmanifested, the ten senses and the mind, the five sense objects, desire, hatred, happiness, distress, the aggregate, the life symptoms, and convictions – all these are considered, in summary, to be the field of activities and its interactions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_007",
+            "Chapter": 13,
+            "Candidate_Law": "Humility and freedom from pride are constituents of genuine knowledge.",
+            "Condition_C": "When a person cultivates an understanding of spiritual knowledge.",
+            "Relation_R": "Humility and the absence of pride express the disposition required for genuine knowledge.",
+            "Effect_E": "The person develops a quality recognized as knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_008",
+            "Chapter": 13,
+            "Candidate_Law": "Nonviolence, tolerance, and simplicity are constituents of genuine knowledge.",
+            "Condition_C": "When a person pursues genuine knowledge through ethical conduct.",
+            "Relation_R": "Nonviolence, tolerance, and simplicity establish an ethical disposition conducive to knowledge.",
+            "Effect_E": "The person cultivates qualities recognized as knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_009",
+            "Chapter": 13,
+            "Candidate_Law": "Approaching a bona fide spiritual master is a constituent of genuine knowledge.",
+            "Condition_C": "When a person seeks authentic spiritual understanding.",
+            "Relation_R": "Receiving guidance from a bona fide spiritual master is part of the prescribed process of acquiring knowledge.",
+            "Effect_E": "The person follows an authoritative path of spiritual learning.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_010",
+            "Chapter": 13,
+            "Candidate_Law": "Cleanliness, steadiness, and self-control are constituents of genuine knowledge.",
+            "Condition_C": "When a person cultivates the discipline required for spiritual understanding.",
+            "Relation_R": "Purity, stability, and regulation of the self support the development of genuine knowledge.",
+            "Effect_E": "The person develops disciplined qualities recognized as knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_011",
+            "Chapter": 13,
+            "Candidate_Law": "Renunciation of sense gratification and absence of false ego are constituents of genuine knowledge.",
+            "Condition_C": "When a person seeks knowledge while relinquishing attachment to sensory enjoyment and false identification.",
+            "Relation_R": "Renunciation and freedom from false ego reduce material identification and support spiritual discernment.",
+            "Effect_E": "The person cultivates qualities recognized as knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_012",
+            "Chapter": 13,
+            "Candidate_Law": "Contemplating the suffering inherent in birth, death, old age, and disease is a constituent of genuine knowledge.",
+            "Condition_C": "When a person reflects on the recurring conditions of embodied existence.",
+            "Relation_R": "Recognition of the inherent suffering of birth, death, old age, and disease weakens unexamined attachment to material existence.",
+            "Effect_E": "The person develops a disposition conducive to spiritual knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_013",
+            "Chapter": 13,
+            "Candidate_Law": "Detachment and freedom from possessive entanglement with family and domestic life are constituents of genuine knowledge.",
+            "Condition_C": "When a person seeks spiritual understanding without becoming possessively entangled in family and domestic relationships.",
+            "Relation_R": "Detachment from possessive identification with family and home supports the pursuit of self-realization.",
+            "Effect_E": "The person cultivates qualities recognized as knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_014",
+            "Chapter": 13,
+            "Candidate_Law": "Even-mindedness amid pleasant and unpleasant events is a constituent of genuine knowledge.",
+            "Condition_C": "When a person encounters favorable and unfavorable circumstances.",
+            "Relation_R": "Equanimity prevents external circumstances from determining the person's inner orientation.",
+            "Effect_E": "The person develops a quality recognized as knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_015",
+            "Chapter": 13,
+            "Candidate_Law": "Constant and unalloyed devotion to the Supreme Lord is a constituent of genuine knowledge.",
+            "Condition_C": "When a person pursues spiritual understanding through continuous and undivided devotion to the Supreme Lord.",
+            "Relation_R": "Unalloyed devotion directs the person toward the Supreme and forms part of the prescribed qualities of knowledge.",
+            "Effect_E": "The person cultivates genuine spiritual knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_016",
+            "Chapter": 13,
+            "Candidate_Law": "Preference for solitude and detachment from the general mass of people are constituents of genuine knowledge.",
+            "Condition_C": "When a person cultivates the conditions for sustained self-realization.",
+            "Relation_R": "Seeking solitude and avoiding excessive social entanglement support inward philosophical reflection.",
+            "Effect_E": "The person develops qualities recognized as knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_017",
+            "Chapter": 13,
+            "Candidate_Law": "Recognition of the importance of self-realization and philosophical inquiry into the Absolute Truth are constituents of genuine knowledge.",
+            "Condition_C": "When a person seeks to understand the self and ultimate reality.",
+            "Relation_R": "Acceptance of self-realization as important and sustained philosophical inquiry orient the person toward the Absolute Truth.",
+            "Effect_E": "The person cultivates genuine knowledge.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_018",
+            "Chapter": 13,
+            "Candidate_Law": "Qualities and practices conducive to self-realization constitute knowledge, whereas their contrary disposition constitutes ignorance.",
+            "Condition_C": "When distinguishing genuine knowledge from ignorance in the pursuit of spiritual understanding.",
+            "Relation_R": "The enumerated virtues, disciplines, devotion, detachment, and philosophical inquiry constitute knowledge; whatever is contrary to these is ignorance.",
+            "Effect_E": "The distinction between knowledge and ignorance becomes established.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 8-12",
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_019",
+            "Chapter": 13,
+            "Candidate_Law": "Knowledge of the knowable Supreme Reality leads the knower toward eternal spiritual realization.",
+            "Condition_C": "When a person understands the knowable spiritual reality described by the Supreme Lord.",
+            "Relation_R": "Knowledge of the Supreme Reality enables the person to experience the eternal.",
+            "Effect_E": "The person attains an understanding that leads toward eternal realization.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_13_013"
+            ],
+            "Supporting_Text": "TEXT 13: I shall now explain the knowable, knowing which you will taste the eternal. Brahman, the spirit, beginningless and subordinate to Me, lies beyond the cause and effect of this material world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_020",
+            "Chapter": 13,
+            "Candidate_Law": "Brahman is beginningless spirit, subordinate to the Supreme Lord, and beyond the material world's cause-and-effect structure.",
+            "Condition_C": "When Brahman is understood in relation to material causation and the Supreme Lord.",
+            "Relation_R": "Brahman is beginningless and spiritual, remains subordinate to the Supreme Lord, and transcends material cause and effect.",
+            "Effect_E": "Brahman is understood as a spiritual reality beyond material causation.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_13_013"
+            ],
+            "Supporting_Text": "TEXT 13: I shall now explain the knowable, knowing which you will taste the eternal. Brahman, the spirit, beginningless and subordinate to Me, lies beyond the cause and effect of this material world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_021",
+            "Chapter": 13,
+            "Candidate_Law": "The Supersoul pervades all existence and is present throughout the bodies of living beings.",
+            "Condition_C": "When the Supreme spiritual presence is considered in relation to all living beings.",
+            "Relation_R": "The Supersoul is described as having hands, legs, eyes, heads, faces, and ears everywhere, indicating universal pervasion.",
+            "Effect_E": "The Supersoul is understood as present throughout existence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_13_014"
+            ],
+            "Supporting_Text": "TEXT 14: Everywhere are His hands and legs, His eyes, heads and faces, and He has ears everywhere. In this way the Supersoul exists, pervading everything.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_022",
+            "Chapter": 13,
+            "Candidate_Law": "The Supersoul is the source of the senses while remaining unattached and beyond material sensory limitation.",
+            "Condition_C": "When the Supersoul is considered in relation to the senses and living beings.",
+            "Relation_R": "The Supersoul is the original source of all senses but is itself without material senses and remains unattached while maintaining all beings.",
+            "Effect_E": "The Supersoul is understood as the transcendent source and maintainer of sensory existence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_13_015"
+            ],
+            "Supporting_Text": "TEXT 15: The Supersoul is the original source of all senses, yet He is without senses. He is unattached, although He is the maintainer of all living beings. He transcends the modes of nature, and at the same time He is the master of all the modes of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_023",
+            "Chapter": 13,
+            "Candidate_Law": "The Supersoul transcends the modes of material nature while remaining their master.",
+            "Condition_C": "When the Supersoul is considered in relation to the three modes of material nature.",
+            "Relation_R": "The Supersoul is beyond the modes of nature and simultaneously exercises mastery over them.",
+            "Effect_E": "The Supersoul is understood as transcendent to and sovereign over material nature.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_13_015"
+            ],
+            "Supporting_Text": "TEXT 15: The Supersoul is the original source of all senses, yet He is without senses. He is unattached, although He is the maintainer of all living beings. He transcends the modes of nature, and at the same time He is the master of all the modes of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_024",
+            "Chapter": 13,
+            "Candidate_Law": "The Supreme Truth exists both within and outside all moving and nonmoving beings.",
+            "Condition_C": "When the Supreme Truth is considered in relation to all living and nonliving existence.",
+            "Relation_R": "The Supreme Truth pervades existence internally and externally, while its subtle nature places it beyond material sensory perception.",
+            "Effect_E": "The Supreme Truth is understood as universally present yet imperceptible to material senses.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_13_016"
+            ],
+            "Supporting_Text": "TEXT 16: The Supreme Truth exists outside and inside of all living beings, the moving and the nonmoving. Because He is subtle, He is beyond the power of the material senses to see or to know. Although far, far away, He is also near to all.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_025",
+            "Chapter": 13,
+            "Candidate_Law": "The Supreme Truth is simultaneously distant from and near to all beings.",
+            "Condition_C": "When the relationship between the Supreme Truth and individual beings is considered.",
+            "Relation_R": "The Supreme Truth transcends ordinary spatial and sensory apprehension while remaining intimately present to every being.",
+            "Effect_E": "The Supreme is understood as both transcendent and immediately accessible in presence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_13_016"
+            ],
+            "Supporting_Text": "TEXT 16: The Supreme Truth exists outside and inside of all living beings, the moving and the nonmoving. Because He is subtle, He is beyond the power of the material senses to see or to know. Although far, far away, He is also near to all.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_026",
+            "Chapter": 13,
+            "Candidate_Law": "The Supersoul is indivisible despite appearing to be distributed among all living beings.",
+            "Condition_C": "When the Supersoul is considered in relation to its presence within multiple beings.",
+            "Relation_R": "The Supersoul remains one and undivided while being present throughout all living entities.",
+            "Effect_E": "The unity of the Supreme is maintained despite its universal presence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_13_017"
+            ],
+            "Supporting_Text": "TEXT 17: Although the Supersoul appears to be divided among all beings, He is never divided. He is situated as one. Although He is the maintainer of every living entity, it is to be understood that He devours and develops all.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_027",
+            "Chapter": 13,
+            "Candidate_Law": "The Supersoul maintains every living entity and governs the processes of development and dissolution.",
+            "Condition_C": "When living entities and their continued existence are considered in relation to the Supersoul.",
+            "Relation_R": "The Supersoul maintains all beings and is associated with their development and dissolution.",
+            "Effect_E": "The Supersoul is understood as the universal maintainer and governing principle of living existence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_13_017"
+            ],
+            "Supporting_Text": "TEXT 17: Although the Supersoul appears to be divided among all beings, He is never divided. He is situated as one. Although He is the maintainer of every living entity, it is to be understood that He devours and develops all.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_028",
+            "Chapter": 13,
+            "Candidate_Law": "The Supreme is the source of illumination, the knowledge, the object of knowledge, and the ultimate goal of knowledge.",
+            "Condition_C": "When the nature and purpose of spiritual knowledge are considered.",
+            "Relation_R": "The Supreme is both the illuminative source and the object and goal toward which knowledge is directed.",
+            "Effect_E": "Knowledge is ultimately oriented toward realization of the Supreme.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_13_018"
+            ],
+            "Supporting_Text": "TEXT 18: He is the source of light in all luminous objects. He is beyond the darkness of matter and is unmanifested. He is knowledge, He is the object of knowledge, and He is the goal of knowledge. He is situated in everyone’s heart.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_029",
+            "Chapter": 13,
+            "Candidate_Law": "The Supreme is situated in the heart of every living being.",
+            "Condition_C": "When the presence of the Supreme is considered in relation to individual beings.",
+            "Relation_R": "The Supreme is present within the heart of every being as the indwelling spiritual presence.",
+            "Effect_E": "The immanent presence of the Supreme in all beings is established.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_13_018"
+            ],
+            "Supporting_Text": "TEXT 18: He is the source of light in all luminous objects. He is beyond the darkness of matter and is unmanifested. He is knowledge, He is the object of knowledge, and He is the goal of knowledge. He is situated in everyone’s heart.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_030",
+            "Chapter": 13,
+            "Candidate_Law": "Thorough understanding of the field, knowledge, and the knowable enables devotees to attain the nature of the Supreme.",
+            "Condition_C": "When devotees understand the field, the process of knowledge, and the knowable reality thoroughly.",
+            "Relation_R": "Comprehensive spiritual understanding, attained through devotion, enables realization of the Supreme's nature.",
+            "Effect_E": "Devotees attain the nature of the Supreme.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_13_019"
+            ],
+            "Supporting_Text": "TEXT 19: Thus the field of activities [the body], knowledge and the knowable have been summarily described by Me. Only My devotees can understand this thoroughly and thus attain to My nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_031",
+            "Chapter": 13,
+            "Candidate_Law": "Material nature and the living entities are both beginningless, while material transformations and modes arise from material nature.",
+            "Condition_C": "When the origins of material nature, living entities, and material transformations are considered.",
+            "Relation_R": "Material nature and living entities are beginningless, whereas transformations and the modes of material existence are products of material nature.",
+            "Effect_E": "The distinction between beginningless principles and material products is established.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_13_020"
+            ],
+            "Supporting_Text": "TEXT 20: Material nature and the living entities should be understood to be beginningless. Their transformations and the modes of matter are products of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_032",
+            "Chapter": 13,
+            "Candidate_Law": "Material nature is the cause of material causes and effects, while the living entity is the cause of its experiences of suffering and enjoyment.",
+            "Condition_C": "When the causes of material processes and individual experiences are examined.",
+            "Relation_R": "Material nature produces material causes and effects, while the living entity's involvement accounts for its experiences of suffering and enjoyment.",
+            "Effect_E": "The causal roles of material nature and the living entity are distinguished.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_13_021"
+            ],
+            "Supporting_Text": "TEXT 21: Nature is said to be the cause of all material causes and effects, whereas the living entity is the cause of the various sufferings and enjoyments in this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_033",
+            "Chapter": 13,
+            "Candidate_Law": "Association with material nature and its modes causes the living entity to experience different conditions of life and forms of embodiment.",
+            "Condition_C": "When the living entity associates with material nature and experiences its three modes.",
+            "Relation_R": "Association with material nature leads the living entity to experience the modes and encounter favorable and unfavorable conditions across different species.",
+            "Effect_E": "The living entity undergoes varied experiences and forms of embodied existence.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_13_022"
+            ],
+            "Supporting_Text": "TEXT 22: The living entity in material nature thus follows the ways of life, enjoying the three modes of nature. This is due to his association with that material nature. Thus he meets with good and evil among various species.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_034",
+            "Chapter": 13,
+            "Candidate_Law": "The Supersoul is the transcendental overseer, permitter, supreme proprietor, and enjoyer within the body.",
+            "Condition_C": "When the individual body and its occupants are considered.",
+            "Relation_R": "The Supreme Lord exists alongside the individual living entity as the transcendental enjoyer, overseer, permitter, and supreme proprietor.",
+            "Effect_E": "The distinction between the individual living entity and the Supreme indwelling Lord is established.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_13_023"
+            ],
+            "Supporting_Text": "TEXT 23: Yet in this body there is another, a transcendental enjoyer, who is the Lord, the supreme proprietor, who exists as the overseer and permitter, and who is known as the Supersoul.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_035",
+            "Chapter": 13,
+            "Candidate_Law": "Understanding the relationship among material nature, the living entity, and the modes of nature leads to liberation from rebirth.",
+            "Condition_C": "When a person correctly understands material nature, the living entity, and their interaction with the modes of nature.",
+            "Relation_R": "Philosophical discernment of these principles removes the ignorance underlying material bondage.",
+            "Effect_E": "The person attains liberation and does not take birth again in the material world.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_13_024"
+            ],
+            "Supporting_Text": "TEXT 24: One who understands this philosophy concerning material nature, the living entity and the interaction of the modes of nature is sure to attain liberation. He will not take birth here again, regardless of his present position.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_036",
+            "Chapter": 13,
+            "Candidate_Law": "The Supersoul can be perceived through meditation, cultivation of knowledge, or action performed without fruitive desire.",
+            "Condition_C": "When practitioners pursue realization of the Supersoul through different spiritual disciplines.",
+            "Relation_R": "Meditation, knowledge, and desireless action provide distinct approaches to perceiving the Supersoul.",
+            "Effect_E": "The practitioner gains perception of the Supersoul through the chosen discipline.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_13_025"
+            ],
+            "Supporting_Text": "TEXT 25: Some perceive the Supersoul within themselves through meditation, others through the cultivation of knowledge, and still others through working without fruitive desires.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_037",
+            "Chapter": 13,
+            "Candidate_Law": "Hearing about the Supreme Person from authoritative sources can enable those lacking developed spiritual knowledge to transcend birth and death.",
+            "Condition_C": "When a person who is not conversant in spiritual knowledge begins worship through hearing about the Supreme Person from others.",
+            "Relation_R": "Faithful reception of authoritative spiritual instruction and subsequent worship provide a means of transcendence.",
+            "Effect_E": "The person transcends the path of birth and death.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_13_026"
+            ],
+            "Supporting_Text": "TEXT 26: Again there are those who, although not conversant in spiritual knowledge, begin to worship the Supreme Person upon hearing about Him from others. Because of their tendency to hear from authorities, they also transcend the path of birth and death.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_038",
+            "Chapter": 13,
+            "Candidate_Law": "All moving and nonmoving existence arises from the combination of the field and the knower of the field.",
+            "Condition_C": "When the constitution of existing beings and entities is examined.",
+            "Relation_R": "Whatever exists in moving or nonmoving form is understood through the combination of the field and its knower.",
+            "Effect_E": "The field–knower relationship becomes the foundational framework for understanding embodied existence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_13_027"
+            ],
+            "Supporting_Text": "TEXT 27: O chief of the Bhāratas, know that whatever you see in existence, both the moving and the nonmoving, is only a combination of the field of activities and the knower of the field.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_039",
+            "Chapter": 13,
+            "Candidate_Law": "True vision recognizes the imperishable individual soul and Supersoul accompanying one another within the destructible body.",
+            "Condition_C": "When a person perceives the individual soul and the Supersoul within embodied existence.",
+            "Relation_R": "The soul and Supersoul remain imperishable despite their association with a destructible body.",
+            "Effect_E": "The person develops genuine spiritual vision of the imperishable principles within the body.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_13_028"
+            ],
+            "Supporting_Text": "TEXT 28: One who sees the Supersoul accompanying the individual soul in all bodies, and who understands that neither the soul nor the Supersoul within the destructible body is ever destroyed, actually sees.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_040",
+            "Chapter": 13,
+            "Candidate_Law": "Seeing the Supersoul equally present in every living being prevents self-degradation and leads toward the transcendental destination.",
+            "Condition_C": "When a person recognizes the equal presence of the Supersoul in all living beings.",
+            "Relation_R": "Recognition of the universal presence of the Supersoul restrains degrading mental conduct and directs the person toward transcendence.",
+            "Effect_E": "The person approaches the transcendental destination without degrading the self.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_13_029"
+            ],
+            "Supporting_Text": "TEXT 29: One who sees the Supersoul equally present everywhere, in every living being, does not degrade himself by his mind. Thus he approaches the transcendental destination.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_041",
+            "Chapter": 13,
+            "Candidate_Law": "True vision recognizes that material activities are performed by the body produced from material nature, while the self is not the material agent.",
+            "Condition_C": "When a person correctly distinguishes the body and its material activities from the self.",
+            "Relation_R": "Material nature operates through the body, whereas the self is not the performer of those material activities.",
+            "Effect_E": "The person attains correct understanding of the distinction between material action and the self.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_13_030"
+            ],
+            "Supporting_Text": "TEXT 30: One who can see that all activities are performed by the body, which is created of material nature, and sees that the self does nothing, actually sees.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_042",
+            "Chapter": 13,
+            "Candidate_Law": "Seeing the underlying unity of beings beyond distinctions created by different material bodies leads to the Brahman conception.",
+            "Condition_C": "When a person ceases to identify beings as fundamentally different because of their distinct material bodies.",
+            "Relation_R": "Recognition of the common spiritual basis underlying embodied beings reveals their expanded unity.",
+            "Effect_E": "The person attains the Brahman conception.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 31",
+            "Supporting_Verse_IDs": [
+                "BG_13_031"
+            ],
+            "Supporting_Text": "TEXT 31: When a sensible man ceases to see different identities due to different material bodies and he sees how beings are expanded everywhere, he attains to the Brahman conception.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_043",
+            "Chapter": 13,
+            "Candidate_Law": "The imperishable soul is eternal, transcendental, and beyond the modes of material nature.",
+            "Condition_C": "When the soul is understood through the vision of eternity.",
+            "Relation_R": "The soul remains beyond material modes and is not transformed into a material entity through bodily association.",
+            "Effect_E": "The soul is understood as eternal and transcendental.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_13_032"
+            ],
+            "Supporting_Text": "TEXT 32: Those with the vision of eternity can see that the imperishable soul is transcendental, eternal, and beyond the modes of nature. Despite contact with the material body, O Arjuna, the soul neither does anything nor is entangled.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_044",
+            "Chapter": 13,
+            "Candidate_Law": "The soul remains inactive and unentangled despite its association with the material body.",
+            "Condition_C": "When the eternal soul is situated in or associated with a material body.",
+            "Relation_R": "The soul does not perform material activities or become entangled merely through bodily contact.",
+            "Effect_E": "The soul's transcendental non-entanglement is recognized.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_13_032"
+            ],
+            "Supporting_Text": "TEXT 32: Those with the vision of eternity can see that the imperishable soul is transcendental, eternal, and beyond the modes of nature. Despite contact with the material body, O Arjuna, the soul neither does anything nor is entangled.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_045",
+            "Chapter": 13,
+            "Candidate_Law": "The soul does not become materially contaminated by the body, just as the all-pervading sky does not mix with anything.",
+            "Condition_C": "When the soul is situated within a material body while remaining spiritually distinct from it.",
+            "Relation_R": "The soul's subtle and transcendental nature prevents it from mixing with the body, analogous to the sky's non-mixing nature.",
+            "Effect_E": "The distinction and non-contamination of the soul in relation to the body are understood.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_13_033"
+            ],
+            "Supporting_Text": "TEXT 33: The sky, due to its subtle nature, does not mix with anything, although it is all-pervading. Similarly, the soul situated in Brahman vision does not mix with the body, though situated in that body.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_046",
+            "Chapter": 13,
+            "Candidate_Law": "Consciousness illuminates the entire body through the presence of the living entity within it.",
+            "Condition_C": "When the living entity is situated within a body.",
+            "Relation_R": "The living entity's consciousness pervades and illuminates the body, just as the sun illuminates the universe.",
+            "Effect_E": "The body is experienced as conscious through the presence of the living entity.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_13_034"
+            ],
+            "Supporting_Text": "TEXT 34: O son of Bharata, as the sun alone illuminates all this universe, so does the living entity, one within the body, illuminate the entire body by consciousness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH13_047",
+            "Chapter": 13,
+            "Candidate_Law": "Knowledge of the distinction between the body and its knower, together with understanding liberation from material bondage, leads to the supreme goal.",
+            "Condition_C": "When a person perceives through knowledge the difference between the body and its knower and understands the process of liberation from material nature.",
+            "Relation_R": "Discriminative knowledge of the body, its knower, and the means of release from material bondage enables spiritual attainment.",
+            "Effect_E": "The person reaches the supreme goal.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_13_035"
+            ],
+            "Supporting_Text": "TEXT 35: Those who see with eyes of knowledge the difference between the body and the knower of the body, and can also understand the process of liberation from bondage in material nature, attain to the supreme goal.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH13_12"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH13_01",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of the Field and Its Knower",
+            "Description": "The body constitutes the field of material activity, while the individual entity knows the body and the Supreme Lord knows all bodies. Understanding the field requires examining its components, transformations, origin, and relationship with its knowers.",
+            "Constituent_FGLs": [
+                "FGL_CH13_001",
+                "FGL_CH13_002",
+                "FGL_CH13_003",
+                "FGL_CH13_004",
+                "FGL_CH13_005",
+                "FGL_CH13_006",
+                "FGL_CH13_038"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_13_001",
+                "BG_13_002",
+                "BG_13_003",
+                "BG_13_004",
+                "BG_13_005",
+                "BG_13_006",
+                "BG_13_007",
+                "BG_13_027"
+            ],
+            "Supporting_Text": "TEXTS 1-2: Arjuna said: O my dear Kṛṣṇa, I wish to know about prakṛti [nature], puruṣa [the enjoyer], and the field and the knower of the field, and of knowledge and the object of knowledge. The Supreme Personality of Godhead said: This body, O son of Kuntī, is called the field, and one who knows this body is called the knower of the field.\nTEXT 3: O scion of Bharata, you should understand that I am also the knower in all bodies, and to understand this body and its knower is called knowledge. That is My opinion.\nTEXT 4: Now please hear My brief description of this field of activity and how it is constituted, what its changes are, whence it is produced, who that knower of the field of activities is, and what his influences are.\nTEXT 5: That knowledge of the field of activities and of the knower of activities is described by various sages in various Vedic writings. It is especially presented in Vedānta-sūtra with all reasoning as to cause and effect.\nTEXTS 6-7: The five great elements, false ego, intelligence, the unmanifested, the ten senses and the mind, the five sense objects, desire, hatred, happiness, distress, the aggregate, the life symptoms, and convictions – all these are considered, in summary, to be the field of activities and its interactions.\nTEXT 27: O chief of the Bhāratas, know that whatever you see in existence, both the moving and the nonmoving, is only a combination of the field of activities and the knower of the field."
+        },
+        {
+            "CPL_ID": "CPL_CH13_02",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Knowledge and Spiritual Qualification",
+            "Description": "Genuine knowledge consists not merely of information but of ethical virtues, disciplined conduct, detachment, devotion, self-realization, and philosophical inquiry. These qualities distinguish knowledge from ignorance and prepare the individual for spiritual understanding.",
+            "Constituent_FGLs": [
+                "FGL_CH13_007",
+                "FGL_CH13_008",
+                "FGL_CH13_009",
+                "FGL_CH13_010",
+                "FGL_CH13_011",
+                "FGL_CH13_012",
+                "FGL_CH13_013",
+                "FGL_CH13_014",
+                "FGL_CH13_015",
+                "FGL_CH13_016",
+                "FGL_CH13_017",
+                "FGL_CH13_018"
+            ],
+            "Constituent_Count": 12,
+            "Supporting_Verse_IDs": [
+                "BG_13_008",
+                "BG_13_009",
+                "BG_13_010",
+                "BG_13_011",
+                "BG_13_012"
+            ],
+            "Supporting_Text": "TEXTS 8-12: Humility; pridelessness; nonviolence; tolerance; simplicity; approaching a bona fide spiritual master; cleanliness; steadiness; self-control; renunciation of the objects of sense gratification; absence of false ego; the perception of the evil of birth, death, old age and disease; detachment; freedom from entanglement with children, wife, home and the rest; even-mindedness amid pleasant and unpleasant events; constant and unalloyed devotion to Me; aspiring to live in a solitary place; detachment from the general mass of people; accepting the importance of self-realization; and philosophical search for the Absolute Truth – all these I declare to be knowledge, and besides this whatever there may be is ignorance."
+        },
+        {
+            "CPL_ID": "CPL_CH13_03",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of the Supreme as the Knowable and All-Pervading Reality",
+            "Description": "The Supreme spiritual reality is beginningless, transcends material causation and sensory perception, pervades all existence, remains indivisible, maintains all beings, and is situated within every heart. The Supreme is simultaneously the source, object, and goal of knowledge.",
+            "Constituent_FGLs": [
+                "FGL_CH13_019",
+                "FGL_CH13_020",
+                "FGL_CH13_021",
+                "FGL_CH13_022",
+                "FGL_CH13_023",
+                "FGL_CH13_024",
+                "FGL_CH13_025",
+                "FGL_CH13_026",
+                "FGL_CH13_027",
+                "FGL_CH13_028",
+                "FGL_CH13_029"
+            ],
+            "Constituent_Count": 11,
+            "Supporting_Verse_IDs": [
+                "BG_13_013",
+                "BG_13_014",
+                "BG_13_015",
+                "BG_13_016",
+                "BG_13_017",
+                "BG_13_018"
+            ],
+            "Supporting_Text": "TEXT 13: I shall now explain the knowable, knowing which you will taste the eternal. Brahman, the spirit, beginningless and subordinate to Me, lies beyond the cause and effect of this material world.\nTEXT 14: Everywhere are His hands and legs, His eyes, heads and faces, and He has ears everywhere. In this way the Supersoul exists, pervading everything.\nTEXT 15: The Supersoul is the original source of all senses, yet He is without senses. He is unattached, although He is the maintainer of all living beings. He transcends the modes of nature, and at the same time He is the master of all the modes of material nature.\nTEXT 16: The Supreme Truth exists outside and inside of all living beings, the moving and the nonmoving. Because He is subtle, He is beyond the power of the material senses to see or to know. Although far, far away, He is also near to all.\nTEXT 17: Although the Supersoul appears to be divided among all beings, He is never divided. He is situated as one. Although He is the maintainer of every living entity, it is to be understood that He devours and develops all.\nTEXT 18: He is the source of light in all luminous objects. He is beyond the darkness of matter and is unmanifested. He is knowledge, He is the object of knowledge, and He is the goal of knowledge. He is situated in everyone’s heart."
+        },
+        {
+            "CPL_ID": "CPL_CH13_04",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Devotional Understanding and Spiritual Attainment",
+            "Description": "Thorough understanding of the field, knowledge, and the knowable through devotion enables devotees to attain the nature of the Supreme.",
+            "Constituent_FGLs": [
+                "FGL_CH13_030"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_13_019"
+            ],
+            "Supporting_Text": "TEXT 19: Thus the field of activities [the body], knowledge and the knowable have been summarily described by Me. Only My devotees can understand this thoroughly and thus attain to My nature."
+        },
+        {
+            "CPL_ID": "CPL_CH13_05",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Material Nature and the Experiencing Living Entity",
+            "Description": "Material nature and living entities are beginningless, but material transformations and modes arise from material nature. Material nature produces material causes and effects, while the living entity experiences suffering and enjoyment through association with the modes of nature.",
+            "Constituent_FGLs": [
+                "FGL_CH13_031",
+                "FGL_CH13_032",
+                "FGL_CH13_033"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_13_020",
+                "BG_13_021",
+                "BG_13_022"
+            ],
+            "Supporting_Text": "TEXT 20: Material nature and the living entities should be understood to be beginningless. Their transformations and the modes of matter are products of material nature.\nTEXT 21: Nature is said to be the cause of all material causes and effects, whereas the living entity is the cause of the various sufferings and enjoyments in this world.\nTEXT 22: The living entity in material nature thus follows the ways of life, enjoying the three modes of nature. This is due to his association with that material nature. Thus he meets with good and evil among various species."
+        },
+        {
+            "CPL_ID": "CPL_CH13_06",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of the Supersoul as Supreme Overseer and Proprietor",
+            "Description": "The Supersoul exists within the body alongside the individual living entity as the transcendental enjoyer, supreme proprietor, overseer, and permitter, establishing a distinction between the individual experiencer and the Supreme Lord.",
+            "Constituent_FGLs": [
+                "FGL_CH13_034"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_13_023"
+            ],
+            "Supporting_Text": "TEXT 23: Yet in this body there is another, a transcendental enjoyer, who is the Lord, the supreme proprietor, who exists as the overseer and permitter, and who is known as the Supersoul."
+        },
+        {
+            "CPL_ID": "CPL_CH13_07",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Philosophical Discernment and Liberation",
+            "Description": "Correct understanding of material nature, the living entity, and the interaction of the modes of nature removes material ignorance and bondage, enabling liberation from repeated birth.",
+            "Constituent_FGLs": [
+                "FGL_CH13_035"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_13_024"
+            ],
+            "Supporting_Text": "TEXT 24: One who understands this philosophy concerning material nature, the living entity and the interaction of the modes of nature is sure to attain liberation. He will not take birth here again, regardless of his present position."
+        },
+        {
+            "CPL_ID": "CPL_CH13_08",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Multiple Paths to Supersoul Realization",
+            "Description": "The Supersoul may be perceived through meditation, cultivation of knowledge, desireless action, or faithful hearing from authoritative sources. These approaches provide means of spiritual realization and transcendence beyond birth and death.",
+            "Constituent_FGLs": [
+                "FGL_CH13_036",
+                "FGL_CH13_037"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_13_025",
+                "BG_13_026"
+            ],
+            "Supporting_Text": "TEXT 25: Some perceive the Supersoul within themselves through meditation, others through the cultivation of knowledge, and still others through working without fruitive desires.\nTEXT 26: Again there are those who, although not conversant in spiritual knowledge, begin to worship the Supreme Person upon hearing about Him from others. Because of their tendency to hear from authorities, they also transcend the path of birth and death."
+        },
+        {
+            "CPL_ID": "CPL_CH13_09",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of the Imperishable Soul and Its Distinction from the Body",
+            "Description": "The individual soul is eternal, transcendental, and beyond material modes. Although situated within a destructible body, it remains imperishable, inactive in relation to material action, and unentangled with bodily matter.",
+            "Constituent_FGLs": [
+                "FGL_CH13_039",
+                "FGL_CH13_041",
+                "FGL_CH13_043",
+                "FGL_CH13_044",
+                "FGL_CH13_045"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_13_028",
+                "BG_13_030",
+                "BG_13_032",
+                "BG_13_033"
+            ],
+            "Supporting_Text": "TEXT 28: One who sees the Supersoul accompanying the individual soul in all bodies, and who understands that neither the soul nor the Supersoul within the destructible body is ever destroyed, actually sees.\nTEXT 30: One who can see that all activities are performed by the body, which is created of material nature, and sees that the self does nothing, actually sees.\nTEXT 32: Those with the vision of eternity can see that the imperishable soul is transcendental, eternal, and beyond the modes of nature. Despite contact with the material body, O Arjuna, the soul neither does anything nor is entangled.\nTEXT 33: The sky, due to its subtle nature, does not mix with anything, although it is all-pervading. Similarly, the soul situated in Brahman vision does not mix with the body, though situated in that body."
+        },
+        {
+            "CPL_ID": "CPL_CH13_10",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Universal Spiritual Vision",
+            "Description": "True spiritual vision recognizes the equal presence of the Supersoul in all beings and perceives their underlying spiritual unity beyond distinctions created by different material bodies. Such vision directs the individual toward transcendence.",
+            "Constituent_FGLs": [
+                "FGL_CH13_040",
+                "FGL_CH13_042"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_13_029",
+                "BG_13_031"
+            ],
+            "Supporting_Text": "TEXT 29: One who sees the Supersoul equally present everywhere, in every living being, does not degrade himself by his mind. Thus he approaches the transcendental destination.\nTEXT 31: When a sensible man ceases to see different identities due to different material bodies and he sees how beings are expanded everywhere, he attains to the Brahman conception."
+        },
+        {
+            "CPL_ID": "CPL_CH13_11",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Consciousness as the Illuminating Principle of the Body",
+            "Description": "The living entity illuminates the entire body through consciousness, just as the sun illuminates the universe. Consciousness is thus presented as the manifestation of the living entity's presence within the body.",
+            "Constituent_FGLs": [
+                "FGL_CH13_046"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_13_034"
+            ],
+            "Supporting_Text": "TEXT 34: O son of Bharata, as the sun alone illuminates all this universe, so does the living entity, one within the body, illuminate the entire body by consciousness."
+        },
+        {
+            "CPL_ID": "CPL_CH13_12",
+            "Chapter": 13,
+            "Canonical_Philosophical_Law": "Law of Discriminative Knowledge and Supreme Attainment",
+            "Description": "Understanding the distinction between the body and its knower, together with knowledge of liberation from material nature, enables the individual to attain the supreme goal.",
+            "Constituent_FGLs": [
+                "FGL_CH13_047"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_13_035"
+            ],
+            "Supporting_Text": "TEXT 35: Those who see with eyes of knowledge the difference between the body and the knower of the body, and can also understand the process of liberation from bondage in material nature, attain to the supreme goal."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH13_001",
+            "CPL_ID": "CPL_CH13_01"
+        },
+        {
+            "FGL_ID": "FGL_CH13_002",
+            "CPL_ID": "CPL_CH13_01"
+        },
+        {
+            "FGL_ID": "FGL_CH13_003",
+            "CPL_ID": "CPL_CH13_01"
+        },
+        {
+            "FGL_ID": "FGL_CH13_004",
+            "CPL_ID": "CPL_CH13_01"
+        },
+        {
+            "FGL_ID": "FGL_CH13_005",
+            "CPL_ID": "CPL_CH13_01"
+        },
+        {
+            "FGL_ID": "FGL_CH13_006",
+            "CPL_ID": "CPL_CH13_01"
+        },
+        {
+            "FGL_ID": "FGL_CH13_007",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_008",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_009",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_010",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_011",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_012",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_013",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_014",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_015",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_016",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_017",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_018",
+            "CPL_ID": "CPL_CH13_02"
+        },
+        {
+            "FGL_ID": "FGL_CH13_019",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_020",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_021",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_022",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_023",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_024",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_025",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_026",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_027",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_028",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_029",
+            "CPL_ID": "CPL_CH13_03"
+        },
+        {
+            "FGL_ID": "FGL_CH13_030",
+            "CPL_ID": "CPL_CH13_04"
+        },
+        {
+            "FGL_ID": "FGL_CH13_031",
+            "CPL_ID": "CPL_CH13_05"
+        },
+        {
+            "FGL_ID": "FGL_CH13_032",
+            "CPL_ID": "CPL_CH13_05"
+        },
+        {
+            "FGL_ID": "FGL_CH13_033",
+            "CPL_ID": "CPL_CH13_05"
+        },
+        {
+            "FGL_ID": "FGL_CH13_034",
+            "CPL_ID": "CPL_CH13_06"
+        },
+        {
+            "FGL_ID": "FGL_CH13_035",
+            "CPL_ID": "CPL_CH13_07"
+        },
+        {
+            "FGL_ID": "FGL_CH13_036",
+            "CPL_ID": "CPL_CH13_08"
+        },
+        {
+            "FGL_ID": "FGL_CH13_037",
+            "CPL_ID": "CPL_CH13_08"
+        },
+        {
+            "FGL_ID": "FGL_CH13_038",
+            "CPL_ID": "CPL_CH13_01"
+        },
+        {
+            "FGL_ID": "FGL_CH13_039",
+            "CPL_ID": "CPL_CH13_09"
+        },
+        {
+            "FGL_ID": "FGL_CH13_040",
+            "CPL_ID": "CPL_CH13_10"
+        },
+        {
+            "FGL_ID": "FGL_CH13_041",
+            "CPL_ID": "CPL_CH13_09"
+        },
+        {
+            "FGL_ID": "FGL_CH13_042",
+            "CPL_ID": "CPL_CH13_10"
+        },
+        {
+            "FGL_ID": "FGL_CH13_043",
+            "CPL_ID": "CPL_CH13_09"
+        },
+        {
+            "FGL_ID": "FGL_CH13_044",
+            "CPL_ID": "CPL_CH13_09"
+        },
+        {
+            "FGL_ID": "FGL_CH13_045",
+            "CPL_ID": "CPL_CH13_09"
+        },
+        {
+            "FGL_ID": "FGL_CH13_046",
+            "CPL_ID": "CPL_CH13_11"
+        },
+        {
+            "FGL_ID": "FGL_CH13_047",
+            "CPL_ID": "CPL_CH13_12"
+        }
+    ]
+}

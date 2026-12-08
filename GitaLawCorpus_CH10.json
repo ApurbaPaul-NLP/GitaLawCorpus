@@ -1,0 +1,922 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 10,
+    "Statistics": {
+        "Total_FGLs": 30,
+        "Total_CPLs": 10,
+        "Total_Mappings": 30,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 4,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 49,
+        "CPL_Verse_Associations": 40,
+        "Distinct_Supporting_Verses": 35
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH10_001",
+            "Chapter": 10,
+            "Candidate_Law": "Divine instruction may be progressively revealed for the benefit of a devoted recipient.",
+            "Condition_C": "When a recipient is regarded as a dear friend and is receptive to further spiritual instruction.",
+            "Relation_R": "The Supreme Lord communicates deeper knowledge through an intentional act of benevolent revelation.",
+            "Effect_E": "The recipient receives further and potentially superior spiritual understanding.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_10_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: Listen again, O mighty-armed Arjuna. Because you are My dear friend, for your benefit I shall speak to you further, giving knowledge that is better than what I have already explained.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_002",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord is the ultimate source of the demigods and great sages, whose origin therefore cannot be fully known by them.",
+            "Condition_C": "When finite divine beings and sages attempt to comprehend the ultimate origin of existence.",
+            "Relation_R": "The Supreme Lord is the originating source of the beings whose knowledge is directed toward Him.",
+            "Effect_E": "Their knowledge cannot establish His ultimate origin or comprehend His complete opulence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_10_002"
+            ],
+            "Supporting_Text": "TEXT 2: Neither the hosts of demigods nor the great sages know My origin or opulences, for, in every respect, I am the source of the demigods and sages.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_003",
+            "Chapter": 10,
+            "Candidate_Law": "Knowing the Supreme Lord as unborn, beginningless, and the supreme ruler of all worlds liberates a person from delusion and sin.",
+            "Condition_C": "When a person correctly understands the Supreme Lord's unborn, beginningless, and universally sovereign nature.",
+            "Relation_R": "Knowledge of the Supreme Lord's transcendent identity removes fundamental delusion concerning His nature.",
+            "Effect_E": "The person becomes undeluded and is freed from all sins.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_10_003"
+            ],
+            "Supporting_Text": "TEXT 3: He who knows Me as the unborn, as the beginningless, as the Supreme Lord of all the worlds – he only, undeluded among men, is freed from all sins.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_004",
+            "Chapter": 10,
+            "Candidate_Law": "All diverse qualities and states of living beings originate from the Supreme Lord.",
+            "Condition_C": "Whenever intelligence, knowledge, doubt, delusion, forgiveness, truthfulness, mental and sensory control, happiness, distress, birth, death, fear, fearlessness, nonviolence, equanimity, satisfaction, austerity, charity, fame, or infamy occur in living beings.",
+            "Relation_R": "The Supreme Lord is the originating source of the diverse dispositions, experiences, and conditions of living existence.",
+            "Effect_E": "These qualities and states are understood as manifestations of the Supreme Lord's creative power.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 4-5",
+            "Supporting_Verse_IDs": [
+                "BG_10_004",
+                "BG_10_005"
+            ],
+            "Supporting_Text": "TEXTS 4-5: Intelligence, knowledge, freedom from doubt and delusion, forgiveness, truthfulness, control of the senses, control of the mind, happiness and distress, birth, death, fear, fearlessness, nonviolence, equanimity, satisfaction, austerity, charity, fame and infamy – all these various qualities of living beings are created by Me alone.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_005",
+            "Chapter": 10,
+            "Candidate_Law": "The cosmic lineage of sages and Manus originates from the Supreme Lord, and living populations descend through them.",
+            "Condition_C": "When considering the origin and genealogical succession of the great sages, Manus, and the living beings inhabiting different planetary systems.",
+            "Relation_R": "The Supreme Lord generates the primordial sages and Manus through His mind, and they serve as ancestral sources of subsequent living populations.",
+            "Effect_E": "The diversity of living beings is situated within a divinely originated chain of cosmic descent.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_10_006"
+            ],
+            "Supporting_Text": "TEXT 6: The seven great sages and before them the four other great sages and the Manus [progenitors of mankind] come from Me, born from My mind, and all the living beings populating the various planets descend from them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_006",
+            "Chapter": 10,
+            "Candidate_Law": "Factual conviction in the Supreme Lord's divine opulence and mystic power leads to unalloyed devotional service.",
+            "Condition_C": "When a person becomes factually convinced of the Supreme Lord's opulence and mystic power.",
+            "Relation_R": "Such conviction establishes the Supreme Lord as the proper object of complete devotional commitment.",
+            "Effect_E": "The person engages in unalloyed devotional service.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_10_007"
+            ],
+            "Supporting_Text": "TEXT 7: One who is factually convinced of this opulence and mystic power of Mine engages in unalloyed devotional service; of this there is no doubt.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_007",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord is the ultimate source from which all spiritual and material worlds emanate.",
+            "Condition_C": "When considering the existence and origin of all spiritual and material realities.",
+            "Relation_R": "The Supreme Lord is the primordial source from whom everything emanates.",
+            "Effect_E": "All spiritual and material existence is understood as dependent upon Him.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_10_008"
+            ],
+            "Supporting_Text": "TEXT 8: I am the source of all spiritual and material worlds. Everything emanates from Me. The wise who perfectly know this engage in My devotional service and worship Me with all their hearts.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_008",
+            "Chapter": 10,
+            "Candidate_Law": "Perfect knowledge of the Supreme Lord as the source of everything leads the wise to wholehearted worship.",
+            "Condition_C": "When wise persons perfectly understand that all spiritual and material existence emanates from the Supreme Lord.",
+            "Relation_R": "Recognition of the ultimate source of existence establishes wholehearted devotion as a reasoned response to divine knowledge.",
+            "Effect_E": "The wise engage in devotional service and worship the Supreme Lord with all their hearts.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_10_008"
+            ],
+            "Supporting_Text": "TEXT 8: I am the source of all spiritual and material worlds. Everything emanates from Me. The wise who perfectly know this engage in My devotional service and worship Me with all their hearts.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_009",
+            "Chapter": 10,
+            "Candidate_Law": "Pure devotees attain satisfaction and bliss through mutual spiritual enlightenment and discourse about the Supreme Lord.",
+            "Condition_C": "When pure devotees constantly orient their thoughts toward the Supreme Lord and dedicate their lives to His service.",
+            "Relation_R": "Mutual enlightenment and conversation about the Supreme Lord reinforce their shared devotional orientation.",
+            "Effect_E": "They experience satisfaction and bliss through spiritual association.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_10_009"
+            ],
+            "Supporting_Text": "TEXT 9: The thoughts of My pure devotees dwell in Me, their lives are fully devoted to My service, and they derive great satisfaction and bliss from always enlightening one another and conversing about Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_010",
+            "Chapter": 10,
+            "Candidate_Law": "Constant loving devotional service enables the devotee to receive divine understanding leading toward the Supreme Lord.",
+            "Condition_C": "When a devotee constantly serves the Supreme Lord with love.",
+            "Relation_R": "The Supreme Lord reciprocates loving devotion by granting the understanding necessary for spiritual attainment.",
+            "Effect_E": "The devotee receives the capacity to approach the Supreme Lord.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_10_010"
+            ],
+            "Supporting_Text": "TEXT 10: To those who are constantly devoted to serving Me with love, I give the understanding by which they can come to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_011",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord's indwelling presence dispels the ignorance of devoted beings through the light of knowledge.",
+            "Condition_C": "When devoted beings receive the special mercy of the Supreme Lord who dwells within their hearts.",
+            "Relation_R": "The indwelling Supreme Lord destroys ignorance through the illuminating power of knowledge.",
+            "Effect_E": "The darkness arising from ignorance is removed.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_10_011"
+            ],
+            "Supporting_Text": "TEXT 11: To show them special mercy, I, dwelling in their hearts, destroy with the shining lamp of knowledge the darkness born of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_012",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord alone knows His own transcendent identity through His internal potency.",
+            "Condition_C": "When the complete and ultimate nature of the Supreme Lord is the object of knowledge.",
+            "Relation_R": "Knowledge of the Supreme Lord's own identity is accessible to Him through His internal potency rather than being dependent upon the independent understanding of finite beings.",
+            "Effect_E": "The Supreme Lord possesses intrinsic and complete knowledge of Himself.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_10_015"
+            ],
+            "Supporting_Text": "TEXT 15: Indeed, You alone know Yourself by Your own internal potency, O Supreme Person, origin of all, Lord of all beings, God of gods, Lord of the universe!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_013",
+            "Chapter": 10,
+            "Candidate_Law": "The divine manifestations of the Supreme Lord are limitless and cannot be exhaustively enumerated.",
+            "Condition_C": "When attempting to describe or comprehend the complete range of the Supreme Lord's divine opulences.",
+            "Relation_R": "The Supreme Lord's manifestations extend beyond any finite enumeration, allowing only prominent manifestations to be described.",
+            "Effect_E": "A complete inventory of divine opulences remains beyond finite description.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_10_019"
+            ],
+            "Supporting_Text": "TEXT 19: The Supreme Personality of Godhead said: Yes, I will tell you of My splendorous manifestations, but only of those which are prominent, O Arjuna, for My opulence is limitless.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_014",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord exists as the Supersoul within all living beings and encompasses their beginning, middle, and end.",
+            "Condition_C": "When considering the existence and temporal course of living beings.",
+            "Relation_R": "The Supreme Lord is simultaneously the indwelling Supersoul and the encompassing principle of their entire existence.",
+            "Effect_E": "All living beings are situated within a divine presence that encompasses their complete temporal existence.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_10_020"
+            ],
+            "Supporting_Text": "TEXT 20: I am the Supersoul, O Arjuna, seated in the hearts of all living entities. I am the beginning, the middle and the end of all beings.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_015",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord manifests His opulence through the foremost and most distinguished representatives of diverse cosmic and natural categories.",
+            "Condition_C": "When examining prominent entities and powers within cosmic, natural, and material categories.",
+            "Relation_R": "The Supreme Lord identifies Himself with the preeminent manifestation within each category, expressing His divine splendor through its highest representative.",
+            "Effect_E": "The most distinguished members of diverse categories become recognizable manifestations of divine opulence.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_10_021"
+            ],
+            "Supporting_Text": "TEXT 21: Of the Ādityas I am Viṣṇu, of lights I am the radiant sun, of the Maruts I am Marīci, and among the stars I am the moon.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_016",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord manifests through the highest forms of sacred knowledge, spiritual practice, intellectual wisdom, and authoritative reasoning.",
+            "Condition_C": "When considering the principal forms of sacred learning, spiritual practice, linguistic expression, and intellectual inquiry.",
+            "Relation_R": "The Supreme Lord is identified with their most significant or conclusive manifestations, indicating that the highest expressions of knowledge and spiritual understanding reflect divine opulence.",
+            "Effect_E": "The foremost forms of sacred knowledge, spiritual practice, and conclusive wisdom are recognized as manifestations of the Supreme Lord.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 22, TEXT 25,TEXT 26,TEXT 32,TEXT 33,TEXT 35,TEXT 37,TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_10_022",
+                "BG_10_025",
+                "BG_10_026",
+                "BG_10_032",
+                "BG_10_033",
+                "BG_10_035",
+                "BG_10_037",
+                "BG_10_038"
+            ],
+            "Supporting_Text": "TEXT 22: Of the Vedas I am the Sāma Veda; of the demigods I am Indra, the king of heaven; of the senses I am the mind; and in living beings I am the living force [consciousness].\nTEXT 25: Of the great sages I am Bhṛgu; of vibrations I am the transcendental oṁ. Of sacrifices I am the chanting of the holy names [japa], and of immovable things I am the Himālayas.\nTEXT 26: Of all trees I am the banyan tree, and of the sages among the demigods I am Nārada. Of the Gandharvas I am Citraratha, and among perfected beings I am the sage Kapila.\nTEXT 32: Of all creations I am the beginning and the end and also the middle, O Arjuna. Of all sciences I am the spiritual science of the self, and among logicians I am the conclusive truth.\nTEXT 33: Of letters I am the letter A, and among compound words I am the dual compound. I am also inexhaustible time, and of creators I am Brahmā.\nTEXT 35: Of the hymns in the Sāma Veda I am the Bṛhat-sāma, and of poetry I am the Gāyatrī. Of months I am Mārgaśīrṣa [November-December], and of seasons I am flower-bearing spring.\nTEXT 37: Of the descendants of Vṛṣṇi I am Vāsudeva, and of the Pāṇḍavas I am Arjuna. Of the sages I am Vyāsa, and among great thinkers I am Uśanā.\nTEXT 38: Among all means of suppressing lawlessness I am punishment, and of those who seek victory I am morality. Of secret things I am silence, and of the wise I am the wisdom.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_017",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord manifests through distinguished forms of leadership, authority, and the maintenance of cosmic and social order.",
+            "Condition_C": "When considering positions of governance, authority, discipline, and the regulation of living beings.",
+            "Relation_R": "The Supreme Lord identifies Himself with eminent rulers and the principles through which order and authority are exercised.",
+            "Effect_E": "Leadership and authoritative order are understood as manifestations of divine opulence.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 22,TEXT 24,TEXT 27,TEXT 29,TEXT 33,TEXT 37",
+            "Supporting_Verse_IDs": [
+                "BG_10_022",
+                "BG_10_024",
+                "BG_10_027",
+                "BG_10_029",
+                "BG_10_033",
+                "BG_10_037"
+            ],
+            "Supporting_Text": "TEXT 22: Of the Vedas I am the Sāma Veda; of the demigods I am Indra, the king of heaven; of the senses I am the mind; and in living beings I am the living force [consciousness].\nTEXT 24: Of priests, O Arjuna, know Me to be the chief, Bṛhaspati. Of generals I am Kārttikeya, and of bodies of water I am the ocean.\nTEXT 27: Of horses know Me to be Uccaiḥśravā, produced during the churning of the ocean for nectar. Of lordly elephants I am Airāvata, and among men I am the monarch.\nTEXT 29: Of the many-hooded Nāgas I am Ananta, and among the aquatics I am the demigod Varuṇa. Of departed ancestors I am Aryamā, and among the dispensers of law I am Yama, the lord of death.\nTEXT 33: Of letters I am the letter A, and among compound words I am the dual compound. I am also inexhaustible time, and of creators I am Brahmā.\nTEXT 37: Of the descendants of Vṛṣṇi I am Vāsudeva, and of the Pāṇḍavas I am Arjuna. Of the sages I am Vyāsa, and among great thinkers I am Uśanā.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_018",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord manifests through the fundamental powers and processes that sustain, transform, and regulate the natural and temporal world.",
+            "Condition_C": "When considering the natural forces, purifying agents, processes of transformation, and temporal principles operating in existence.",
+            "Relation_R": "The Supreme Lord identifies Himself with the principal powers through which nature, transformation, and time operate.",
+            "Effect_E": "These fundamental powers and processes are recognized as manifestations of divine opulence.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 21,TEXT 28,TEXT 30,TEXT 31,TEXT 33,TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_10_021",
+                "BG_10_028",
+                "BG_10_030",
+                "BG_10_031",
+                "BG_10_033",
+                "BG_10_035"
+            ],
+            "Supporting_Text": "TEXT 21: Of the Ādityas I am Viṣṇu, of lights I am the radiant sun, of the Maruts I am Marīci, and among the stars I am the moon.\nTEXT 28: Of weapons I am the thunderbolt; among cows I am the surabhi. Of causes for procreation I am Kandarpa, the god of love, and of serpents I am Vāsuki.\nTEXT 30: Among the Daitya demons I am the devoted Prahlāda, among subduers I am time, among beasts I am the lion, and among birds I am Garuḍa.\nTEXT 31: Of purifiers I am the wind, of the wielders of weapons I am Rāma, of fishes I am the shark, and of flowing rivers I am the Ganges.\nTEXT 33: Of letters I am the letter A, and among compound words I am the dual compound. I am also inexhaustible time, and of creators I am Brahmā.\nTEXT 35: Of the hymns in the Sāma Veda I am the Bṛhat-sāma, and of poetry I am the Gāyatrī. Of months I am Mārgaśīrṣa [November-December], and of seasons I am flower-bearing spring.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_019",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord is manifested through the essential temporal and creative principles of the universe.",
+            "Condition_C": "When considering the temporal structure of existence and the processes of creation.",
+            "Relation_R": "The Supreme Lord identifies Himself with inexhaustible time and the creative principle embodied by Brahmā.",
+            "Effect_E": "Temporal continuity and cosmic creation are recognized as manifestations of divine opulence.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_10_033"
+            ],
+            "Supporting_Text": "TEXT 33: Of letters I am the letter A, and among compound words I am the dual compound. I am also inexhaustible time, and of creators I am Brahmā.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_020",
+            "Chapter": 10,
+            "Candidate_Law": "Death and the generative principle of future existence are manifestations of the Supreme Lord.",
+            "Condition_C": "When considering the termination of existing life and the emergence of future generations.",
+            "Relation_R": "The Supreme Lord encompasses both the destructive culmination of existing life and the generative principle of what is yet to exist.",
+            "Effect_E": "Death and future generation are understood as complementary manifestations of divine power.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_10_034"
+            ],
+            "Supporting_Text": "TEXT 34: I am all-devouring death, and I am the generating principle of all that is yet to be. Among women I am fame, fortune, fine speech, memory, intelligence, steadfastness and patience.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_021",
+            "Chapter": 10,
+            "Candidate_Law": "Fame, fortune, eloquence, memory, intelligence, steadfastness, and patience are distinguished manifestations of divine opulence.",
+            "Condition_C": "When these qualities are present in living beings, particularly in the enumerated feminine manifestations.",
+            "Relation_R": "The Supreme Lord identifies Himself with these distinguished qualities as expressions of divine splendor.",
+            "Effect_E": "These qualities are recognized as manifestations of the Supreme Lord rather than merely independent human attributes.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_10_034"
+            ],
+            "Supporting_Text": "TEXT 34: I am all-devouring death, and I am the generating principle of all that is yet to be. Among women I am fame, fortune, fine speech, memory, intelligence, steadfastness and patience.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_022",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord manifests through exceptional beauty, brilliance, victory, initiative, and strength.",
+            "Condition_C": "When exceptional splendor, achievement, enterprise, or strength appears in the world.",
+            "Relation_R": "The Supreme Lord identifies Himself with the excellence and power present in these manifestations.",
+            "Effect_E": "Exceptional beauty, success, adventure, and strength become recognizable expressions of divine opulence.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 36,TEXT 41",
+            "Supporting_Verse_IDs": [
+                "BG_10_036",
+                "BG_10_041"
+            ],
+            "Supporting_Text": "TEXT 36: I am also the gambling of cheats, and of the splendid I am the splendor. I am victory, I am adventure, and I am the strength of the strong.\nTEXT 41: Know that all opulent, beautiful and glorious creations spring from but a spark of My splendor.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_023",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord is manifested through punishment as a means of suppressing lawlessness and morality as a means of pursuing victory.",
+            "Condition_C": "When lawlessness requires restraint or victory is sought through legitimate means.",
+            "Relation_R": "Punishment restrains disorder, while morality provides the governing principle for the pursuit of victory.",
+            "Effect_E": "Discipline and moral conduct function as manifestations of divine authority and order.",
+            "Relation_Nature": "Normative",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_10_038"
+            ],
+            "Supporting_Text": "TEXT 38: Among all means of suppressing lawlessness I am punishment, and of those who seek victory I am morality. Of secret things I am silence, and of the wise I am the wisdom.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_024",
+            "Chapter": 10,
+            "Candidate_Law": "Silence and wisdom are distinguished manifestations of divine opulence in the domains of secrecy and knowledge.",
+            "Condition_C": "When dealing with matters requiring discretion or when exercising genuine understanding.",
+            "Relation_R": "Silence preserves what is secret, while wisdom represents the highest expression of understanding.",
+            "Effect_E": "Discretion and intellectual discernment are recognized as divine manifestations.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_10_038"
+            ],
+            "Supporting_Text": "TEXT 38: Among all means of suppressing lawlessness I am punishment, and of those who seek victory I am morality. Of secret things I am silence, and of the wise I am the wisdom.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_025",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord is the generating seed of all existences, and no moving or nonmoving being can exist independently of Him.",
+            "Condition_C": "When considering the existence of any moving or nonmoving entity.",
+            "Relation_R": "The Supreme Lord constitutes the fundamental generative source upon which all existence depends.",
+            "Effect_E": "Every existing being is ultimately dependent upon the Supreme Lord.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 39",
+            "Supporting_Verse_IDs": [
+                "BG_10_039"
+            ],
+            "Supporting_Text": "TEXT 39: Furthermore, O Arjuna, I am the generating seed of all existences. There is no being – moving or nonmoving – that can exist without Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_026",
+            "Chapter": 10,
+            "Candidate_Law": "The enumerated divine manifestations represent only a limited indication of the Supreme Lord's limitless opulence.",
+            "Condition_C": "When finite descriptions attempt to represent the Supreme Lord's diverse manifestations.",
+            "Relation_R": "The infinite extent of divine opulence exceeds the scope of any selected collection of examples.",
+            "Effect_E": "The enumerated manifestations must be understood as illustrative rather than exhaustive.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_10_040"
+            ],
+            "Supporting_Text": "TEXT 40: O mighty conqueror of enemies, there is no end to My divine manifestations. What I have spoken to you is but a mere indication of My infinite opulences.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_027",
+            "Chapter": 10,
+            "Candidate_Law": "Every opulent, beautiful, and glorious creation derives its excellence from a fraction of the Supreme Lord's splendor.",
+            "Condition_C": "Whenever exceptional opulence, beauty, or glory is encountered in creation.",
+            "Relation_R": "Such excellence originates from and reflects a limited portion of the Supreme Lord's divine splendor.",
+            "Effect_E": "All distinguished manifestations of excellence point toward their ultimate divine source.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 41",
+            "Supporting_Verse_IDs": [
+                "BG_10_041"
+            ],
+            "Supporting_Text": "TEXT 41: Know that all opulent, beautiful and glorious creations spring from but a spark of My splendor.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_028",
+            "Chapter": 10,
+            "Candidate_Law": "The Supreme Lord pervades and sustains the entire universe through a single fragment of Himself.",
+            "Condition_C": "When considering the existence and continued support of the entire universe.",
+            "Relation_R": "The Supreme Lord's presence and sustaining power extend throughout the universe through a single fragment of Himself.",
+            "Effect_E": "The entire universe is pervaded and supported by the Supreme Lord without exhausting His complete nature.",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_10_042"
+            ],
+            "Supporting_Text": "TEXT 42: But what need is there, Arjuna, for all this detailed knowledge? With a single fragment of Myself I pervade and support this entire universe.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_029",
+            "Chapter": 10,
+            "Candidate_Law": "Consciousness is the living principle through which the presence of life is manifested in living beings.",
+            "Condition_C": "When considering the distinguishing principle of living beings and the functioning of their senses.",
+            "Relation_R": "The Supreme Lord identifies Himself with the living force of consciousness and with the mind as the principal among the senses.",
+            "Effect_E": "Consciousness is recognized as a fundamental manifestation of divine presence in living existence.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_10_022"
+            ],
+            "Supporting_Text": "TEXT 22: Of the Vedas I am the Sāma Veda; of the demigods I am Indra, the king of heaven; of the senses I am the mind; and in living beings I am the living force [consciousness].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH10_030",
+            "Chapter": 10,
+            "Candidate_Law": "The capacity for gambling among cheats is also identified as a manifestation of the Supreme Lord's opulence.",
+            "Condition_C": "When exceptional skill or power is manifested through gambling among those who engage in deception.",
+            "Relation_R": "The Supreme Lord identifies Himself with the distinctive power manifested even within morally questionable activities, without thereby endorsing their ethical legitimacy.",
+            "Effect_E": "Such exceptional capacity is understood as a manifestation of divine opulence rather than as an ethical justification for deception.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 36",
+            "Supporting_Verse_IDs": [
+                "BG_10_036"
+            ],
+            "Supporting_Text": "TEXT 36: I am also the gambling of cheats, and of the splendid I am the splendor. I am victory, I am adventure, and I am the strength of the strong.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH10_06"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH10_01",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of the Epistemic Supremacy and Incomprehensibility of the Supreme Lord",
+            "Description": "The Supreme Lord is the ultimate source of beings who cannot independently comprehend His complete origin and opulence. His self-knowledge is intrinsic and arises through His own internal potency, while the divine manifestations described to finite beings constitute only a limited indication of His limitless nature.",
+            "Constituent_FGLs": [
+                "FGL_CH10_002",
+                "FGL_CH10_012",
+                "FGL_CH10_013",
+                "FGL_CH10_026"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_10_002",
+                "BG_10_015",
+                "BG_10_019",
+                "BG_10_040"
+            ],
+            "Supporting_Text": "TEXT 2: Neither the hosts of demigods nor the great sages know My origin or opulences, for, in every respect, I am the source of the demigods and sages.\nTEXT 15: Indeed, You alone know Yourself by Your own internal potency, O Supreme Person, origin of all, Lord of all beings, God of gods, Lord of the universe!\nTEXT 19: The Supreme Personality of Godhead said: Yes, I will tell you of My splendorous manifestations, but only of those which are prominent, O Arjuna, for My opulence is limitless.\nTEXT 40: O mighty conqueror of enemies, there is no end to My divine manifestations. What I have spoken to you is but a mere indication of My infinite opulences."
+        },
+        {
+            "CPL_ID": "CPL_CH10_02",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Liberating Knowledge of the Supreme Lord's Transcendent Nature",
+            "Description": "Correct knowledge of the Supreme Lord as unborn, beginningless, and sovereign over all worlds removes delusion and liberates the knower from sin.",
+            "Constituent_FGLs": [
+                "FGL_CH10_003"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_10_003"
+            ],
+            "Supporting_Text": "TEXT 3: He who knows Me as the unborn, as the beginningless, as the Supreme Lord of all the worlds – he only, undeluded among men, is freed from all sins."
+        },
+        {
+            "CPL_ID": "CPL_CH10_03",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of the Divine Origin and Ontological Dependence of Existence",
+            "Description": "All spiritual and material realities, the diverse qualities and conditions of living beings, and the cosmic genealogical succession originate from the Supreme Lord. He constitutes the generating source upon which the existence of all moving and nonmoving beings ultimately depends.",
+            "Constituent_FGLs": [
+                "FGL_CH10_004",
+                "FGL_CH10_005",
+                "FGL_CH10_007",
+                "FGL_CH10_025"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_10_004",
+                "BG_10_005",
+                "BG_10_006",
+                "BG_10_008",
+                "BG_10_039"
+            ],
+            "Supporting_Text": "TEXTS 4-5: Intelligence, knowledge, freedom from doubt and delusion, forgiveness, truthfulness, control of the senses, control of the mind, happiness and distress, birth, death, fear, fearlessness, nonviolence, equanimity, satisfaction, austerity, charity, fame and infamy – all these various qualities of living beings are created by Me alone.\nTEXT 6: The seven great sages and before them the four other great sages and the Manus [progenitors of mankind] come from Me, born from My mind, and all the living beings populating the various planets descend from them.\nTEXT 8: I am the source of all spiritual and material worlds. Everything emanates from Me. The wise who perfectly know this engage in My devotional service and worship Me with all their hearts.\nTEXT 39: Furthermore, O Arjuna, I am the generating seed of all existences. There is no being – moving or nonmoving – that can exist without Me."
+        },
+        {
+            "CPL_ID": "CPL_CH10_04",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Knowledge-Guided Devotion and Divine Grace",
+            "Description": "Conviction in the Supreme Lord's opulence and recognition of Him as the source of everything lead to wholehearted devotional service. Through loving devotion, spiritual association, and mutual enlightenment, devotees attain satisfaction and bliss. The Supreme Lord reciprocates such devotion by granting spiritual understanding and dispelling ignorance through His indwelling presence.",
+            "Constituent_FGLs": [
+                "FGL_CH10_006",
+                "FGL_CH10_008",
+                "FGL_CH10_009",
+                "FGL_CH10_010",
+                "FGL_CH10_011"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_10_007",
+                "BG_10_008",
+                "BG_10_009",
+                "BG_10_010",
+                "BG_10_011"
+            ],
+            "Supporting_Text": "TEXT 7: One who is factually convinced of this opulence and mystic power of Mine engages in unalloyed devotional service; of this there is no doubt.\nTEXT 8: I am the source of all spiritual and material worlds. Everything emanates from Me. The wise who perfectly know this engage in My devotional service and worship Me with all their hearts.\nTEXT 9: The thoughts of My pure devotees dwell in Me, their lives are fully devoted to My service, and they derive great satisfaction and bliss from always enlightening one another and conversing about Me.\nTEXT 10: To those who are constantly devoted to serving Me with love, I give the understanding by which they can come to Me.\nTEXT 11: To show them special mercy, I, dwelling in their hearts, destroy with the shining lamp of knowledge the darkness born of ignorance."
+        },
+        {
+            "CPL_ID": "CPL_CH10_05",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Divine Immanence and Universal Sustenance",
+            "Description": "The Supreme Lord is present as the Supersoul within all living beings and encompasses their beginning, middle, and end. Through a single fragment of Himself, He pervades and supports the entire universe, demonstrating that divine immanence and cosmic sustenance do not exhaust His complete nature.",
+            "Constituent_FGLs": [
+                "FGL_CH10_014",
+                "FGL_CH10_028"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_10_020",
+                "BG_10_042"
+            ],
+            "Supporting_Text": "TEXT 20: I am the Supersoul, O Arjuna, seated in the hearts of all living entities. I am the beginning, the middle and the end of all beings.\nTEXT 42: But what need is there, Arjuna, for all this detailed knowledge? With a single fragment of Myself I pervade and support this entire universe."
+        },
+        {
+            "CPL_ID": "CPL_CH10_06",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Divine Manifestation Through Distinguished Forms and Powers",
+            "Description": "The Supreme Lord manifests His opulence through the foremost representatives of cosmic, natural, intellectual, linguistic, social, and living categories. Distinguished knowledge, consciousness, leadership, natural powers, beauty, strength, and exceptional capacities are recognizable expressions of divine splendor. Such manifestations indicate divine presence without implying that every associated activity is ethically approved.",
+            "Constituent_FGLs": [
+                "FGL_CH10_015",
+                "FGL_CH10_016",
+                "FGL_CH10_017",
+                "FGL_CH10_018",
+                "FGL_CH10_021",
+                "FGL_CH10_022",
+                "FGL_CH10_027",
+                "FGL_CH10_029",
+                "FGL_CH10_030"
+            ],
+            "Constituent_Count": 9,
+            "Supporting_Verse_IDs": [
+                "BG_10_021",
+                "BG_10_022",
+                "BG_10_024",
+                "BG_10_025",
+                "BG_10_026",
+                "BG_10_027",
+                "BG_10_028",
+                "BG_10_029",
+                "BG_10_030",
+                "BG_10_031",
+                "BG_10_032",
+                "BG_10_033",
+                "BG_10_034",
+                "BG_10_035",
+                "BG_10_036",
+                "BG_10_037",
+                "BG_10_038",
+                "BG_10_041"
+            ],
+            "Supporting_Text": "TEXT 21: Of the Ādityas I am Viṣṇu, of lights I am the radiant sun, of the Maruts I am Marīci, and among the stars I am the moon.\nTEXT 22: Of the Vedas I am the Sāma Veda; of the demigods I am Indra, the king of heaven; of the senses I am the mind; and in living beings I am the living force [consciousness].\nTEXT 24: Of priests, O Arjuna, know Me to be the chief, Bṛhaspati. Of generals I am Kārttikeya, and of bodies of water I am the ocean.\nTEXT 25: Of the great sages I am Bhṛgu; of vibrations I am the transcendental oṁ. Of sacrifices I am the chanting of the holy names [japa], and of immovable things I am the Himālayas.\nTEXT 26: Of all trees I am the banyan tree, and of the sages among the demigods I am Nārada. Of the Gandharvas I am Citraratha, and among perfected beings I am the sage Kapila.\nTEXT 27: Of horses know Me to be Uccaiḥśravā, produced during the churning of the ocean for nectar. Of lordly elephants I am Airāvata, and among men I am the monarch.\nTEXT 28: Of weapons I am the thunderbolt; among cows I am the surabhi. Of causes for procreation I am Kandarpa, the god of love, and of serpents I am Vāsuki.\nTEXT 29: Of the many-hooded Nāgas I am Ananta, and among the aquatics I am the demigod Varuṇa. Of departed ancestors I am Aryamā, and among the dispensers of law I am Yama, the lord of death.\nTEXT 30: Among the Daitya demons I am the devoted Prahlāda, among subduers I am time, among beasts I am the lion, and among birds I am Garuḍa.\nTEXT 31: Of purifiers I am the wind, of the wielders of weapons I am Rāma, of fishes I am the shark, and of flowing rivers I am the Ganges.\nTEXT 32: Of all creations I am the beginning and the end and also the middle, O Arjuna. Of all sciences I am the spiritual science of the self, and among logicians I am the conclusive truth.\nTEXT 33: Of letters I am the letter A, and among compound words I am the dual compound. I am also inexhaustible time, and of creators I am Brahmā.\nTEXT 34: I am all-devouring death, and I am the generating principle of all that is yet to be. Among women I am fame, fortune, fine speech, memory, intelligence, steadfastness and patience.\nTEXT 35: Of the hymns in the Sāma Veda I am the Bṛhat-sāma, and of poetry I am the Gāyatrī. Of months I am Mārgaśīrṣa [November-December], and of seasons I am flower-bearing spring.\nTEXT 36: I am also the gambling of cheats, and of the splendid I am the splendor. I am victory, I am adventure, and I am the strength of the strong.\nTEXT 37: Of the descendants of Vṛṣṇi I am Vāsudeva, and of the Pāṇḍavas I am Arjuna. Of the sages I am Vyāsa, and among great thinkers I am Uśanā.\nTEXT 38: Among all means of suppressing lawlessness I am punishment, and of those who seek victory I am morality. Of secret things I am silence, and of the wise I am the wisdom.\nTEXT 41: Know that all opulent, beautiful and glorious creations spring from but a spark of My splendor."
+        },
+        {
+            "CPL_ID": "CPL_CH10_07",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Divine Sovereignty Over Time, Creation, and Dissolution",
+            "Description": "The Supreme Lord encompasses the temporal and creative principles of existence, including inexhaustible time, cosmic creation, death, and the generation of future beings. These complementary processes represent different dimensions of divine sovereignty over the continuity and transformation of existence.",
+            "Constituent_FGLs": [
+                "FGL_CH10_019",
+                "FGL_CH10_020"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_10_033",
+                "BG_10_034"
+            ],
+            "Supporting_Text": "TEXT 33: Of letters I am the letter A, and among compound words I am the dual compound. I am also inexhaustible time, and of creators I am Brahmā.\nTEXT 34: I am all-devouring death, and I am the generating principle of all that is yet to be. Among women I am fame, fortune, fine speech, memory, intelligence, steadfastness and patience."
+        },
+        {
+            "CPL_ID": "CPL_CH10_08",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Divine Authority in the Maintenance of Moral and Social Order",
+            "Description": "The Supreme Lord is manifested through punishment as a means of suppressing lawlessness and through morality as the governing principle of the pursuit of victory. Discipline and ethical conduct are therefore essential expressions of the maintenance of order.",
+            "Constituent_FGLs": [
+                "FGL_CH10_023"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_10_038"
+            ],
+            "Supporting_Text": "TEXT 38: Among all means of suppressing lawlessness I am punishment, and of those who seek victory I am morality. Of secret things I am silence, and of the wise I am the wisdom."
+        },
+        {
+            "CPL_ID": "CPL_CH10_09",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Divine Wisdom and Discretion",
+            "Description": "The highest expressions of wisdom and silence represent divine manifestations in the domains of knowledge and secrecy. Wisdom expresses superior understanding, while silence provides the appropriate principle of discretion in matters that require confidentiality.",
+            "Constituent_FGLs": [
+                "FGL_CH10_024"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_10_038"
+            ],
+            "Supporting_Text": "TEXT 38: Among all means of suppressing lawlessness I am punishment, and of those who seek victory I am morality. Of secret things I am silence, and of the wise I am the wisdom."
+        },
+        {
+            "CPL_ID": "CPL_CH10_10",
+            "Chapter": 10,
+            "Canonical_Philosophical_Law": "Law of Benevolent Divine Revelation",
+            "Description": "The Supreme Lord may progressively communicate deeper spiritual knowledge to a recipient whom He regards as a dear friend, with the intention of benefiting that recipient through further instruction.",
+            "Constituent_FGLs": [
+                "FGL_CH10_001"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_10_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: Listen again, O mighty-armed Arjuna. Because you are My dear friend, for your benefit I shall speak to you further, giving knowledge that is better than what I have already explained."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH10_001",
+            "CPL_ID": "CPL_CH10_10"
+        },
+        {
+            "FGL_ID": "FGL_CH10_002",
+            "CPL_ID": "CPL_CH10_01"
+        },
+        {
+            "FGL_ID": "FGL_CH10_003",
+            "CPL_ID": "CPL_CH10_02"
+        },
+        {
+            "FGL_ID": "FGL_CH10_004",
+            "CPL_ID": "CPL_CH10_03"
+        },
+        {
+            "FGL_ID": "FGL_CH10_005",
+            "CPL_ID": "CPL_CH10_03"
+        },
+        {
+            "FGL_ID": "FGL_CH10_006",
+            "CPL_ID": "CPL_CH10_04"
+        },
+        {
+            "FGL_ID": "FGL_CH10_007",
+            "CPL_ID": "CPL_CH10_03"
+        },
+        {
+            "FGL_ID": "FGL_CH10_008",
+            "CPL_ID": "CPL_CH10_04"
+        },
+        {
+            "FGL_ID": "FGL_CH10_009",
+            "CPL_ID": "CPL_CH10_04"
+        },
+        {
+            "FGL_ID": "FGL_CH10_010",
+            "CPL_ID": "CPL_CH10_04"
+        },
+        {
+            "FGL_ID": "FGL_CH10_011",
+            "CPL_ID": "CPL_CH10_04"
+        },
+        {
+            "FGL_ID": "FGL_CH10_012",
+            "CPL_ID": "CPL_CH10_01"
+        },
+        {
+            "FGL_ID": "FGL_CH10_013",
+            "CPL_ID": "CPL_CH10_01"
+        },
+        {
+            "FGL_ID": "FGL_CH10_014",
+            "CPL_ID": "CPL_CH10_05"
+        },
+        {
+            "FGL_ID": "FGL_CH10_015",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_016",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_017",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_018",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_019",
+            "CPL_ID": "CPL_CH10_07"
+        },
+        {
+            "FGL_ID": "FGL_CH10_020",
+            "CPL_ID": "CPL_CH10_07"
+        },
+        {
+            "FGL_ID": "FGL_CH10_021",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_022",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_023",
+            "CPL_ID": "CPL_CH10_08"
+        },
+        {
+            "FGL_ID": "FGL_CH10_024",
+            "CPL_ID": "CPL_CH10_09"
+        },
+        {
+            "FGL_ID": "FGL_CH10_025",
+            "CPL_ID": "CPL_CH10_03"
+        },
+        {
+            "FGL_ID": "FGL_CH10_026",
+            "CPL_ID": "CPL_CH10_01"
+        },
+        {
+            "FGL_ID": "FGL_CH10_027",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_028",
+            "CPL_ID": "CPL_CH10_05"
+        },
+        {
+            "FGL_ID": "FGL_CH10_029",
+            "CPL_ID": "CPL_CH10_06"
+        },
+        {
+            "FGL_ID": "FGL_CH10_030",
+            "CPL_ID": "CPL_CH10_06"
+        }
+    ]
+}

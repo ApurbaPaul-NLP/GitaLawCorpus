@@ -1,0 +1,1692 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 6,
+    "Statistics": {
+        "Total_FGLs": 61,
+        "Total_CPLs": 12,
+        "Total_Mappings": 61,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 0,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 80,
+        "CPL_Verse_Associations": 42,
+        "Distinct_Supporting_Verses": 42
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH06_001",
+            "Chapter": 6,
+            "Candidate_Law": "True renunciation and mysticism consist in performing obligatory work without attachment to its fruits.",
+            "Condition_C": "When a person performs obligatory work without attachment to its results",
+            "Relation_R": "Detachment from the fruits of work, rather than mere inactivity, constitutes genuine renunciation and mysticism",
+            "Effect_E": "The person is recognized as a true mystic and renounced individual",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_06_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: One who is unattached to the fruits of his work and who works as he is obligated is in the renounced order of life, and he is the true mystic, not he who lights no fire and performs no duty.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_002",
+            "Chapter": 6,
+            "Candidate_Law": "Renunciation and yoga are equivalent in their essential spiritual purpose.",
+            "Condition_C": "When renunciation is understood in relation to yoga",
+            "Relation_R": "Both involve linking oneself with the Supreme",
+            "Effect_E": "Renunciation is recognized as the same as yoga",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_06_002"
+            ],
+            "Supporting_Text": "TEXT 2: What is called renunciation you should know to be the same as yoga, or linking oneself with the Supreme, O son of Pāṇḍu, for one can never become a yogī unless he renounces the desire for sense gratification.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_003",
+            "Chapter": 6,
+            "Candidate_Law": "Renunciation of the desire for sense gratification is necessary for becoming a yogī.",
+            "Condition_C": "When a person seeks to become established in yoga",
+            "Relation_R": "The desire for sense gratification is incompatible with the required renunciation",
+            "Effect_E": "The person cannot become a yogī without renouncing that desire",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_06_002"
+            ],
+            "Supporting_Text": "TEXT 2: What is called renunciation you should know to be the same as yoga, or linking oneself with the Supreme, O son of Pāṇḍu, for one can never become a yogī unless he renounces the desire for sense gratification.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_004",
+            "Chapter": 6,
+            "Candidate_Law": "Work serves as the means of advancement for a beginner in the eightfold yoga system.",
+            "Condition_C": "When a person is a beginner in the eightfold yoga system",
+            "Relation_R": "Regulated work functions as the initial means of spiritual progress",
+            "Effect_E": "Work becomes the prescribed means for the beginner",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_06_003"
+            ],
+            "Supporting_Text": "TEXT 3: For one who is a neophyte in the eightfold yoga system, work is said to be the means; and for one who is already elevated in yoga, cessation of all material activities is said to be the means.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_005",
+            "Chapter": 6,
+            "Candidate_Law": "Cessation of material activities serves as the means for a person already advanced in yoga.",
+            "Condition_C": "When a person has already become elevated in yoga",
+            "Relation_R": "Cessation of material activities supports further spiritual advancement",
+            "Effect_E": "Withdrawal from material activities becomes the appropriate means",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_06_003"
+            ],
+            "Supporting_Text": "TEXT 3: For one who is a neophyte in the eightfold yoga system, work is said to be the means; and for one who is already elevated in yoga, cessation of all material activities is said to be the means.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_006",
+            "Chapter": 6,
+            "Candidate_Law": "A person is elevated in yoga when material desires and fruitive motivations have been renounced.",
+            "Condition_C": "When a person has renounced material desires and no longer acts for sense gratification or fruitive results",
+            "Relation_R": "Freedom from material motivation characterizes an elevated state of yoga",
+            "Effect_E": "The person is considered established at an advanced level of yoga",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_06_004"
+            ],
+            "Supporting_Text": "TEXT 4: A person is said to be elevated in yoga when, having renounced all material desires, he neither acts for sense gratification nor engages in fruitive activities.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_007",
+            "Chapter": 6,
+            "Candidate_Law": "A person must use the mind to elevate the self rather than degrade it.",
+            "Condition_C": "When a person seeks spiritual elevation",
+            "Relation_R": "The mind can be directed toward self-improvement rather than self-degradation",
+            "Effect_E": "The person should use the mind as an instrument of self-elevation",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_06_005"
+            ],
+            "Supporting_Text": "TEXT 5: One must deliver himself with the help of his mind, and not degrade himself. The mind is the friend of the conditioned soul, and his enemy as well.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_008",
+            "Chapter": 6,
+            "Candidate_Law": "The mind can function either as the friend or as the enemy of the conditioned soul.",
+            "Condition_C": "When the conditioned soul interacts with its own mind",
+            "Relation_R": "The mind's influence depends on how it is directed and controlled",
+            "Effect_E": "The mind functions as either a supportive friend or a harmful enemy",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_06_005"
+            ],
+            "Supporting_Text": "TEXT 5: One must deliver himself with the help of his mind, and not degrade himself. The mind is the friend of the conditioned soul, and his enemy as well.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_009",
+            "Chapter": 6,
+            "Candidate_Law": "For a person who has conquered the mind, the mind becomes the best of friends.",
+            "Condition_C": "When a person successfully conquers the mind",
+            "Relation_R": "A disciplined mind supports rather than obstructs the person's spiritual progress",
+            "Effect_E": "The mind becomes the person's best friend",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_06_006"
+            ],
+            "Supporting_Text": "TEXT 6: For him who has conquered the mind, the mind is the best of friends; but for one who has failed to do so, his mind will remain the greatest enemy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_010",
+            "Chapter": 6,
+            "Candidate_Law": "For a person who has failed to control the mind, the mind remains the greatest enemy.",
+            "Condition_C": "When a person fails to conquer the mind",
+            "Relation_R": "An uncontrolled mind works against the person's spiritual interests",
+            "Effect_E": "The mind remains the person's greatest enemy",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_06_006"
+            ],
+            "Supporting_Text": "TEXT 6: For him who has conquered the mind, the mind is the best of friends; but for one who has failed to do so, his mind will remain the greatest enemy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_011",
+            "Chapter": 6,
+            "Candidate_Law": "Conquest of the mind brings tranquillity and realization of the Supersoul.",
+            "Condition_C": "When a person has conquered the mind",
+            "Relation_R": "Mental mastery produces tranquillity and enables realization of the Supersoul",
+            "Effect_E": "The person attains tranquillity and reaches the Supersoul",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_06_007"
+            ],
+            "Supporting_Text": "TEXT 7: For one who has conquered the mind, the Supersoul is already reached, for he has attained tranquillity. To such a man happiness and distress, heat and cold, honor and dishonor are all the same.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_012",
+            "Chapter": 6,
+            "Candidate_Law": "A person who has conquered the mind remains equal toward happiness and distress, heat and cold, and honor and dishonor.",
+            "Condition_C": "When a person has attained mental tranquillity",
+            "Relation_R": "Conquest of the mind produces equanimity toward opposing experiences and social conditions",
+            "Effect_E": "The person regards these dualities as equal",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_06_007"
+            ],
+            "Supporting_Text": "TEXT 7: For one who has conquered the mind, the Supersoul is already reached, for he has attained tranquillity. To such a man happiness and distress, heat and cold, honor and dishonor are all the same.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_013",
+            "Chapter": 6,
+            "Candidate_Law": "Acquired knowledge and realization establish a person in self-realization and transcendence.",
+            "Condition_C": "When a person is fully satisfied through acquired knowledge and realization",
+            "Relation_R": "Knowledge and realization establish self-control and transcendental understanding",
+            "Effect_E": "The person is recognized as a self-controlled yogī situated in transcendence",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_06_008"
+            ],
+            "Supporting_Text": "TEXT 8: A person is said to be established in self-realization and is called a yogī [or mystic] when he is fully satisfied by virtue of acquired knowledge and realization. Such a person is situated in transcendence and is self-controlled. He sees everything – whether it be pebbles, stones or gold – as the same.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_014",
+            "Chapter": 6,
+            "Candidate_Law": "Self-realization enables a person to regard pebbles, stones, and gold with equal vision.",
+            "Condition_C": "When a person is established in self-realization and self-control",
+            "Relation_R": "Transcendental understanding reduces the influence of material distinctions of value",
+            "Effect_E": "The person sees pebbles, stones, and gold as equal",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_06_008"
+            ],
+            "Supporting_Text": "TEXT 8: A person is said to be established in self-realization and is called a yogī [or mystic] when he is fully satisfied by virtue of acquired knowledge and realization. Such a person is situated in transcendence and is self-controlled. He sees everything – whether it be pebbles, stones or gold – as the same.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_015",
+            "Chapter": 6,
+            "Candidate_Law": "Advanced spiritual understanding enables equal regard toward people with different relationships and moral dispositions.",
+            "Condition_C": "When a person advances in spiritual realization",
+            "Relation_R": "Equal-mindedness extends beyond personal relationships and perceived moral differences",
+            "Effect_E": "The person regards well-wishers, benefactors, neutral persons, mediators, the envious, friends, enemies, the pious, and sinners with an equal mind",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_06_009"
+            ],
+            "Supporting_Text": "TEXT 9: A person is considered still further advanced when he regards honest well-wishers, affectionate benefactors, the neutral, mediators, the envious, friends and enemies, the pious and the sinners all with an equal mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_016",
+            "Chapter": 6,
+            "Candidate_Law": "A transcendentalist should continually engage the body, mind, and self in relationship with the Supreme.",
+            "Condition_C": "When a person undertakes transcendental practice",
+            "Relation_R": "Continuous orientation toward the Supreme provides the governing direction of the practice",
+            "Effect_E": "The person remains engaged in a sustained relationship with the Supreme",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_06_010"
+            ],
+            "Supporting_Text": "TEXT 10: A transcendentalist should always engage his body, mind and self in relationship with the Supreme; he should live alone in a secluded place and should always carefully control his mind. He should be free from desires and feelings of possessiveness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_017",
+            "Chapter": 6,
+            "Candidate_Law": "Seclusion supports the disciplined practice of meditation.",
+            "Condition_C": "When a transcendentalist undertakes regular meditation",
+            "Relation_R": "Residence in a secluded place provides the setting for sustained spiritual practice",
+            "Effect_E": "The practitioner is instructed to live alone in a secluded place",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_06_010"
+            ],
+            "Supporting_Text": "TEXT 10: A transcendentalist should always engage his body, mind and self in relationship with the Supreme; he should live alone in a secluded place and should always carefully control his mind. He should be free from desires and feelings of possessiveness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_018",
+            "Chapter": 6,
+            "Candidate_Law": "Freedom from desires and possessiveness is required for disciplined transcendental practice.",
+            "Condition_C": "When a transcendentalist engages in meditation and spiritual discipline",
+            "Relation_R": "Desirelessness and freedom from possessiveness reduce material distractions",
+            "Effect_E": "The practitioner becomes free from desires and possessive feelings",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_06_010"
+            ],
+            "Supporting_Text": "TEXT 10: A transcendentalist should always engage his body, mind and self in relationship with the Supreme; he should live alone in a secluded place and should always carefully control his mind. He should be free from desires and feelings of possessiveness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_019",
+            "Chapter": 6,
+            "Candidate_Law": "A suitable and stable meditation seat provides the physical setting for yoga practice.",
+            "Condition_C": "When a practitioner prepares to undertake yoga",
+            "Relation_R": "The prescribed seat, with appropriate height, covering, and location, provides a suitable physical foundation",
+            "Effect_E": "The practitioner has a stable and appropriate place for meditation",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 11-12",
+            "Supporting_Verse_IDs": [
+                "BG_06_011",
+                "BG_06_012"
+            ],
+            "Supporting_Text": "TEXTS 11-12: To practice yoga, one should go to a secluded place and should lay kuśa grass on the ground and then cover it with a deerskin and a soft cloth. The seat should be neither too high nor too low and should be situated in a sacred place. The yogī should then sit on it very firmly and practice yoga to purify the heart by controlling his mind, senses and activities and fixing the mind on one point.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_020",
+            "Chapter": 6,
+            "Candidate_Law": "Control of the mind, senses, and activities with one-pointed concentration purifies the heart.",
+            "Condition_C": "When a practitioner sits firmly and controls the mind, senses, and activities while fixing the mind on one point",
+            "Relation_R": "Disciplined concentration directs yoga practice toward inner purification",
+            "Effect_E": "The heart becomes purified",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 11-12",
+            "Supporting_Verse_IDs": [
+                "BG_06_011",
+                "BG_06_012"
+            ],
+            "Supporting_Text": "TEXTS 11-12: To practice yoga, one should go to a secluded place and should lay kuśa grass on the ground and then cover it with a deerskin and a soft cloth. The seat should be neither too high nor too low and should be situated in a sacred place. The yogī should then sit on it very firmly and practice yoga to purify the heart by controlling his mind, senses and activities and fixing the mind on one point.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_021",
+            "Chapter": 6,
+            "Candidate_Law": "Proper bodily posture and steady visual concentration support the practice of meditation.",
+            "Condition_C": "When a practitioner keeps the body, neck, and head erect and directs the gaze steadily toward the tip of the nose",
+            "Relation_R": "Physical steadiness and focused vision support the regulation of meditation",
+            "Effect_E": "The practitioner maintains the prescribed meditative posture and concentration",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_06_013",
+                "BG_06_014"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One should hold one’s body, neck and head erect in a straight line and stare steadily at the tip of the nose. Thus, with an unagitated, subdued mind, devoid of fear, completely free from sex life, one should meditate upon Me within the heart and make Me the ultimate goal of life.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_022",
+            "Chapter": 6,
+            "Candidate_Law": "Freedom from agitation and fear, together with restraint of sexual activity, supports meditation on the Supreme.",
+            "Condition_C": "When a practitioner maintains an unagitated and subdued mind, remains free from fear, and is completely free from sex life",
+            "Relation_R": "These conditions support focused meditation on the Lord within the heart",
+            "Effect_E": "The practitioner becomes able to meditate on the Lord with the Supreme as the ultimate goal",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_06_013",
+                "BG_06_014"
+            ],
+            "Supporting_Text": "TEXTS 13-14: One should hold one’s body, neck and head erect in a straight line and stare steadily at the tip of the nose. Thus, with an unagitated, subdued mind, devoid of fear, completely free from sex life, one should meditate upon Me within the heart and make Me the ultimate goal of life.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_023",
+            "Chapter": 6,
+            "Candidate_Law": "Constant regulation of body, mind, and activities leads the mystic toward the abode of the Lord.",
+            "Condition_C": "When a transcendentalist constantly regulates the body, mind, and activities and keeps the mind controlled",
+            "Relation_R": "Sustained yogic discipline leads beyond material existence",
+            "Effect_E": "The mystic attains the kingdom of God or the abode of Krishna",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_06_015"
+            ],
+            "Supporting_Text": "TEXT 15: Thus practicing constant control of the body, mind and activities, the mystic transcendentalist, his mind regulated, attains to the kingdom of God [or the abode of Kṛṣṇa] by cessation of material existence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_024",
+            "Chapter": 6,
+            "Candidate_Law": "Extremes of eating and sleeping are incompatible with successful yoga practice.",
+            "Condition_C": "When a person eats too much or too little, or sleeps excessively or insufficiently",
+            "Relation_R": "Excessive or inadequate bodily habits disturb the conditions required for yoga",
+            "Effect_E": "The person cannot become a yogī through such imbalanced habits",
+            "Relation_Nature": "Conditional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_06_016"
+            ],
+            "Supporting_Text": "TEXT 16: There is no possibility of one’s becoming a yogī, O Arjuna, if one eats too much or eats too little, sleeps too much or does not sleep enough.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_025",
+            "Chapter": 6,
+            "Candidate_Law": "Regulation of eating, sleeping, recreation, and work helps mitigate material suffering through yoga.",
+            "Condition_C": "When a person regulates habits of eating, sleeping, recreation, and work",
+            "Relation_R": "Balanced daily habits support effective yoga practice and reduce material distress",
+            "Effect_E": "The person can mitigate material pains through yoga",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_06_017"
+            ],
+            "Supporting_Text": "TEXT 17: He who is regulated in his habits of eating, sleeping, recreation and work can mitigate all material pains by practicing the yoga system.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_026",
+            "Chapter": 6,
+            "Candidate_Law": "Discipline of mental activities and freedom from material desires establish a person firmly in yoga.",
+            "Condition_C": "When a yogī disciplines mental activities through practice and becomes free from material desires",
+            "Relation_R": "Mental regulation and desirelessness establish transcendental stability",
+            "Effect_E": "The person becomes well established in yoga",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_06_018"
+            ],
+            "Supporting_Text": "TEXT 18: When the yogī, by practice of yoga, disciplines his mental activities and becomes situated in transcendence – devoid of all material desires – he is said to be well established in yoga.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_027",
+            "Chapter": 6,
+            "Candidate_Law": "A controlled mind remains steady in meditation on the transcendent Self.",
+            "Condition_C": "When a transcendentalist has controlled the mind",
+            "Relation_R": "Mental control prevents the mind from wavering during meditation",
+            "Effect_E": "The person remains steady in meditation on the transcendent Self",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_06_019"
+            ],
+            "Supporting_Text": "TEXT 19: As a lamp in a windless place does not waver, so the transcendentalist, whose mind is controlled, remains always steady in his meditation on the transcendent Self.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_028",
+            "Chapter": 6,
+            "Candidate_Law": "Perfection in yoga consists in restraining material mental activities through sustained practice.",
+            "Condition_C": "When a practitioner reaches the stage of samādhi through yoga practice",
+            "Relation_R": "The restraint of material mental activities characterizes the perfected meditative state",
+            "Effect_E": "The mind becomes completely restrained from material mental activities",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 20-23",
+            "Supporting_Verse_IDs": [
+                "BG_06_020",
+                "BG_06_021",
+                "BG_06_022",
+                "BG_06_023"
+            ],
+            "Supporting_Text": "TEXTS 20-23: In the stage of perfection called trance, or samādhi, one’s mind is completely restrained from material mental activities by practice of yoga. This perfection is characterized by one’s ability to see the Self by the pure mind and to relish and rejoice in the Self. In that joyous state, one is situated in boundless transcendental happiness, realized through transcendental senses. Established thus, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of greatest difficulty. This indeed is actual freedom from all miseries arising from material contact.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_029",
+            "Chapter": 6,
+            "Candidate_Law": "The pure mind enables the practitioner to perceive and experience the Self.",
+            "Condition_C": "When the mind is purified and material mental activities are restrained",
+            "Relation_R": "The pure mind becomes the means through which the Self is perceived",
+            "Effect_E": "The practitioner sees the Self and experiences joy within it",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 20-23",
+            "Supporting_Verse_IDs": [
+                "BG_06_020",
+                "BG_06_021",
+                "BG_06_022",
+                "BG_06_023"
+            ],
+            "Supporting_Text": "TEXTS 20-23: In the stage of perfection called trance, or samādhi, one’s mind is completely restrained from material mental activities by practice of yoga. This perfection is characterized by one’s ability to see the Self by the pure mind and to relish and rejoice in the Self. In that joyous state, one is situated in boundless transcendental happiness, realized through transcendental senses. Established thus, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of greatest difficulty. This indeed is actual freedom from all miseries arising from material contact.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_030",
+            "Chapter": 6,
+            "Candidate_Law": "Self-realization through transcendental senses produces boundless spiritual happiness.",
+            "Condition_C": "When a practitioner reaches the state of samādhi and experiences the Self through transcendental senses",
+            "Relation_R": "Spiritual realization provides happiness beyond ordinary material experience",
+            "Effect_E": "The practitioner experiences boundless transcendental happiness",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 20-23",
+            "Supporting_Verse_IDs": [
+                "BG_06_020",
+                "BG_06_021",
+                "BG_06_022",
+                "BG_06_023"
+            ],
+            "Supporting_Text": "TEXTS 20-23: In the stage of perfection called trance, or samādhi, one’s mind is completely restrained from material mental activities by practice of yoga. This perfection is characterized by one’s ability to see the Self by the pure mind and to relish and rejoice in the Self. In that joyous state, one is situated in boundless transcendental happiness, realized through transcendental senses. Established thus, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of greatest difficulty. This indeed is actual freedom from all miseries arising from material contact.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_031",
+            "Chapter": 6,
+            "Candidate_Law": "Established realization prevents departure from the truth and remains unshaken by severe difficulty.",
+            "Condition_C": "When a person has attained the perfected state of yoga and its transcendental happiness",
+            "Relation_R": "Realization provides a stable spiritual position that is not displaced by hardship",
+            "Effect_E": "The person remains established in truth and is not shaken even by the greatest difficulty",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 20-23",
+            "Supporting_Verse_IDs": [
+                "BG_06_020",
+                "BG_06_021",
+                "BG_06_022",
+                "BG_06_023"
+            ],
+            "Supporting_Text": "TEXTS 20-23: In the stage of perfection called trance, or samādhi, one’s mind is completely restrained from material mental activities by practice of yoga. This perfection is characterized by one’s ability to see the Self by the pure mind and to relish and rejoice in the Self. In that joyous state, one is situated in boundless transcendental happiness, realized through transcendental senses. Established thus, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of greatest difficulty. This indeed is actual freedom from all miseries arising from material contact.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_032",
+            "Chapter": 6,
+            "Candidate_Law": "Transcendental realization constitutes freedom from miseries arising from material contact.",
+            "Condition_C": "When a person becomes firmly situated in the perfected state of yoga",
+            "Relation_R": "Transcendental realization removes dependence on material contact as the basis of experience",
+            "Effect_E": "The person attains actual freedom from material miseries",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 20-23",
+            "Supporting_Verse_IDs": [
+                "BG_06_020",
+                "BG_06_021",
+                "BG_06_022",
+                "BG_06_023"
+            ],
+            "Supporting_Text": "TEXTS 20-23: In the stage of perfection called trance, or samādhi, one’s mind is completely restrained from material mental activities by practice of yoga. This perfection is characterized by one’s ability to see the Self by the pure mind and to relish and rejoice in the Self. In that joyous state, one is situated in boundless transcendental happiness, realized through transcendental senses. Established thus, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of greatest difficulty. This indeed is actual freedom from all miseries arising from material contact.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_033",
+            "Chapter": 6,
+            "Candidate_Law": "Determination and faith are necessary for sustained yoga practice.",
+            "Condition_C": "When a person undertakes the practice of yoga",
+            "Relation_R": "Determination and faith help maintain commitment to the path",
+            "Effect_E": "The practitioner should continue without deviation",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_06_024"
+            ],
+            "Supporting_Text": "TEXT 24: One should engage oneself in the practice of yoga with determination and faith and not be deviated from the path. One should abandon, without exception, all material desires born of mental speculation and thus control all the senses on all sides by the mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_034",
+            "Chapter": 6,
+            "Candidate_Law": "Material desires arising from mental speculation should be abandoned without exception.",
+            "Condition_C": "When a person seeks to advance in yoga",
+            "Relation_R": "Mental speculation generates material desires that obstruct spiritual discipline",
+            "Effect_E": "The practitioner should abandon all such desires",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_06_024"
+            ],
+            "Supporting_Text": "TEXT 24: One should engage oneself in the practice of yoga with determination and faith and not be deviated from the path. One should abandon, without exception, all material desires born of mental speculation and thus control all the senses on all sides by the mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_035",
+            "Chapter": 6,
+            "Candidate_Law": "The mind should be controlled in every direction through the disciplined use of the senses.",
+            "Condition_C": "When a person undertakes the practice of yoga",
+            "Relation_R": "The mind is to regulate the senses rather than be directed by their uncontrolled demands",
+            "Effect_E": "The senses become subject to disciplined mental control",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_06_024"
+            ],
+            "Supporting_Text": "TEXT 24: One should engage oneself in the practice of yoga with determination and faith and not be deviated from the path. One should abandon, without exception, all material desires born of mental speculation and thus control all the senses on all sides by the mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_036",
+            "Chapter": 6,
+            "Candidate_Law": "Spiritual concentration should be developed gradually through intelligence sustained by conviction.",
+            "Condition_C": "When a practitioner seeks to become established in trance",
+            "Relation_R": "Gradual progress supported by firm intelligence and conviction stabilizes meditation",
+            "Effect_E": "The practitioner gradually becomes established in trance",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_06_025"
+            ],
+            "Supporting_Text": "TEXT 25: Gradually, step by step, one should become situated in trance by means of intelligence sustained by full conviction, and thus the mind should be fixed on the Self alone and should think of nothing else.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_037",
+            "Chapter": 6,
+            "Candidate_Law": "The mind should be fixed on the Self alone without attending to other objects.",
+            "Condition_C": "When the practitioner becomes progressively established in trance through sustained conviction",
+            "Relation_R": "Focused attention on the Self prevents distraction by other objects",
+            "Effect_E": "The mind becomes fixed on the Self alone",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_06_025"
+            ],
+            "Supporting_Text": "TEXT 25: Gradually, step by step, one should become situated in trance by means of intelligence sustained by full conviction, and thus the mind should be fixed on the Self alone and should think of nothing else.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_038",
+            "Chapter": 6,
+            "Candidate_Law": "A wandering mind must repeatedly be withdrawn and brought under the control of the Self.",
+            "Condition_C": "When the mind wanders because of its flickering and unsteady nature",
+            "Relation_R": "Repeated redirection restores the mind to disciplined self-control",
+            "Effect_E": "The mind is brought back under the control of the Self",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_06_026"
+            ],
+            "Supporting_Text": "TEXT 26: From wherever the mind wanders due to its flickering and unsteady nature, one must certainly withdraw it and bring it back under the control of the Self.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_039",
+            "Chapter": 6,
+            "Candidate_Law": "A mind fixed on the Lord enables the yogī to attain the highest transcendental happiness.",
+            "Condition_C": "When a yogī fixes the mind on the Lord",
+            "Relation_R": "Concentration on the Lord establishes the practitioner in transcendental happiness",
+            "Effect_E": "The yogī attains the highest perfection of happiness",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_06_027"
+            ],
+            "Supporting_Text": "TEXT 27: The yogī whose mind is fixed on Me verily attains the highest perfection of transcendental happiness. He is beyond the mode of passion, he realizes his qualitative identity with the Supreme, and thus he is freed from all reactions to past deeds.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_040",
+            "Chapter": 6,
+            "Candidate_Law": "Realization of qualitative identity with the Supreme frees the yogī from the mode of passion and reactions to past deeds.",
+            "Condition_C": "When a yogī fixes the mind on the Lord and realizes qualitative identity with the Supreme",
+            "Relation_R": "This realization transcends the influence of passion and releases the person from reactions to past actions",
+            "Effect_E": "The yogī becomes free from the mode of passion and past karmic reactions",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_06_027"
+            ],
+            "Supporting_Text": "TEXT 27: The yogī whose mind is fixed on Me verily attains the highest perfection of transcendental happiness. He is beyond the mode of passion, he realizes his qualitative identity with the Supreme, and thus he is freed from all reactions to past deeds.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_041",
+            "Chapter": 6,
+            "Candidate_Law": "Constant self-controlled yoga practice purifies the practitioner of material contamination.",
+            "Condition_C": "When a yogī remains self-controlled and constantly engaged in yoga practice",
+            "Relation_R": "Sustained discipline removes material contamination",
+            "Effect_E": "The practitioner becomes free from material contamination",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_06_028"
+            ],
+            "Supporting_Text": "TEXT 28: Thus the self-controlled yogī, constantly engaged in yoga practice, becomes free from all material contamination and achieves the highest stage of perfect happiness in transcendental loving service to the Lord.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_042",
+            "Chapter": 6,
+            "Candidate_Law": "Transcendental loving service to the Lord is associated with the highest stage of perfect happiness.",
+            "Condition_C": "When a self-controlled yogī remains constantly engaged in yoga practice and becomes free from material contamination",
+            "Relation_R": "Spiritual purification culminates in transcendental loving service",
+            "Effect_E": "The practitioner achieves the highest stage of perfect happiness in loving service to the Lord",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_06_028"
+            ],
+            "Supporting_Text": "TEXT 28: Thus the self-controlled yogī, constantly engaged in yoga practice, becomes free from all material contamination and achieves the highest stage of perfect happiness in transcendental loving service to the Lord.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_043",
+            "Chapter": 6,
+            "Candidate_Law": "A true yogī perceives the Supreme Lord in all beings and all beings in the Supreme.",
+            "Condition_C": "When a person becomes a true yogī through self-realization",
+            "Relation_R": "The yogī recognizes the presence of the Supreme in all beings and the inclusion of all beings in the Supreme",
+            "Effect_E": "The person sees the Lord everywhere and recognizes the spiritual relation between the Lord and all beings",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_06_029"
+            ],
+            "Supporting_Text": "TEXT 29: A true yogī observes Me in all beings and also sees every being in Me. Indeed, the self-realized person sees Me, the same Supreme Lord, everywhere.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_044",
+            "Chapter": 6,
+            "Candidate_Law": "One who sees the Lord everywhere is never separated from the Lord.",
+            "Condition_C": "When a person sees the Lord everywhere and everything in the Lord",
+            "Relation_R": "This vision establishes an enduring relationship between the person and the Supreme",
+            "Effect_E": "The Lord is never lost to that person, nor is the person lost to the Lord",
+            "Relation_Nature": "Metaphysical",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_06_030"
+            ],
+            "Supporting_Text": "TEXT 30: For one who sees Me everywhere and sees everything in Me, I am never lost, nor is he ever lost to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_045",
+            "Chapter": 6,
+            "Candidate_Law": "Worshipful service to the Supersoul keeps the yogī established in the Lord under all circumstances.",
+            "Condition_C": "When a yogī engages in worshipful service of the Supersoul while recognizing the stated unity of the Lord and the Supersoul",
+            "Relation_R": "Devotional service maintains the yogī's continuous spiritual relationship with the Lord",
+            "Effect_E": "The yogī remains always in the Lord in all circumstances",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 31",
+            "Supporting_Verse_IDs": [
+                "BG_06_031"
+            ],
+            "Supporting_Text": "TEXT 31: Such a yogī, who engages in the worshipful service of the Supersoul, knowing that I and the Supersoul are one, remains always in Me in all circumstances.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_046",
+            "Chapter": 6,
+            "Candidate_Law": "A perfect yogī recognizes the equality of all beings by comparing their happiness and distress with his own.",
+            "Condition_C": "When a person evaluates the happiness and distress of other beings in comparison with personal experience",
+            "Relation_R": "Self-comparison enables recognition of the equal significance of the experiences of all beings",
+            "Effect_E": "The person sees the true equality of all beings",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_06_032"
+            ],
+            "Supporting_Text": "TEXT 32: He is a perfect yogī who, by comparison to his own self, sees the true equality of all beings, in both their happiness and their distress, O Arjuna!",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_047",
+            "Chapter": 6,
+            "Candidate_Law": "Practice and detachment together make it possible to control the restless mind.",
+            "Condition_C": "When a person attempts to restrain the restless mind",
+            "Relation_R": "Suitable practice and detachment provide the means for controlling it",
+            "Effect_E": "The mind can be brought under control",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_06_035"
+            ],
+            "Supporting_Text": "TEXT 35: Lord Śrī Kṛṣṇa said: O mighty-armed son of Kuntī, it is undoubtedly very difficult to curb the restless mind, but it is possible by suitable practice and by detachment.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_048",
+            "Chapter": 6,
+            "Candidate_Law": "Self-realization is difficult for a person whose mind is uncontrolled.",
+            "Condition_C": "When a person's mind remains unbridled",
+            "Relation_R": "Lack of mental control obstructs the process of self-realization",
+            "Effect_E": "Self-realization becomes difficult",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 36",
+            "Supporting_Verse_IDs": [
+                "BG_06_036"
+            ],
+            "Supporting_Text": "TEXT 36: For one whose mind is unbridled, self-realization is difficult work. But he whose mind is controlled and who strives by appropriate means is assured of success. That is My opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_049",
+            "Chapter": 6,
+            "Candidate_Law": "A person with a controlled mind who strives through appropriate means is assured of success in self-realization.",
+            "Condition_C": "When a person controls the mind and strives through appropriate means",
+            "Relation_R": "Mental discipline and suitable effort support successful spiritual practice",
+            "Effect_E": "The person is assured of success in self-realization",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 36",
+            "Supporting_Verse_IDs": [
+                "BG_06_036"
+            ],
+            "Supporting_Text": "TEXT 36: For one whose mind is unbridled, self-realization is difficult work. But he whose mind is controlled and who strives by appropriate means is assured of success. That is My opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_050",
+            "Chapter": 6,
+            "Candidate_Law": "A transcendentalist engaged in auspicious activities is not destroyed in either the material or spiritual world.",
+            "Condition_C": "When a transcendentalist undertakes auspicious activities",
+            "Relation_R": "Spiritual effort and good action are not rendered futile by interruption or failure",
+            "Effect_E": "The person does not meet with destruction in this world or the spiritual world",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_06_040"
+            ],
+            "Supporting_Text": "TEXT 40: The Supreme Personality of Godhead said: Son of Pṛthā, a transcendentalist engaged in auspicious activities does not meet with destruction either in this world or in the spiritual world; one who does good, My friend, is never overcome by evil.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_051",
+            "Chapter": 6,
+            "Candidate_Law": "A person who performs good actions is not ultimately overcome by evil.",
+            "Condition_C": "When a person engages in good and auspicious activity",
+            "Relation_R": "Good action is not ultimately defeated by evil",
+            "Effect_E": "The person is not overcome by evil",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_06_040"
+            ],
+            "Supporting_Text": "TEXT 40: The Supreme Personality of Godhead said: Son of Pṛthā, a transcendentalist engaged in auspicious activities does not meet with destruction either in this world or in the spiritual world; one who does good, My friend, is never overcome by evil.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_052",
+            "Chapter": 6,
+            "Candidate_Law": "An unsuccessful yogī may attain a birth in a family of righteous people or material prosperity after enjoying the results of pious activity.",
+            "Condition_C": "When a yogī remains unsuccessful in the practice of yoga after sustained effort",
+            "Relation_R": "The results of prior pious activity provide an opportunity for further favourable circumstances",
+            "Effect_E": "The yogī may be born into a righteous or wealthy aristocratic family after enjoying the planets of the pious",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 41",
+            "Supporting_Verse_IDs": [
+                "BG_06_041"
+            ],
+            "Supporting_Text": "TEXT 41: The unsuccessful yogī, after many, many years of enjoyment on the planets of the pious living entities, is born into a family of righteous people, or into a family of rich aristocracy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_053",
+            "Chapter": 6,
+            "Candidate_Law": "An unsuccessful yogī may receive birth in a family of spiritually advanced transcendentalists.",
+            "Condition_C": "When a yogī remains unsuccessful after long practice of yoga",
+            "Relation_R": "A spiritually advanced family provides a favourable setting for renewed spiritual development",
+            "Effect_E": "The yogī may be born into a family of transcendentalists possessing great wisdom",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_06_042"
+            ],
+            "Supporting_Text": "TEXT 42: Or [if unsuccessful after long practice of yoga] he takes his birth in a family of transcendentalists who are surely great in wisdom. Certainly, such a birth is rare in this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_054",
+            "Chapter": 6,
+            "Candidate_Law": "Birth in a family of spiritually advanced transcendentalists is rare in the world.",
+            "Condition_C": "When the possibility of rebirth into a family of great transcendental wisdom is considered",
+            "Relation_R": "Such a birth is an uncommon circumstance",
+            "Effect_E": "The birth is described as rare in the world",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_06_042"
+            ],
+            "Supporting_Text": "TEXT 42: Or [if unsuccessful after long practice of yoga] he takes his birth in a family of transcendentalists who are surely great in wisdom. Certainly, such a birth is rare in this world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_055",
+            "Chapter": 6,
+            "Candidate_Law": "A person born with prior divine consciousness revives the spiritual awareness acquired in a previous life.",
+            "Condition_C": "When a person takes a new birth after having developed divine consciousness in a previous life",
+            "Relation_R": "Prior spiritual consciousness is revived in the new existence",
+            "Effect_E": "The person regains the divine consciousness of the previous life",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 43",
+            "Supporting_Verse_IDs": [
+                "BG_06_043"
+            ],
+            "Supporting_Text": "TEXT 43: On taking such a birth, he revives the divine consciousness of his previous life, and he again tries to make further progress in order to achieve complete success, O son of Kuru.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_056",
+            "Chapter": 6,
+            "Candidate_Law": "Revived divine consciousness motivates renewed effort toward complete spiritual success.",
+            "Condition_C": "When a person regains the divine consciousness of a previous life",
+            "Relation_R": "The recovered spiritual orientation encourages further progress",
+            "Effect_E": "The person again strives to achieve complete success",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 43",
+            "Supporting_Verse_IDs": [
+                "BG_06_043"
+            ],
+            "Supporting_Text": "TEXT 43: On taking such a birth, he revives the divine consciousness of his previous life, and he again tries to make further progress in order to achieve complete success, O son of Kuru.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_057",
+            "Chapter": 6,
+            "Candidate_Law": "Prior divine consciousness can create a spontaneous attraction toward yogic principles.",
+            "Condition_C": "When a person possesses divine consciousness developed in a previous life",
+            "Relation_R": "The influence of prior spiritual cultivation produces attraction toward yoga even without deliberate seeking",
+            "Effect_E": "The person becomes naturally attracted to yogic principles",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 44",
+            "Supporting_Verse_IDs": [
+                "BG_06_044"
+            ],
+            "Supporting_Text": "TEXT 44: By virtue of the divine consciousness of his previous life, he automatically becomes attracted to the yogic principles – even without seeking them. Such an inquisitive transcendentalist stands always above the ritualistic principles of the scriptures.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_058",
+            "Chapter": 6,
+            "Candidate_Law": "An inquisitive transcendentalist attracted to yoga through prior spiritual consciousness stands beyond ritualistic scriptural principles.",
+            "Condition_C": "When an inquisitive transcendentalist is drawn toward yoga by prior divine consciousness",
+            "Relation_R": "This spiritual inclination places the person beyond dependence on ritualistic principles",
+            "Effect_E": "The person stands above the ritualistic principles of the scriptures",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 44",
+            "Supporting_Verse_IDs": [
+                "BG_06_044"
+            ],
+            "Supporting_Text": "TEXT 44: By virtue of the divine consciousness of his previous life, he automatically becomes attracted to the yogic principles – even without seeking them. Such an inquisitive transcendentalist stands always above the ritualistic principles of the scriptures.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_059",
+            "Chapter": 6,
+            "Candidate_Law": "Sincere and sustained effort across multiple births leads the yogī toward ultimate perfection.",
+            "Condition_C": "When a yogī sincerely strives for further progress and continues the practice across many births",
+            "Relation_R": "Repeated effort gradually removes contamination and advances spiritual realization",
+            "Effect_E": "The yogī ultimately attains perfection and reaches the supreme goal",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 45",
+            "Supporting_Verse_IDs": [
+                "BG_06_045"
+            ],
+            "Supporting_Text": "TEXT 45: And when the yogī engages himself with sincere endeavor in making further progress, being washed of all contaminations, then ultimately, achieving perfection after many, many births of practice, he attains the supreme goal.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_060",
+            "Chapter": 6,
+            "Candidate_Law": "A yogī is superior to the ascetic, the empiricist, and the fruitive worker.",
+            "Condition_C": "When the yogī is compared with the ascetic, empiricist, and fruitive worker",
+            "Relation_R": "The integrated discipline of yoga is accorded a higher spiritual standing",
+            "Effect_E": "The yogī is considered greater than these other practitioners",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 46",
+            "Supporting_Verse_IDs": [
+                "BG_06_046"
+            ],
+            "Supporting_Text": "TEXT 46: A yogī is greater than the ascetic, greater than the empiricist and greater than the fruitive worker. Therefore, O Arjuna, in all circumstances, be a yogī.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH06_061",
+            "Chapter": 6,
+            "Candidate_Law": "The yogī who has great faith, abides in the Lord, thinks of Him, and serves Him lovingly is the highest among yogīs.",
+            "Condition_C": "When a yogī possesses great faith, continually abides in the Lord, remembers Him inwardly, and renders transcendental loving service",
+            "Relation_R": "Complete devotional orientation establishes the closest union with the Lord",
+            "Effect_E": "The person is considered the highest and most intimately united among all yogīs",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 47",
+            "Supporting_Verse_IDs": [
+                "BG_06_047"
+            ],
+            "Supporting_Text": "TEXT 47: And of all yogīs, the one with great faith who always abides in Me, thinks of Me within himself and renders transcendental loving service to Me – he is the most intimately united with Me in yoga and is the highest of all. That is My opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH06_12"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH06_01",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Renunciation through Non-Attached Action and Yoga",
+            "Description": "Renunciation is not mere inactivity but the performance of obligatory work without attachment to its fruits. Renunciation and yoga share the purpose of linking the self with the Supreme, while renunciation of sense gratification is necessary for yoga. Work is the means for beginners, whereas cessation of material activities becomes appropriate for those already advanced.",
+            "Constituent_FGLs": [
+                "FGL_CH06_001",
+                "FGL_CH06_002",
+                "FGL_CH06_003",
+                "FGL_CH06_004",
+                "FGL_CH06_005",
+                "FGL_CH06_006"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_06_001",
+                "BG_06_002",
+                "BG_06_003",
+                "BG_06_004"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: One who is unattached to the fruits of his work and who works as he is obligated is in the renounced order of life, and he is the true mystic, not he who lights no fire and performs no duty.\nTEXT 2: What is called renunciation you should know to be the same as yoga, or linking oneself with the Supreme, O son of Pāṇḍu, for one can never become a yogī unless he renounces the desire for sense gratification.\nTEXT 3: For one who is a neophyte in the eightfold yoga system, work is said to be the means; and for one who is already elevated in yoga, cessation of all material activities is said to be the means.\nTEXT 4: A person is said to be elevated in yoga when, having renounced all material desires, he neither acts for sense gratification nor engages in fruitive activities."
+        },
+        {
+            "CPL_ID": "CPL_CH06_02",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of the Mind as the Instrument of Self-Elevation",
+            "Description": "The mind can function as either a friend or an enemy depending on whether it is controlled. Conquering the mind makes it supportive of spiritual progress, brings tranquillity and realization of the Supersoul, and enables equanimity toward material dualities.",
+            "Constituent_FGLs": [
+                "FGL_CH06_007",
+                "FGL_CH06_008",
+                "FGL_CH06_009",
+                "FGL_CH06_010",
+                "FGL_CH06_011",
+                "FGL_CH06_012"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_06_005",
+                "BG_06_006",
+                "BG_06_007"
+            ],
+            "Supporting_Text": "TEXT 5: One must deliver himself with the help of his mind, and not degrade himself. The mind is the friend of the conditioned soul, and his enemy as well.\nTEXT 6: For him who has conquered the mind, the mind is the best of friends; but for one who has failed to do so, his mind will remain the greatest enemy.\nTEXT 7: For one who has conquered the mind, the Supersoul is already reached, for he has attained tranquillity. To such a man happiness and distress, heat and cold, honor and dishonor are all the same."
+        },
+        {
+            "CPL_ID": "CPL_CH06_03",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Self-Realization and Equal Vision",
+            "Description": "Acquired knowledge and realization establish the yogī in transcendence and self-control. This realization reduces attachment to material distinctions and enables equal regard toward objects, persons, relationships, and differing moral dispositions.",
+            "Constituent_FGLs": [
+                "FGL_CH06_013",
+                "FGL_CH06_014",
+                "FGL_CH06_015"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_06_008",
+                "BG_06_009"
+            ],
+            "Supporting_Text": "TEXT 8: A person is said to be established in self-realization and is called a yogī [or mystic] when he is fully satisfied by virtue of acquired knowledge and realization. Such a person is situated in transcendence and is self-controlled. He sees everything – whether it be pebbles, stones or gold – as the same.\nTEXT 9: A person is considered still further advanced when he regards honest well-wishers, affectionate benefactors, the neutral, mediators, the envious, friends and enemies, the pious and the sinners all with an equal mind."
+        },
+        {
+            "CPL_ID": "CPL_CH06_04",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Disciplined Preparation for Meditation",
+            "Description": "Transcendental practice requires continuous orientation toward the Supreme, seclusion, freedom from desires and possessiveness, a suitable meditation setting, control of the mind and senses, proper posture, and freedom from agitation and fear. These disciplines support focused meditation on the Lord. Sustained regulation of the body, mind, and activities leads to the abode of Krishna.",
+            "Constituent_FGLs": [
+                "FGL_CH06_016",
+                "FGL_CH06_017",
+                "FGL_CH06_018",
+                "FGL_CH06_019",
+                "FGL_CH06_020",
+                "FGL_CH06_021",
+                "FGL_CH06_022",
+                "FGL_CH06_023"
+            ],
+            "Constituent_Count": 8,
+            "Supporting_Verse_IDs": [
+                "BG_06_010",
+                "BG_06_011",
+                "BG_06_012",
+                "BG_06_013",
+                "BG_06_014",
+                "BG_06_015"
+            ],
+            "Supporting_Text": "TEXT 10: A transcendentalist should always engage his body, mind and self in relationship with the Supreme; he should live alone in a secluded place and should always carefully control his mind. He should be free from desires and feelings of possessiveness.\nTEXTS 11-12: To practice yoga, one should go to a secluded place and should lay kuśa grass on the ground and then cover it with a deerskin and a soft cloth. The seat should be neither too high nor too low and should be situated in a sacred place. The yogī should then sit on it very firmly and practice yoga to purify the heart by controlling his mind, senses and activities and fixing the mind on one point.\nTEXTS 13-14: One should hold one’s body, neck and head erect in a straight line and stare steadily at the tip of the nose. Thus, with an unagitated, subdued mind, devoid of fear, completely free from sex life, one should meditate upon Me within the heart and make Me the ultimate goal of life.\nTEXT 15: Thus practicing constant control of the body, mind and activities, the mystic transcendentalist, his mind regulated, attains to the kingdom of God [or the abode of Kṛṣṇa] by cessation of material existence."
+        },
+        {
+            "CPL_ID": "CPL_CH06_05",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Regulated Living and Mental Stability in Yoga",
+            "Description": "Successful yoga requires balanced habits of eating, sleeping, recreation, and work. Extreme habits obstruct yoga, whereas regulated conduct, disciplined mental activity, freedom from material desires, and control of the mind support stable meditation.",
+            "Constituent_FGLs": [
+                "FGL_CH06_024",
+                "FGL_CH06_025",
+                "FGL_CH06_026",
+                "FGL_CH06_027"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_06_016",
+                "BG_06_017",
+                "BG_06_018",
+                "BG_06_019"
+            ],
+            "Supporting_Text": "TEXT 16: There is no possibility of one’s becoming a yogī, O Arjuna, if one eats too much or eats too little, sleeps too much or does not sleep enough.\nTEXT 17: He who is regulated in his habits of eating, sleeping, recreation and work can mitigate all material pains by practicing the yoga system.\nTEXT 18: When the yogī, by practice of yoga, disciplines his mental activities and becomes situated in transcendence – devoid of all material desires – he is said to be well established in yoga.\nTEXT 19: As a lamp in a windless place does not waver, so the transcendentalist, whose mind is controlled, remains always steady in his meditation on the transcendent Self."
+        },
+        {
+            "CPL_ID": "CPL_CH06_06",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Samādhi and Transcendental Freedom from Misery",
+            "Description": "The perfection of yoga consists in restraining material mental activities and perceiving the Self through a pure mind. This realization produces boundless transcendental happiness, stability in truth even during severe difficulty, and freedom from miseries arising from material contact.",
+            "Constituent_FGLs": [
+                "FGL_CH06_028",
+                "FGL_CH06_029",
+                "FGL_CH06_030",
+                "FGL_CH06_031",
+                "FGL_CH06_032"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_06_020",
+                "BG_06_021",
+                "BG_06_022",
+                "BG_06_023"
+            ],
+            "Supporting_Text": "TEXTS 20-23: In the stage of perfection called trance, or samādhi, one’s mind is completely restrained from material mental activities by practice of yoga. This perfection is characterized by one’s ability to see the Self by the pure mind and to relish and rejoice in the Self. In that joyous state, one is situated in boundless transcendental happiness, realized through transcendental senses. Established thus, one never departs from the truth, and upon gaining this he thinks there is no greater gain. Being situated in such a position, one is never shaken, even in the midst of greatest difficulty. This indeed is actual freedom from all miseries arising from material contact."
+        },
+        {
+            "CPL_ID": "CPL_CH06_07",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Determined and Gradual Control of the Mind",
+            "Description": "Yoga requires determination, faith, abandonment of material desires, gradual concentration through intelligence and conviction, and repeated redirection of the wandering mind toward the Self.",
+            "Constituent_FGLs": [
+                "FGL_CH06_033",
+                "FGL_CH06_034",
+                "FGL_CH06_035",
+                "FGL_CH06_036",
+                "FGL_CH06_037",
+                "FGL_CH06_038"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_06_024",
+                "BG_06_025",
+                "BG_06_026"
+            ],
+            "Supporting_Text": "TEXT 24: One should engage oneself in the practice of yoga with determination and faith and not be deviated from the path. One should abandon, without exception, all material desires born of mental speculation and thus control all the senses on all sides by the mind.\nTEXT 25: Gradually, step by step, one should become situated in trance by means of intelligence sustained by full conviction, and thus the mind should be fixed on the Self alone and should think of nothing else.\nTEXT 26: From wherever the mind wanders due to its flickering and unsteady nature, one must certainly withdraw it and bring it back under the control of the Self."
+        },
+        {
+            "CPL_ID": "CPL_CH06_08",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Divine Concentration and Transcendental Liberation",
+            "Description": "Fixing the mind on the Lord leads to the highest transcendental happiness. Realization of qualitative identity with the Supreme frees the yogī from passion and past karmic reactions, while sustained self-controlled practice removes material contamination and culminates in loving service to the Lord.",
+            "Constituent_FGLs": [
+                "FGL_CH06_039",
+                "FGL_CH06_040",
+                "FGL_CH06_041",
+                "FGL_CH06_042"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_06_027",
+                "BG_06_028"
+            ],
+            "Supporting_Text": "TEXT 27: The yogī whose mind is fixed on Me verily attains the highest perfection of transcendental happiness. He is beyond the mode of passion, he realizes his qualitative identity with the Supreme, and thus he is freed from all reactions to past deeds.\nTEXT 28: Thus the self-controlled yogī, constantly engaged in yoga practice, becomes free from all material contamination and achieves the highest stage of perfect happiness in transcendental loving service to the Lord."
+        },
+        {
+            "CPL_ID": "CPL_CH06_09",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Universal Vision and Equality of Living Beings",
+            "Description": "A spiritually realized yogī perceives the Supreme in all beings and all beings in the Supreme. This vision establishes an enduring relationship with the Lord and enables the yogī to recognize the equality of all beings by comparing their happiness and distress with personal experience.",
+            "Constituent_FGLs": [
+                "FGL_CH06_043",
+                "FGL_CH06_044",
+                "FGL_CH06_045",
+                "FGL_CH06_046"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_06_029",
+                "BG_06_030",
+                "BG_06_031",
+                "BG_06_032"
+            ],
+            "Supporting_Text": "TEXT 29: A true yogī observes Me in all beings and also sees every being in Me. Indeed, the self-realized person sees Me, the same Supreme Lord, everywhere.\nTEXT 30: For one who sees Me everywhere and sees everything in Me, I am never lost, nor is he ever lost to Me.\nTEXT 31: Such a yogī, who engages in the worshipful service of the Supersoul, knowing that I and the Supersoul are one, remains always in Me in all circumstances.\nTEXT 32: He is a perfect yogī who, by comparison to his own self, sees the true equality of all beings, in both their happiness and their distress, O Arjuna!"
+        },
+        {
+            "CPL_ID": "CPL_CH06_10",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of Mental Control through Practice and Detachment",
+            "Description": "The restless mind can be controlled through suitable practice and detachment. Self-realization is difficult when the mind remains uncontrolled, whereas mental control and appropriate effort support success in self-realization.",
+            "Constituent_FGLs": [
+                "FGL_CH06_047",
+                "FGL_CH06_048",
+                "FGL_CH06_049"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_06_035",
+                "BG_06_036"
+            ],
+            "Supporting_Text": "TEXT 35: Lord Śrī Kṛṣṇa said: O mighty-armed son of Kuntī, it is undoubtedly very difficult to curb the restless mind, but it is possible by suitable practice and by detachment.\nTEXT 36: For one whose mind is unbridled, self-realization is difficult work. But he whose mind is controlled and who strives by appropriate means is assured of success. That is My opinion."
+        },
+        {
+            "CPL_ID": "CPL_CH06_11",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of the Continuity and Non-Loss of Spiritual Endeavour",
+            "Description": "Transcendental effort is not rendered futile by an unsuccessful attempt. A yogī may receive favourable circumstances through subsequent birth, revive prior divine consciousness, regain attraction toward yoga, and continue spiritual progress across multiple births until attaining perfection.",
+            "Constituent_FGLs": [
+                "FGL_CH06_050",
+                "FGL_CH06_051",
+                "FGL_CH06_052",
+                "FGL_CH06_053",
+                "FGL_CH06_054",
+                "FGL_CH06_055",
+                "FGL_CH06_056",
+                "FGL_CH06_057",
+                "FGL_CH06_058",
+                "FGL_CH06_059"
+            ],
+            "Constituent_Count": 10,
+            "Supporting_Verse_IDs": [
+                "BG_06_040",
+                "BG_06_041",
+                "BG_06_042",
+                "BG_06_043",
+                "BG_06_044",
+                "BG_06_045"
+            ],
+            "Supporting_Text": "TEXT 40: The Supreme Personality of Godhead said: Son of Pṛthā, a transcendentalist engaged in auspicious activities does not meet with destruction either in this world or in the spiritual world; one who does good, My friend, is never overcome by evil.\nTEXT 41: The unsuccessful yogī, after many, many years of enjoyment on the planets of the pious living entities, is born into a family of righteous people, or into a family of rich aristocracy.\nTEXT 42: Or [if unsuccessful after long practice of yoga] he takes his birth in a family of transcendentalists who are surely great in wisdom. Certainly, such a birth is rare in this world.\nTEXT 43: On taking such a birth, he revives the divine consciousness of his previous life, and he again tries to make further progress in order to achieve complete success, O son of Kuru.\nTEXT 44: By virtue of the divine consciousness of his previous life, he automatically becomes attracted to the yogic principles – even without seeking them. Such an inquisitive transcendentalist stands always above the ritualistic principles of the scriptures.\nTEXT 45: And when the yogī engages himself with sincere endeavor in making further progress, being washed of all contaminations, then ultimately, achieving perfection after many, many births of practice, he attains the supreme goal."
+        },
+        {
+            "CPL_ID": "CPL_CH06_12",
+            "Chapter": 6,
+            "Canonical_Philosophical_Law": "Law of the Supremacy of Devotional Yoga",
+            "Description": "A yogī is considered superior to the ascetic, empiricist, and fruitive worker. Among yogīs, the highest is the person who possesses great faith, abides in the Lord, remembers Him, and renders transcendental loving service.",
+            "Constituent_FGLs": [
+                "FGL_CH06_060",
+                "FGL_CH06_061"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_06_046",
+                "BG_06_047"
+            ],
+            "Supporting_Text": "TEXT 46: A yogī is greater than the ascetic, greater than the empiricist and greater than the fruitive worker. Therefore, O Arjuna, in all circumstances, be a yogī.\nTEXT 47: And of all yogīs, the one with great faith who always abides in Me, thinks of Me within himself and renders transcendental loving service to Me – he is the most intimately united with Me in yoga and is the highest of all. That is My opinion."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH06_001",
+            "CPL_ID": "CPL_CH06_01"
+        },
+        {
+            "FGL_ID": "FGL_CH06_002",
+            "CPL_ID": "CPL_CH06_01"
+        },
+        {
+            "FGL_ID": "FGL_CH06_003",
+            "CPL_ID": "CPL_CH06_01"
+        },
+        {
+            "FGL_ID": "FGL_CH06_004",
+            "CPL_ID": "CPL_CH06_01"
+        },
+        {
+            "FGL_ID": "FGL_CH06_005",
+            "CPL_ID": "CPL_CH06_01"
+        },
+        {
+            "FGL_ID": "FGL_CH06_006",
+            "CPL_ID": "CPL_CH06_01"
+        },
+        {
+            "FGL_ID": "FGL_CH06_007",
+            "CPL_ID": "CPL_CH06_02"
+        },
+        {
+            "FGL_ID": "FGL_CH06_008",
+            "CPL_ID": "CPL_CH06_02"
+        },
+        {
+            "FGL_ID": "FGL_CH06_009",
+            "CPL_ID": "CPL_CH06_02"
+        },
+        {
+            "FGL_ID": "FGL_CH06_010",
+            "CPL_ID": "CPL_CH06_02"
+        },
+        {
+            "FGL_ID": "FGL_CH06_011",
+            "CPL_ID": "CPL_CH06_02"
+        },
+        {
+            "FGL_ID": "FGL_CH06_012",
+            "CPL_ID": "CPL_CH06_02"
+        },
+        {
+            "FGL_ID": "FGL_CH06_013",
+            "CPL_ID": "CPL_CH06_03"
+        },
+        {
+            "FGL_ID": "FGL_CH06_014",
+            "CPL_ID": "CPL_CH06_03"
+        },
+        {
+            "FGL_ID": "FGL_CH06_015",
+            "CPL_ID": "CPL_CH06_03"
+        },
+        {
+            "FGL_ID": "FGL_CH06_016",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_017",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_018",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_019",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_020",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_021",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_022",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_023",
+            "CPL_ID": "CPL_CH06_04"
+        },
+        {
+            "FGL_ID": "FGL_CH06_024",
+            "CPL_ID": "CPL_CH06_05"
+        },
+        {
+            "FGL_ID": "FGL_CH06_025",
+            "CPL_ID": "CPL_CH06_05"
+        },
+        {
+            "FGL_ID": "FGL_CH06_026",
+            "CPL_ID": "CPL_CH06_05"
+        },
+        {
+            "FGL_ID": "FGL_CH06_027",
+            "CPL_ID": "CPL_CH06_05"
+        },
+        {
+            "FGL_ID": "FGL_CH06_028",
+            "CPL_ID": "CPL_CH06_06"
+        },
+        {
+            "FGL_ID": "FGL_CH06_029",
+            "CPL_ID": "CPL_CH06_06"
+        },
+        {
+            "FGL_ID": "FGL_CH06_030",
+            "CPL_ID": "CPL_CH06_06"
+        },
+        {
+            "FGL_ID": "FGL_CH06_031",
+            "CPL_ID": "CPL_CH06_06"
+        },
+        {
+            "FGL_ID": "FGL_CH06_032",
+            "CPL_ID": "CPL_CH06_06"
+        },
+        {
+            "FGL_ID": "FGL_CH06_033",
+            "CPL_ID": "CPL_CH06_07"
+        },
+        {
+            "FGL_ID": "FGL_CH06_034",
+            "CPL_ID": "CPL_CH06_07"
+        },
+        {
+            "FGL_ID": "FGL_CH06_035",
+            "CPL_ID": "CPL_CH06_07"
+        },
+        {
+            "FGL_ID": "FGL_CH06_036",
+            "CPL_ID": "CPL_CH06_07"
+        },
+        {
+            "FGL_ID": "FGL_CH06_037",
+            "CPL_ID": "CPL_CH06_07"
+        },
+        {
+            "FGL_ID": "FGL_CH06_038",
+            "CPL_ID": "CPL_CH06_07"
+        },
+        {
+            "FGL_ID": "FGL_CH06_039",
+            "CPL_ID": "CPL_CH06_08"
+        },
+        {
+            "FGL_ID": "FGL_CH06_040",
+            "CPL_ID": "CPL_CH06_08"
+        },
+        {
+            "FGL_ID": "FGL_CH06_041",
+            "CPL_ID": "CPL_CH06_08"
+        },
+        {
+            "FGL_ID": "FGL_CH06_042",
+            "CPL_ID": "CPL_CH06_08"
+        },
+        {
+            "FGL_ID": "FGL_CH06_043",
+            "CPL_ID": "CPL_CH06_09"
+        },
+        {
+            "FGL_ID": "FGL_CH06_044",
+            "CPL_ID": "CPL_CH06_09"
+        },
+        {
+            "FGL_ID": "FGL_CH06_045",
+            "CPL_ID": "CPL_CH06_09"
+        },
+        {
+            "FGL_ID": "FGL_CH06_046",
+            "CPL_ID": "CPL_CH06_09"
+        },
+        {
+            "FGL_ID": "FGL_CH06_047",
+            "CPL_ID": "CPL_CH06_10"
+        },
+        {
+            "FGL_ID": "FGL_CH06_048",
+            "CPL_ID": "CPL_CH06_10"
+        },
+        {
+            "FGL_ID": "FGL_CH06_049",
+            "CPL_ID": "CPL_CH06_10"
+        },
+        {
+            "FGL_ID": "FGL_CH06_050",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_051",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_052",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_053",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_054",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_055",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_056",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_057",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_058",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_059",
+            "CPL_ID": "CPL_CH06_11"
+        },
+        {
+            "FGL_ID": "FGL_CH06_060",
+            "CPL_ID": "CPL_CH06_12"
+        },
+        {
+            "FGL_ID": "FGL_CH06_061",
+            "CPL_ID": "CPL_CH06_12"
+        }
+    ]
+}

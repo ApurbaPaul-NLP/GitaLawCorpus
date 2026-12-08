@@ -1,0 +1,1188 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 15,
+    "Statistics": {
+        "Total_FGLs": 43,
+        "Total_CPLs": 9,
+        "Total_Mappings": 43,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 0,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 47,
+        "CPL_Verse_Associations": 21,
+        "Distinct_Supporting_Verses": 20
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH15_001",
+            "Chapter": 15,
+            "Candidate_Law": "The material world is represented as an imperishable, inverted banyan tree with roots above and branches below.",
+            "Condition_C": "When material existence is understood through the metaphor of the cosmic banyan tree.",
+            "Relation_R": "The structure of material existence is symbolically represented as an imperishable tree whose roots are above and branches extend below.",
+            "Effect_E": "The interconnected structure of material existence becomes conceptually identifiable.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_15_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: It is said that there is an imperishable banyan tree that has its roots upward and its branches down and whose leaves are the Vedic hymns. One who knows this tree is the knower of the Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_002",
+            "Chapter": 15,
+            "Candidate_Law": "The Vedic hymns constitute the leaves of the cosmic tree, and knowledge of this tree signifies knowledge of the Vedas.",
+            "Condition_C": "When the symbolic structure of the cosmic tree and its leaves is understood.",
+            "Relation_R": "The Vedic hymns are represented as the leaves of the tree, while knowledge of the tree is associated with being a knower of the Vedas.",
+            "Effect_E": "Understanding the cosmic tree becomes a mark of Vedic knowledge.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 1",
+            "Supporting_Verse_IDs": [
+                "BG_15_001"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: It is said that there is an imperishable banyan tree that has its roots upward and its branches down and whose leaves are the Vedic hymns. One who knows this tree is the knower of the Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_003",
+            "Chapter": 15,
+            "Candidate_Law": "The branches of material existence extend upward and downward under the nourishment of the three modes of material nature.",
+            "Condition_C": "When material existence is conditioned by the three modes of material nature.",
+            "Relation_R": "The three modes nourish the upward- and downward-extending branches of the cosmic tree.",
+            "Effect_E": "Material existence develops through the influence of the three modes.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_15_002"
+            ],
+            "Supporting_Text": "TEXT 2: The branches of this tree extend downward and upward, nourished by the three modes of material nature. The twigs are the objects of the senses. This tree also has roots going down, and these are bound to the fruitive actions of human society.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_004",
+            "Chapter": 15,
+            "Candidate_Law": "The objects of the senses function as the twigs of the cosmic tree of material existence.",
+            "Condition_C": "When the sensory structure of material existence is considered through the cosmic-tree metaphor.",
+            "Relation_R": "Sense objects are symbolically identified as the twigs of the tree.",
+            "Effect_E": "The role of sense objects in the structure of material involvement becomes explicit.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_15_002"
+            ],
+            "Supporting_Text": "TEXT 2: The branches of this tree extend downward and upward, nourished by the three modes of material nature. The twigs are the objects of the senses. This tree also has roots going down, and these are bound to the fruitive actions of human society.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_005",
+            "Chapter": 15,
+            "Candidate_Law": "The downward roots of the material tree bind embodied beings through fruitive actions.",
+            "Condition_C": "When embodied beings become involved in fruitive action within material society.",
+            "Relation_R": "The lower roots of the cosmic tree are connected with fruitive actions that perpetuate material bondage.",
+            "Effect_E": "Beings remain connected to the material cycle through action and its consequences.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_15_002"
+            ],
+            "Supporting_Text": "TEXT 2: The branches of this tree extend downward and upward, nourished by the three modes of material nature. The twigs are the objects of the senses. This tree also has roots going down, and these are bound to the fruitive actions of human society.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_006",
+            "Chapter": 15,
+            "Candidate_Law": "The actual form and ultimate foundation of the material tree cannot be fully perceived through ordinary worldly understanding.",
+            "Condition_C": "When an individual attempts to determine the complete origin, extent, or foundation of material existence through ordinary perception.",
+            "Relation_R": "The material tree has no readily discernible beginning, end, or foundation within the ordinary worldly field of perception.",
+            "Effect_E": "Its complete structure remains beyond ordinary worldly comprehension.",
+            "Relation_Nature": "Epistemic",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 3-4",
+            "Supporting_Verse_IDs": [
+                "BG_15_003",
+                "BG_15_004"
+            ],
+            "Supporting_Text": "TEXTS 3-4: The real form of this tree cannot be perceived in this world. No one can understand where it ends, where it begins, or where its foundation is. But with determination one must cut down this strongly rooted tree with the weapon of detachment. Thereafter, one must seek that place from which, having gone, one never returns, and there surrender to that Supreme Personality of Godhead from whom everything began and from whom everything has extended since time immemorial.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_007",
+            "Chapter": 15,
+            "Candidate_Law": "Detachment is the means by which the strongly rooted tree of material existence can be cut down.",
+            "Condition_C": "When an individual seeks liberation from the deeply rooted structure of material bondage.",
+            "Relation_R": "Determined detachment functions as the weapon for severing attachment to material existence.",
+            "Effect_E": "The hold of material bondage can be overcome.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 3-4",
+            "Supporting_Verse_IDs": [
+                "BG_15_003",
+                "BG_15_004"
+            ],
+            "Supporting_Text": "TEXTS 3-4: The real form of this tree cannot be perceived in this world. No one can understand where it ends, where it begins, or where its foundation is. But with determination one must cut down this strongly rooted tree with the weapon of detachment. Thereafter, one must seek that place from which, having gone, one never returns, and there surrender to that Supreme Personality of Godhead from whom everything began and from whom everything has extended since time immemorial.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_008",
+            "Chapter": 15,
+            "Candidate_Law": "One who seeks liberation must pursue the supreme destination from which there is no return to material existence.",
+            "Condition_C": "When an individual has resolved to transcend material bondage.",
+            "Relation_R": "The seeker is directed toward the eternal destination beyond the cycle of return to material existence.",
+            "Effect_E": "The pursuit of liberation becomes oriented toward the nonreturning supreme abode.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 3-4",
+            "Supporting_Verse_IDs": [
+                "BG_15_003",
+                "BG_15_004"
+            ],
+            "Supporting_Text": "TEXTS 3-4: The real form of this tree cannot be perceived in this world. No one can understand where it ends, where it begins, or where its foundation is. But with determination one must cut down this strongly rooted tree with the weapon of detachment. Thereafter, one must seek that place from which, having gone, one never returns, and there surrender to that Supreme Personality of Godhead from whom everything began and from whom everything has extended since time immemorial.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_009",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Person is the primordial source from whom all existence originates and expands.",
+            "Condition_C": "When the origin and continuation of all existence are considered.",
+            "Relation_R": "The Supreme Person is identified as the source from whom everything originates and has extended since time immemorial.",
+            "Effect_E": "The Supreme Person is established as the ultimate origin of existence.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 3-4",
+            "Supporting_Verse_IDs": [
+                "BG_15_003",
+                "BG_15_004"
+            ],
+            "Supporting_Text": "TEXTS 3-4: The real form of this tree cannot be perceived in this world. No one can understand where it ends, where it begins, or where its foundation is. But with determination one must cut down this strongly rooted tree with the weapon of detachment. Thereafter, one must seek that place from which, having gone, one never returns, and there surrender to that Supreme Personality of Godhead from whom everything began and from whom everything has extended since time immemorial.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_010",
+            "Chapter": 15,
+            "Candidate_Law": "Freedom from false prestige, illusion, false association, material lust, and the dualities of happiness and distress, together with understanding the eternal and surrender to the Supreme Person, leads to attainment of the eternal kingdom.",
+            "Condition_C": "When a person relinquishes material delusion and attachment, understands the eternal, becomes free from dualities, and surrenders to the Supreme Person.",
+            "Relation_R": "These spiritual and ethical qualifications constitute the conditions for attaining the eternal kingdom.",
+            "Effect_E": "The qualified seeker attains the eternal kingdom.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_15_005"
+            ],
+            "Supporting_Text": "TEXT 5: Those who are free from false prestige, illusion and false association, who understand the eternal, who are done with material lust, who are freed from the dualities of happiness and distress, and who, unbewildered, know how to surrender unto the Supreme Person attain to that eternal kingdom.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_011",
+            "Chapter": 15,
+            "Candidate_Law": "The supreme abode of the Lord is self-luminous and is not dependent on the sun, moon, fire, or electricity for illumination.",
+            "Condition_C": "When the nature of the supreme abode is considered in contrast with the material world.",
+            "Relation_R": "The supreme abode is described as independent of the material sources of illumination.",
+            "Effect_E": "Its transcendental nature is distinguished from material environments.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_15_006"
+            ],
+            "Supporting_Text": "TEXT 6: That supreme abode of Mine is not illumined by the sun or moon, nor by fire or electricity. Those who reach it never return to this material world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_012",
+            "Chapter": 15,
+            "Candidate_Law": "Those who attain the supreme abode do not return to the material world.",
+            "Condition_C": "When a living entity reaches the supreme abode of the Lord.",
+            "Relation_R": "Attainment of the supreme abode terminates return to material existence.",
+            "Effect_E": "The liberated entity remains beyond the cycle of material return.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_15_006"
+            ],
+            "Supporting_Text": "TEXT 6: That supreme abode of Mine is not illumined by the sun or moon, nor by fire or electricity. Those who reach it never return to this material world.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_013",
+            "Chapter": 15,
+            "Candidate_Law": "Living entities in the conditioned world are eternal fragmental parts of the Supreme Lord.",
+            "Condition_C": "When the essential identity of conditioned living entities is considered.",
+            "Relation_R": "The living entity is defined as an eternal fragmental part of the Supreme Lord.",
+            "Effect_E": "The spiritual identity of the living entity is distinguished from its temporary conditioned state.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_15_007"
+            ],
+            "Supporting_Text": "TEXT 7: The living entities in this conditioned world are My eternal fragmental parts. Due to conditioned life, they are struggling very hard with the six senses, which include the mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_014",
+            "Chapter": 15,
+            "Candidate_Law": "Conditioned living entities struggle because they are engaged with the six senses, including the mind.",
+            "Condition_C": "When eternal living entities become situated in conditioned material life.",
+            "Relation_R": "Engagement with the six senses, including the mind, produces the struggle characteristic of conditioned existence.",
+            "Effect_E": "The living entity experiences difficulty and struggle in material life.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_15_007"
+            ],
+            "Supporting_Text": "TEXT 7: The living entities in this conditioned world are My eternal fragmental parts. Due to conditioned life, they are struggling very hard with the six senses, which include the mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_015",
+            "Chapter": 15,
+            "Candidate_Law": "The living entity carries its conceptions of life from one material body to another.",
+            "Condition_C": "When a living entity leaves one material body and enters another.",
+            "Relation_R": "The living entity carries its conceptions of life across successive embodiments.",
+            "Effect_E": "Continuity of the living entity's conditioned experience is maintained through transmigration.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_15_008"
+            ],
+            "Supporting_Text": "TEXT 8: The living entity in the material world carries his different conceptions of life from one body to another, as the air carries aromas. Thus he takes one kind of body and again quits it to take another.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_016",
+            "Chapter": 15,
+            "Candidate_Law": "The transmigration of the living entity from one body to another is comparable to the movement of aromas carried by the air.",
+            "Condition_C": "When the transfer of the living entity between material bodies is explained through an analogy.",
+            "Relation_R": "The living entity's transfer of conceptions is compared with air carrying aromas from one place to another.",
+            "Effect_E": "The process of transmigration becomes intelligible through the analogy of carried aromas.",
+            "Relation_Nature": "Comparative",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_15_008"
+            ],
+            "Supporting_Text": "TEXT 8: The living entity in the material world carries his different conceptions of life from one body to another, as the air carries aromas. Thus he takes one kind of body and again quits it to take another.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_017",
+            "Chapter": 15,
+            "Candidate_Law": "The living entity acquires a new set of material senses, organized around the mind, when it assumes another gross body.",
+            "Condition_C": "When the living entity takes another gross material body.",
+            "Relation_R": "The new embodiment provides the living entity with particular sensory faculties grouped around the mind.",
+            "Effect_E": "The living entity becomes equipped for experience through the senses of its new body.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_15_009"
+            ],
+            "Supporting_Text": "TEXT 9: The living entity, thus taking another gross body, obtains a certain type of ear, eye, tongue, nose and sense of touch, which are grouped about the mind. He thus enjoys a particular set of sense objects.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_018",
+            "Chapter": 15,
+            "Candidate_Law": "The living entity experiences particular sense objects through the senses and mind associated with its acquired body.",
+            "Condition_C": "When the living entity is embodied with a particular set of senses and a mind.",
+            "Relation_R": "The senses and mind mediate the living entity's experience of corresponding sense objects.",
+            "Effect_E": "The living entity enjoys a particular range of sensory experiences.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_15_009"
+            ],
+            "Supporting_Text": "TEXT 9: The living entity, thus taking another gross body, obtains a certain type of ear, eye, tongue, nose and sense of touch, which are grouped about the mind. He thus enjoys a particular set of sense objects.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_019",
+            "Chapter": 15,
+            "Candidate_Law": "Those lacking spiritual knowledge cannot understand the living entity's departure from the body or its subsequent condition under the modes of nature.",
+            "Condition_C": "When a person lacks the vision provided by spiritual knowledge.",
+            "Relation_R": "The influence of the modes and the process of bodily departure remain imperceptible to the spiritually untrained.",
+            "Effect_E": "The process of transmigration and conditioned embodiment remains misunderstood.",
+            "Relation_Nature": "Epistemic",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_15_010"
+            ],
+            "Supporting_Text": "TEXT 10: The foolish cannot understand how a living entity can quit his body, nor can they understand what sort of body he enjoys under the spell of the modes of nature. But one whose eyes are trained in knowledge can see all this.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_020",
+            "Chapter": 15,
+            "Candidate_Law": "Knowledge-trained vision enables a person to perceive the living entity's departure and its condition under material nature.",
+            "Condition_C": "When a person develops vision through spiritual knowledge.",
+            "Relation_R": "Spiritual knowledge enables perception of the living entity's bodily transition and its conditioned state.",
+            "Effect_E": "The process of transmigration becomes perceptible.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_15_010"
+            ],
+            "Supporting_Text": "TEXT 10: The foolish cannot understand how a living entity can quit his body, nor can they understand what sort of body he enjoys under the spell of the modes of nature. But one whose eyes are trained in knowledge can see all this.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_021",
+            "Chapter": 15,
+            "Candidate_Law": "Transcendentalists established in self-realization can clearly perceive the condition and movement of the living entity.",
+            "Condition_C": "When transcendentalists endeavor and become situated in self-realization.",
+            "Relation_R": "Self-realization provides the basis for clearly perceiving the living entity's condition and movement.",
+            "Effect_E": "The realities of embodied existence become clearly understood.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_15_011"
+            ],
+            "Supporting_Text": "TEXT 11: The endeavoring transcendentalists who are situated in self-realization can see all this clearly. But those whose minds are not developed and who are not situated in self-realization cannot see what is taking place, though they may try.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_022",
+            "Chapter": 15,
+            "Candidate_Law": "Those whose minds are undeveloped and who lack self-realization cannot perceive the living entity's condition even when they attempt to do so.",
+            "Condition_C": "When individuals lack developed understanding and are not established in self-realization.",
+            "Relation_R": "An undeveloped mind and absence of self-realization prevent clear perception of the living entity's condition.",
+            "Effect_E": "Their attempts do not yield genuine spiritual perception.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_15_011"
+            ],
+            "Supporting_Text": "TEXT 11: The endeavoring transcendentalists who are situated in self-realization can see all this clearly. But those whose minds are not developed and who are not situated in self-realization cannot see what is taking place, though they may try.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_023",
+            "Chapter": 15,
+            "Candidate_Law": "The illuminating splendor of the sun, moon, and fire originates from the Supreme Lord.",
+            "Condition_C": "When the sources of illumination in the material world are considered.",
+            "Relation_R": "The splendor of the sun, moon, and fire is attributed to the energy of the Supreme Lord.",
+            "Effect_E": "The Lord is recognized as the source of material illumination.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_15_012"
+            ],
+            "Supporting_Text": "TEXT 12: The splendor of the sun, which dissipates the darkness of this whole world, comes from Me. And the splendor of the moon and the splendor of fire are also from Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_024",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord sustains the orbital stability of planets by entering them through His energy.",
+            "Condition_C": "When planets remain established in their respective orbits.",
+            "Relation_R": "The Lord enters each planet and sustains its orbital stability through His energy.",
+            "Effect_E": "Planetary order and stability are maintained.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_15_013"
+            ],
+            "Supporting_Text": "TEXT 13: I enter into each planet, and by My energy they stay in orbit. I become the moon and thereby supply the juice of life to all vegetables.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_025",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord, manifesting as the moon, nourishes vegetation by supplying its life-sustaining essence.",
+            "Condition_C": "When vegetation receives the nourishing influence associated with the moon.",
+            "Relation_R": "The Lord's lunar manifestation supplies the vital juice that nourishes vegetation.",
+            "Effect_E": "Vegetation receives the nourishment necessary for its sustenance.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_15_013"
+            ],
+            "Supporting_Text": "TEXT 13: I enter into each planet, and by My energy they stay in orbit. I become the moon and thereby supply the juice of life to all vegetables.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_026",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord functions as the digestive fire within the bodies of all living entities.",
+            "Condition_C": "When living entities digest the food they consume.",
+            "Relation_R": "The Lord is present as the digestive fire within living bodies.",
+            "Effect_E": "Digestion is sustained through the Lord's presence.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_15_014"
+            ],
+            "Supporting_Text": "TEXT 14: I am the fire of digestion in the bodies of all living entities, and I join with the air of life, outgoing and incoming, to digest the four kinds of foodstuff.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_027",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord, in association with the incoming and outgoing life airs, enables the digestion of the four kinds of food.",
+            "Condition_C": "When food is consumed and the life airs operate within the body.",
+            "Relation_R": "The Lord's digestive fire works together with the incoming and outgoing life airs to digest food.",
+            "Effect_E": "The four kinds of food are digested within living bodies.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_15_014"
+            ],
+            "Supporting_Text": "TEXT 14: I am the fire of digestion in the bodies of all living entities, and I join with the air of life, outgoing and incoming, to digest the four kinds of foodstuff.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_028",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord is situated in the heart of every living entity.",
+            "Condition_C": "When the indwelling presence within living beings is considered.",
+            "Relation_R": "The Supreme Lord is identified as present in everyone's heart.",
+            "Effect_E": "The Lord's universal indwelling presence is established.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_15_015"
+            ],
+            "Supporting_Text": "TEXT 15: I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas, I am to be known. Indeed, I am the compiler of Vedānta, and I am the knower of the Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_029",
+            "Chapter": 15,
+            "Candidate_Law": "Remembrance, knowledge, and forgetfulness arise from the Supreme Lord situated in the heart.",
+            "Condition_C": "When living entities experience remembrance, knowledge, or forgetfulness.",
+            "Relation_R": "These cognitive functions are attributed to the Supreme Lord as the indwelling source.",
+            "Effect_E": "The Lord is recognized as the source of these mental and cognitive capacities.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_15_015"
+            ],
+            "Supporting_Text": "TEXT 15: I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas, I am to be known. Indeed, I am the compiler of Vedānta, and I am the knower of the Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_030",
+            "Chapter": 15,
+            "Candidate_Law": "The Vedas are intended to lead their students to knowledge of the Supreme Lord.",
+            "Condition_C": "When the purpose of Vedic study and knowledge is considered.",
+            "Relation_R": "The Supreme Lord is identified as the ultimate object to be known through all the Vedas.",
+            "Effect_E": "Vedic knowledge finds its culmination in knowledge of the Lord.",
+            "Relation_Nature": "Teleological",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_15_015"
+            ],
+            "Supporting_Text": "TEXT 15: I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas, I am to be known. Indeed, I am the compiler of Vedānta, and I am the knower of the Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_031",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord is the compiler of Vedānta and the knower of the Vedas.",
+            "Condition_C": "When the authorship and complete knowledge of Vedic revelation are considered.",
+            "Relation_R": "The Lord is identified as the compiler of Vedānta and the knower of the Vedas.",
+            "Effect_E": "The Lord's authority and knowledge in relation to Vedic revelation are established.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_15_015"
+            ],
+            "Supporting_Text": "TEXT 15: I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas, I am to be known. Indeed, I am the compiler of Vedānta, and I am the knower of the Vedas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_032",
+            "Chapter": 15,
+            "Candidate_Law": "Beings are classified into two categories: fallible and infallible.",
+            "Condition_C": "When the condition of living beings across material and spiritual existence is considered.",
+            "Relation_R": "The distinction between fallible and infallible beings provides a twofold classification.",
+            "Effect_E": "The two classes of beings become conceptually distinguishable.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_15_016"
+            ],
+            "Supporting_Text": "TEXT 16: There are two classes of beings, the fallible and the infallible. In the material world every living entity is fallible, and in the spiritual world every living entity is called infallible.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_033",
+            "Chapter": 15,
+            "Candidate_Law": "Living entities situated in the material world are fallible.",
+            "Condition_C": "When living entities are situated within material existence.",
+            "Relation_R": "Material embodiment is associated with the category of fallible beings.",
+            "Effect_E": "The conditioned status of material-world living entities is characterized as fallible.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_15_016"
+            ],
+            "Supporting_Text": "TEXT 16: There are two classes of beings, the fallible and the infallible. In the material world every living entity is fallible, and in the spiritual world every living entity is called infallible.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_034",
+            "Chapter": 15,
+            "Candidate_Law": "Living entities situated in the spiritual world are infallible.",
+            "Condition_C": "When living entities are situated within spiritual existence.",
+            "Relation_R": "Spiritual existence is associated with the category of infallible beings.",
+            "Effect_E": "The status of spiritual-world living entities is characterized as infallible.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_15_016"
+            ],
+            "Supporting_Text": "TEXT 16: There are two classes of beings, the fallible and the infallible. In the material world every living entity is fallible, and in the spiritual world every living entity is called infallible.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_035",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Soul is distinct from both fallible and infallible beings and is the imperishable Supreme Lord.",
+            "Condition_C": "When the two classes of living beings are distinguished from the highest spiritual reality.",
+            "Relation_R": "The Supreme Soul is identified as the imperishable Lord who transcends the categories of fallible and infallible beings.",
+            "Effect_E": "The unique ontological status of the Supreme Lord is established.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_15_017"
+            ],
+            "Supporting_Text": "TEXT 17: Besides these two, there is the greatest living personality, the Supreme Soul, the imperishable Lord Himself, who has entered the three worlds and is maintaining them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_036",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord enters and maintains the three worlds.",
+            "Condition_C": "When the existence and continuation of the three worlds are considered.",
+            "Relation_R": "The Supreme Lord enters the three worlds and sustains them.",
+            "Effect_E": "The three worlds continue under the Lord's maintenance.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_15_017"
+            ],
+            "Supporting_Text": "TEXT 17: Besides these two, there is the greatest living personality, the Supreme Soul, the imperishable Lord Himself, who has entered the three worlds and is maintaining them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_037",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord transcends both fallible and infallible beings and is greater than both.",
+            "Condition_C": "When the Supreme Lord is compared with the two classes of beings.",
+            "Relation_R": "The Lord's transcendental status places Him beyond both categories and establishes His superiority.",
+            "Effect_E": "The Supreme Person is distinguished as the highest reality.",
+            "Relation_Nature": "Comparative",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_15_018"
+            ],
+            "Supporting_Text": "TEXT 18: Because I am transcendental, beyond both the fallible and the infallible, and because I am the greatest, I am celebrated both in the world and in the Vedas as that Supreme Person.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_038",
+            "Chapter": 15,
+            "Candidate_Law": "The Supreme Lord is celebrated in the world and in the Vedas as the Supreme Person because of His transcendence and supremacy.",
+            "Condition_C": "When the Lord's transcendental nature and supreme status are recognized.",
+            "Relation_R": "His position beyond fallible and infallible beings grounds His recognition as the Supreme Person in worldly and Vedic understanding.",
+            "Effect_E": "The designation of the Lord as the Supreme Person is established.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_15_018"
+            ],
+            "Supporting_Text": "TEXT 18: Because I am transcendental, beyond both the fallible and the infallible, and because I am the greatest, I am celebrated both in the world and in the Vedas as that Supreme Person.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_039",
+            "Chapter": 15,
+            "Candidate_Law": "One who knows the Supreme Lord without doubt as the Supreme Personality of Godhead becomes a knower of everything.",
+            "Condition_C": "When a person understands the Lord's supreme identity without doubt.",
+            "Relation_R": "Undoubted knowledge of the Supreme Personality of Godhead constitutes comprehensive spiritual knowledge.",
+            "Effect_E": "The person becomes a knower of everything in the intended spiritual sense.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_15_019"
+            ],
+            "Supporting_Text": "TEXT 19: Whoever knows Me as the Supreme Personality of Godhead, without doubting, is the knower of everything. He therefore engages himself in full devotional service to Me, O son of Bharata.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_040",
+            "Chapter": 15,
+            "Candidate_Law": "Knowledge of the Supreme Lord as the Supreme Personality of Godhead leads to full devotional service to Him.",
+            "Condition_C": "When a person knows the Supreme Lord without doubt as the Supreme Personality of Godhead.",
+            "Relation_R": "Such knowledge directs the knower toward complete devotional engagement with the Lord.",
+            "Effect_E": "The person engages in full devotional service.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_15_019"
+            ],
+            "Supporting_Text": "TEXT 19: Whoever knows Me as the Supreme Personality of Godhead, without doubting, is the knower of everything. He therefore engages himself in full devotional service to Me, O son of Bharata.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_041",
+            "Chapter": 15,
+            "Candidate_Law": "The teaching concerning the Supreme Person is presented as the most confidential part of the Vedic scriptures.",
+            "Condition_C": "When the teaching about the Supreme Person is situated within the Vedic revelation.",
+            "Relation_R": "This teaching is characterized as the most confidential part of the Vedic scriptures.",
+            "Effect_E": "Its distinctive status within Vedic knowledge is established.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_15_020"
+            ],
+            "Supporting_Text": "TEXT 20: This is the most confidential part of the Vedic scriptures, O sinless one, and it is disclosed now by Me. Whoever understands this will become wise, and his endeavors will know perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_042",
+            "Chapter": 15,
+            "Candidate_Law": "Understanding the confidential teaching of the Supreme Person leads to wisdom.",
+            "Condition_C": "When a person genuinely understands the confidential teaching disclosed by the Lord.",
+            "Relation_R": "Understanding this teaching produces wisdom.",
+            "Effect_E": "The learner becomes wise.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_15_020"
+            ],
+            "Supporting_Text": "TEXT 20: This is the most confidential part of the Vedic scriptures, O sinless one, and it is disclosed now by Me. Whoever understands this will become wise, and his endeavors will know perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH15_043",
+            "Chapter": 15,
+            "Candidate_Law": "Understanding the confidential teaching of the Supreme Person brings one's endeavors to perfection.",
+            "Condition_C": "When a person understands the confidential teaching disclosed by the Lord.",
+            "Relation_R": "Such understanding enables the fulfillment or perfection of one's endeavors.",
+            "Effect_E": "The person's endeavors attain perfection.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_15_020"
+            ],
+            "Supporting_Text": "TEXT 20: This is the most confidential part of the Vedic scriptures, O sinless one, and it is disclosed now by Me. Whoever understands this will become wise, and his endeavors will know perfection.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH15_07"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH15_01",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of Cosmic Structure and Bondage of Material Existence",
+            "Description": "The material world is represented as an interconnected cosmic structure sustained by the modes of nature, organized around sense objects, and perpetuated through fruitive action.",
+            "Constituent_FGLs": [
+                "FGL_CH15_001",
+                "FGL_CH15_002",
+                "FGL_CH15_003",
+                "FGL_CH15_004",
+                "FGL_CH15_005"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_15_001",
+                "BG_15_002"
+            ],
+            "Supporting_Text": "TEXT 1: The Supreme Personality of Godhead said: It is said that there is an imperishable banyan tree that has its roots upward and its branches down and whose leaves are the Vedic hymns. One who knows this tree is the knower of the Vedas.\nTEXT 2: The branches of this tree extend downward and upward, nourished by the three modes of material nature. The twigs are the objects of the senses. This tree also has roots going down, and these are bound to the fruitive actions of human society."
+        },
+        {
+            "CPL_ID": "CPL_CH15_02",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of Detachment and Attainment of the Nonreturning Supreme Abode",
+            "Description": "Liberation from material existence requires detachment, pursuit of the nonreturning supreme destination, surrender to the primordial Supreme Person, and freedom from the material conditions that obstruct spiritual attainment.",
+            "Constituent_FGLs": [
+                "FGL_CH15_006",
+                "FGL_CH15_007",
+                "FGL_CH15_008",
+                "FGL_CH15_009",
+                "FGL_CH15_010"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_15_003",
+                "BG_15_004",
+                "BG_15_005"
+            ],
+            "Supporting_Text": "TEXTS 3-4: The real form of this tree cannot be perceived in this world. No one can understand where it ends, where it begins, or where its foundation is. But with determination one must cut down this strongly rooted tree with the weapon of detachment. Thereafter, one must seek that place from which, having gone, one never returns, and there surrender to that Supreme Personality of Godhead from whom everything began and from whom everything has extended since time immemorial.\nTEXT 5: Those who are free from false prestige, illusion and false association, who understand the eternal, who are done with material lust, who are freed from the dualities of happiness and distress, and who, unbewildered, know how to surrender unto the Supreme Person attain to that eternal kingdom."
+        },
+        {
+            "CPL_ID": "CPL_CH15_03",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of the Transcendental Nature of the Supreme Abode",
+            "Description": "The supreme abode is independent of material illumination, and those who attain it do not return to material existence.",
+            "Constituent_FGLs": [
+                "FGL_CH15_011",
+                "FGL_CH15_012"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_15_006"
+            ],
+            "Supporting_Text": "TEXT 6: That supreme abode of Mine is not illumined by the sun or moon, nor by fire or electricity. Those who reach it never return to this material world."
+        },
+        {
+            "CPL_ID": "CPL_CH15_04",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of Spiritual Identity and Transmigration of the Living Entity",
+            "Description": "The living entity is an eternal fragment of the Supreme Lord that undergoes successive embodiment, carrying its conceptions of life and acquiring senses through which it experiences material objects.",
+            "Constituent_FGLs": [
+                "FGL_CH15_013",
+                "FGL_CH15_014",
+                "FGL_CH15_015",
+                "FGL_CH15_016",
+                "FGL_CH15_017",
+                "FGL_CH15_018"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_15_007",
+                "BG_15_008",
+                "BG_15_009"
+            ],
+            "Supporting_Text": "TEXT 7: The living entities in this conditioned world are My eternal fragmental parts. Due to conditioned life, they are struggling very hard with the six senses, which include the mind.\nTEXT 8: The living entity in the material world carries his different conceptions of life from one body to another, as the air carries aromas. Thus he takes one kind of body and again quits it to take another.\nTEXT 9: The living entity, thus taking another gross body, obtains a certain type of ear, eye, tongue, nose and sense of touch, which are grouped about the mind. He thus enjoys a particular set of sense objects."
+        },
+        {
+            "CPL_ID": "CPL_CH15_05",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of Knowledge and Self-Realization as Conditions for Spiritual Perception",
+            "Description": "Perception of the living entity's transmigration and conditioned state depends on spiritual knowledge and self-realization, whereas an undeveloped and unrealized mind cannot perceive these realities clearly.",
+            "Constituent_FGLs": [
+                "FGL_CH15_019",
+                "FGL_CH15_020",
+                "FGL_CH15_021",
+                "FGL_CH15_022"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_15_010",
+                "BG_15_011"
+            ],
+            "Supporting_Text": "TEXT 10: The foolish cannot understand how a living entity can quit his body, nor can they understand what sort of body he enjoys under the spell of the modes of nature. But one whose eyes are trained in knowledge can see all this.\nTEXT 11: The endeavoring transcendentalists who are situated in self-realization can see all this clearly. But those whose minds are not developed and who are not situated in self-realization cannot see what is taking place, though they may try."
+        },
+        {
+            "CPL_ID": "CPL_CH15_06",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of the Supreme Lord as the Indwelling Source and Sustainer of Cosmic and Bodily Functions",
+            "Description": "The Supreme Lord sustains cosmic illumination, planetary order, vegetation, digestion, and the cognitive functions of living beings through His universal and indwelling presence.",
+            "Constituent_FGLs": [
+                "FGL_CH15_023",
+                "FGL_CH15_024",
+                "FGL_CH15_025",
+                "FGL_CH15_026",
+                "FGL_CH15_027",
+                "FGL_CH15_028",
+                "FGL_CH15_029"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_15_012",
+                "BG_15_013",
+                "BG_15_014",
+                "BG_15_015"
+            ],
+            "Supporting_Text": "TEXT 12: The splendor of the sun, which dissipates the darkness of this whole world, comes from Me. And the splendor of the moon and the splendor of fire are also from Me.\nTEXT 13: I enter into each planet, and by My energy they stay in orbit. I become the moon and thereby supply the juice of life to all vegetables.\nTEXT 14: I am the fire of digestion in the bodies of all living entities, and I join with the air of life, outgoing and incoming, to digest the four kinds of foodstuff.\nTEXT 15: I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas, I am to be known. Indeed, I am the compiler of Vedānta, and I am the knower of the Vedas."
+        },
+        {
+            "CPL_ID": "CPL_CH15_07",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of the Supreme Lord as the Ultimate Object and Authority of Vedic Knowledge",
+            "Description": "The Vedas ultimately direct their students toward knowledge of the Supreme Lord, who is the compiler of Vedānta and the knower of Vedic revelation; this teaching constitutes the confidential culmination of Vedic knowledge and leads to wisdom and perfected endeavor.",
+            "Constituent_FGLs": [
+                "FGL_CH15_030",
+                "FGL_CH15_031",
+                "FGL_CH15_041",
+                "FGL_CH15_042",
+                "FGL_CH15_043"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_15_015",
+                "BG_15_020"
+            ],
+            "Supporting_Text": "TEXT 15: I am seated in everyone’s heart, and from Me come remembrance, knowledge and forgetfulness. By all the Vedas, I am to be known. Indeed, I am the compiler of Vedānta, and I am the knower of the Vedas.\nTEXT 20: This is the most confidential part of the Vedic scriptures, O sinless one, and it is disclosed now by Me. Whoever understands this will become wise, and his endeavors will know perfection."
+        },
+        {
+            "CPL_ID": "CPL_CH15_08",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of the Ontological Supremacy of the Supreme Person",
+            "Description": "The distinction between fallible material beings and infallible spiritual beings establishes the context for recognizing the Supreme Soul as imperishable, transcendent, greater than both categories, and the maintainer of the three worlds.",
+            "Constituent_FGLs": [
+                "FGL_CH15_032",
+                "FGL_CH15_033",
+                "FGL_CH15_034",
+                "FGL_CH15_035",
+                "FGL_CH15_036",
+                "FGL_CH15_037",
+                "FGL_CH15_038"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_15_016",
+                "BG_15_017",
+                "BG_15_018"
+            ],
+            "Supporting_Text": "TEXT 16: There are two classes of beings, the fallible and the infallible. In the material world every living entity is fallible, and in the spiritual world every living entity is called infallible.\nTEXT 17: Besides these two, there is the greatest living personality, the Supreme Soul, the imperishable Lord Himself, who has entered the three worlds and is maintaining them.\nTEXT 18: Because I am transcendental, beyond both the fallible and the infallible, and because I am the greatest, I am celebrated both in the world and in the Vedas as that Supreme Person."
+        },
+        {
+            "CPL_ID": "CPL_CH15_09",
+            "Chapter": 15,
+            "Canonical_Philosophical_Law": "Law of Knowledge of the Supreme Person and Full Devotional Engagement",
+            "Description": "Undoubted recognition of the Supreme Personality of Godhead constitutes comprehensive spiritual knowledge and leads the knower to engage in full devotional service.",
+            "Constituent_FGLs": [
+                "FGL_CH15_039",
+                "FGL_CH15_040"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_15_019"
+            ],
+            "Supporting_Text": "TEXT 19: Whoever knows Me as the Supreme Personality of Godhead, without doubting, is the knower of everything. He therefore engages himself in full devotional service to Me, O son of Bharata."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH15_001",
+            "CPL_ID": "CPL_CH15_01"
+        },
+        {
+            "FGL_ID": "FGL_CH15_002",
+            "CPL_ID": "CPL_CH15_01"
+        },
+        {
+            "FGL_ID": "FGL_CH15_003",
+            "CPL_ID": "CPL_CH15_01"
+        },
+        {
+            "FGL_ID": "FGL_CH15_004",
+            "CPL_ID": "CPL_CH15_01"
+        },
+        {
+            "FGL_ID": "FGL_CH15_005",
+            "CPL_ID": "CPL_CH15_01"
+        },
+        {
+            "FGL_ID": "FGL_CH15_006",
+            "CPL_ID": "CPL_CH15_02"
+        },
+        {
+            "FGL_ID": "FGL_CH15_007",
+            "CPL_ID": "CPL_CH15_02"
+        },
+        {
+            "FGL_ID": "FGL_CH15_008",
+            "CPL_ID": "CPL_CH15_02"
+        },
+        {
+            "FGL_ID": "FGL_CH15_009",
+            "CPL_ID": "CPL_CH15_02"
+        },
+        {
+            "FGL_ID": "FGL_CH15_010",
+            "CPL_ID": "CPL_CH15_02"
+        },
+        {
+            "FGL_ID": "FGL_CH15_011",
+            "CPL_ID": "CPL_CH15_03"
+        },
+        {
+            "FGL_ID": "FGL_CH15_012",
+            "CPL_ID": "CPL_CH15_03"
+        },
+        {
+            "FGL_ID": "FGL_CH15_013",
+            "CPL_ID": "CPL_CH15_04"
+        },
+        {
+            "FGL_ID": "FGL_CH15_014",
+            "CPL_ID": "CPL_CH15_04"
+        },
+        {
+            "FGL_ID": "FGL_CH15_015",
+            "CPL_ID": "CPL_CH15_04"
+        },
+        {
+            "FGL_ID": "FGL_CH15_016",
+            "CPL_ID": "CPL_CH15_04"
+        },
+        {
+            "FGL_ID": "FGL_CH15_017",
+            "CPL_ID": "CPL_CH15_04"
+        },
+        {
+            "FGL_ID": "FGL_CH15_018",
+            "CPL_ID": "CPL_CH15_04"
+        },
+        {
+            "FGL_ID": "FGL_CH15_019",
+            "CPL_ID": "CPL_CH15_05"
+        },
+        {
+            "FGL_ID": "FGL_CH15_020",
+            "CPL_ID": "CPL_CH15_05"
+        },
+        {
+            "FGL_ID": "FGL_CH15_021",
+            "CPL_ID": "CPL_CH15_05"
+        },
+        {
+            "FGL_ID": "FGL_CH15_022",
+            "CPL_ID": "CPL_CH15_05"
+        },
+        {
+            "FGL_ID": "FGL_CH15_023",
+            "CPL_ID": "CPL_CH15_06"
+        },
+        {
+            "FGL_ID": "FGL_CH15_024",
+            "CPL_ID": "CPL_CH15_06"
+        },
+        {
+            "FGL_ID": "FGL_CH15_025",
+            "CPL_ID": "CPL_CH15_06"
+        },
+        {
+            "FGL_ID": "FGL_CH15_026",
+            "CPL_ID": "CPL_CH15_06"
+        },
+        {
+            "FGL_ID": "FGL_CH15_027",
+            "CPL_ID": "CPL_CH15_06"
+        },
+        {
+            "FGL_ID": "FGL_CH15_028",
+            "CPL_ID": "CPL_CH15_06"
+        },
+        {
+            "FGL_ID": "FGL_CH15_029",
+            "CPL_ID": "CPL_CH15_06"
+        },
+        {
+            "FGL_ID": "FGL_CH15_030",
+            "CPL_ID": "CPL_CH15_07"
+        },
+        {
+            "FGL_ID": "FGL_CH15_031",
+            "CPL_ID": "CPL_CH15_07"
+        },
+        {
+            "FGL_ID": "FGL_CH15_032",
+            "CPL_ID": "CPL_CH15_08"
+        },
+        {
+            "FGL_ID": "FGL_CH15_033",
+            "CPL_ID": "CPL_CH15_08"
+        },
+        {
+            "FGL_ID": "FGL_CH15_034",
+            "CPL_ID": "CPL_CH15_08"
+        },
+        {
+            "FGL_ID": "FGL_CH15_035",
+            "CPL_ID": "CPL_CH15_08"
+        },
+        {
+            "FGL_ID": "FGL_CH15_036",
+            "CPL_ID": "CPL_CH15_08"
+        },
+        {
+            "FGL_ID": "FGL_CH15_037",
+            "CPL_ID": "CPL_CH15_08"
+        },
+        {
+            "FGL_ID": "FGL_CH15_038",
+            "CPL_ID": "CPL_CH15_08"
+        },
+        {
+            "FGL_ID": "FGL_CH15_039",
+            "CPL_ID": "CPL_CH15_09"
+        },
+        {
+            "FGL_ID": "FGL_CH15_040",
+            "CPL_ID": "CPL_CH15_09"
+        },
+        {
+            "FGL_ID": "FGL_CH15_041",
+            "CPL_ID": "CPL_CH15_07"
+        },
+        {
+            "FGL_ID": "FGL_CH15_042",
+            "CPL_ID": "CPL_CH15_07"
+        },
+        {
+            "FGL_ID": "FGL_CH15_043",
+            "CPL_ID": "CPL_CH15_07"
+        }
+    ]
+}

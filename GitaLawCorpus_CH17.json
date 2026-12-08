@@ -1,0 +1,990 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 17,
+    "Statistics": {
+        "Total_FGLs": 35,
+        "Total_CPLs": 8,
+        "Total_Mappings": 35,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 0,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 39,
+        "CPL_Verse_Associations": 27,
+        "Distinct_Supporting_Verses": 27
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH17_001",
+            "Chapter": 17,
+            "Candidate_Law": "Faith is classified into three kinds according to the modes of material nature acquired by the embodied soul.",
+            "Condition_C": "When the faith of an embodied living entity is considered in relation to its acquired modes of nature.",
+            "Relation_R": "The modes of goodness, passion, and ignorance condition faith into three corresponding kinds.",
+            "Effect_E": "The nature of an individual's faith reflects the modes influencing the embodied soul.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_17_002"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: According to the modes of nature acquired by the embodied soul, one’s faith can be of three kinds – in goodness, in passion or in ignorance. Now hear about this.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_002",
+            "Chapter": 17,
+            "Candidate_Law": "A person's particular faith develops according to the mode of nature governing that person's existence.",
+            "Condition_C": "When a living entity exists under a particular combination or influence of the modes of nature.",
+            "Relation_R": "The acquired modes shape the development and character of the person's faith.",
+            "Effect_E": "The person's faith corresponds to the modes that condition their existence.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_17_003"
+            ],
+            "Supporting_Text": "TEXT 3: O son of Bharata, according to one’s existence under the various modes of nature, one evolves a particular kind of faith. The living being is said to be of a particular faith according to the modes he has acquired.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_003",
+            "Chapter": 17,
+            "Candidate_Law": "A person's faith reflects the modes of material nature that the person has acquired.",
+            "Condition_C": "When the faith of a living entity is examined.",
+            "Relation_R": "The person's faith is an expression of the modes of nature influencing that living entity.",
+            "Effect_E": "Faith can be understood as an indicator of the person's conditioned disposition.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_17_003"
+            ],
+            "Supporting_Text": "TEXT 3: O son of Bharata, according to one’s existence under the various modes of nature, one evolves a particular kind of faith. The living being is said to be of a particular faith according to the modes he has acquired.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_004",
+            "Chapter": 17,
+            "Candidate_Law": "People in the mode of goodness worship the demigods.",
+            "Condition_C": "When a person is predominantly situated in the mode of goodness.",
+            "Relation_R": "The mode of goodness is associated with worship of the demigods.",
+            "Effect_E": "The person's worship reflects the influence of goodness.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_17_004"
+            ],
+            "Supporting_Text": "TEXT 4: Men in the mode of goodness worship the demigods; those in the mode of passion worship the demons; and those in the mode of ignorance worship ghosts and spirits.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_005",
+            "Chapter": 17,
+            "Candidate_Law": "People in the mode of passion worship demons.",
+            "Condition_C": "When a person is predominantly situated in the mode of passion.",
+            "Relation_R": "The mode of passion is associated with worship of demons.",
+            "Effect_E": "The person's worship reflects the influence of passion.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_17_004"
+            ],
+            "Supporting_Text": "TEXT 4: Men in the mode of goodness worship the demigods; those in the mode of passion worship the demons; and those in the mode of ignorance worship ghosts and spirits.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_006",
+            "Chapter": 17,
+            "Candidate_Law": "People in the mode of ignorance worship ghosts and spirits.",
+            "Condition_C": "When a person is predominantly situated in the mode of ignorance.",
+            "Relation_R": "The mode of ignorance is associated with worship of ghosts and spirits.",
+            "Effect_E": "The person's worship reflects the influence of ignorance.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_17_004"
+            ],
+            "Supporting_Text": "TEXT 4: Men in the mode of goodness worship the demigods; those in the mode of passion worship the demons; and those in the mode of ignorance worship ghosts and spirits.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_007",
+            "Chapter": 17,
+            "Candidate_Law": "Severe austerities and penances performed contrary to scriptural guidance out of pride, egoism, lust, and attachment, while tormenting the body and the indwelling Supersoul, are demoniac in nature.",
+            "Condition_C": "When a person performs severe, unscriptural austerities driven by pride, egoism, lust, or attachment and involving bodily and spiritual harm.",
+            "Relation_R": "Such austerities express a demoniac disposition rather than genuine spiritual discipline.",
+            "Effect_E": "The practice becomes destructive and spiritually misguided.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 5-6",
+            "Supporting_Verse_IDs": [
+                "BG_17_005",
+                "BG_17_006"
+            ],
+            "Supporting_Text": "TEXTS 5-6: Those who undergo severe austerities and penances not recommended in the scriptures, performing them out of pride and egoism, who are impelled by lust and attachment, who are foolish and who torture the material elements of the body as well as the Supersoul dwelling within, are to be known as demons.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_008",
+            "Chapter": 17,
+            "Candidate_Law": "Food preferences, sacrifices, austerities, and charity are differentiated according to the three modes of material nature.",
+            "Condition_C": "When food preferences and religious or charitable activities are evaluated in relation to the modes of nature.",
+            "Relation_R": "Goodness, passion, and ignorance produce distinct classifications of food, sacrifice, austerity, and charity.",
+            "Effect_E": "These activities can be assessed according to the mode expressed by their character.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_17_007"
+            ],
+            "Supporting_Text": "TEXT 7: Even the food each person prefers is of three kinds, according to the three modes of material nature. The same is true of sacrifices, austerities and charity. Now hear of the distinctions between them.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_009",
+            "Chapter": 17,
+            "Candidate_Law": "Foods preferred by people in the mode of goodness promote longevity, purification, strength, health, happiness, and satisfaction.",
+            "Condition_C": "When a person consumes foods characteristic of the mode of goodness.",
+            "Relation_R": "Such foods support life, bodily well-being, purification, and satisfaction.",
+            "Effect_E": "The consumer receives benefits associated with longevity, health, strength, and happiness.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_17_008"
+            ],
+            "Supporting_Text": "TEXT 8: Foods dear to those in the mode of goodness increase the duration of life, purify one’s existence and give strength, health, happiness and satisfaction. Such foods are juicy, fatty, wholesome, and pleasing to the heart.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_010",
+            "Chapter": 17,
+            "Candidate_Law": "Foods preferred in the mode of goodness are characterized by qualities such as juiciness, nourishment, wholesomeness, and pleasantness.",
+            "Condition_C": "When food is evaluated according to the characteristics associated with the mode of goodness.",
+            "Relation_R": "Juicy, nourishing, wholesome, and pleasing foods are identified as dear to those in goodness.",
+            "Effect_E": "Such food is classified as sattvic in character.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_17_008"
+            ],
+            "Supporting_Text": "TEXT 8: Foods dear to those in the mode of goodness increase the duration of life, purify one’s existence and give strength, health, happiness and satisfaction. Such foods are juicy, fatty, wholesome, and pleasing to the heart.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_011",
+            "Chapter": 17,
+            "Candidate_Law": "Foods that are excessively bitter, sour, salty, hot, pungent, dry, or burning are characteristic of the mode of passion.",
+            "Condition_C": "When food has excessive bitter, sour, salty, hot, pungent, dry, or burning qualities.",
+            "Relation_R": "Such sensory characteristics are associated with food preferred by people in passion.",
+            "Effect_E": "The food is classified as rajasic in character.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_17_009"
+            ],
+            "Supporting_Text": "TEXT 9: Foods that are too bitter, too sour, salty, hot, pungent, dry and burning are dear to those in the mode of passion. Such foods cause distress, misery and disease.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_012",
+            "Chapter": 17,
+            "Candidate_Law": "Foods characteristic of the mode of passion cause distress, misery, and disease.",
+            "Condition_C": "When a person consumes foods characterized by excessive bitterness, sourness, saltiness, heat, pungency, dryness, or burning qualities.",
+            "Relation_R": "Such foods produce adverse bodily and experiential consequences.",
+            "Effect_E": "The consumer experiences distress, misery, or disease.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_17_009"
+            ],
+            "Supporting_Text": "TEXT 9: Foods that are too bitter, too sour, salty, hot, pungent, dry and burning are dear to those in the mode of passion. Such foods cause distress, misery and disease.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_013",
+            "Chapter": 17,
+            "Candidate_Law": "Food that is stale, tasteless, decomposed, putrid, or impure is characteristic of the mode of ignorance.",
+            "Condition_C": "When food has been prepared long before consumption or is tasteless, decomposed, putrid, or impure.",
+            "Relation_R": "Such food is identified as dear to those situated in the mode of ignorance.",
+            "Effect_E": "The food is classified as tamasic in character.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_17_010"
+            ],
+            "Supporting_Text": "TEXT 10: Food prepared more than three hours before being eaten, food that is tasteless, decomposed and putrid, and food consisting of remnants and untouchable things is dear to those in the mode of darkness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_014",
+            "Chapter": 17,
+            "Candidate_Law": "Sacrifice performed according to scriptural directions as a duty and without expectation of reward is characteristic of the mode of goodness.",
+            "Condition_C": "When a person performs sacrifice in accordance with scripture, regarding it as duty and seeking no material reward.",
+            "Relation_R": "The scripturally regulated and desireless performance of sacrifice expresses the mode of goodness.",
+            "Effect_E": "The sacrifice is classified as sattvic.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_17_011"
+            ],
+            "Supporting_Text": "TEXT 11: Of sacrifices, the sacrifice performed according to the directions of scripture, as a matter of duty, by those who desire no reward, is of the nature of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_015",
+            "Chapter": 17,
+            "Candidate_Law": "Sacrifice performed for material benefit or pride is characteristic of the mode of passion.",
+            "Condition_C": "When a person performs sacrifice to obtain material benefits or enhance personal prestige.",
+            "Relation_R": "The desire for material gain or recognition determines the character of the sacrifice.",
+            "Effect_E": "The sacrifice is classified as rajasic.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_17_012"
+            ],
+            "Supporting_Text": "TEXT 12: But the sacrifice performed for some material benefit, or for the sake of pride, O chief of the Bhāratas, you should know to be in the mode of passion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_016",
+            "Chapter": 17,
+            "Candidate_Law": "Sacrifice performed without scriptural guidance, prasādam distribution, Vedic chanting, priestly remuneration, or faith is characteristic of the mode of ignorance.",
+            "Condition_C": "When a sacrifice neglects the prescribed scriptural and ritual requirements and is performed without faith.",
+            "Relation_R": "The absence of these essential elements characterizes the sacrifice as tamasic.",
+            "Effect_E": "The sacrifice becomes spiritually deficient and is classified as ignorant in nature.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 13",
+            "Supporting_Verse_IDs": [
+                "BG_17_013"
+            ],
+            "Supporting_Text": "TEXT 13: Any sacrifice performed without regard for the directions of scripture, without distribution of prasādam [spiritual food], without chanting of Vedic hymns and remunerations to the priests, and without faith is considered to be in the mode of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_017",
+            "Chapter": 17,
+            "Candidate_Law": "Bodily austerity consists of worship of the Supreme Lord, brāhmaṇas, spiritual masters, and respected elders, together with cleanliness, simplicity, celibacy, and nonviolence.",
+            "Condition_C": "When austerity is practiced through bodily conduct.",
+            "Relation_R": "Reverential worship and the specified disciplines of bodily purity and restraint constitute bodily austerity.",
+            "Effect_E": "The person's physical conduct becomes an expression of disciplined spiritual practice.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 14",
+            "Supporting_Verse_IDs": [
+                "BG_17_014"
+            ],
+            "Supporting_Text": "TEXT 14: Austerity of the body consists in worship of the Supreme Lord, the brāhmaṇas, the spiritual master, and superiors like the father and mother, and in cleanliness, simplicity, celibacy and nonviolence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_018",
+            "Chapter": 17,
+            "Candidate_Law": "Speech austerity consists of truthful, pleasing, beneficial, and non-agitating speech, together with regular recitation of Vedic literature.",
+            "Condition_C": "When a person disciplines speech as a form of austerity.",
+            "Relation_R": "Truthfulness, pleasantness, benefit, non-agitation, and Vedic recitation constitute speech austerity.",
+            "Effect_E": "The person's verbal conduct becomes truthful, considerate, beneficial, and spiritually disciplined.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_17_015"
+            ],
+            "Supporting_Text": "TEXT 15: Austerity of speech consists in speaking words that are truthful, pleasing, beneficial, and not agitating to others, and also in regularly reciting Vedic literature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_019",
+            "Chapter": 17,
+            "Candidate_Law": "Mental austerity consists of satisfaction, simplicity, gravity, self-control, and purification of one's existence.",
+            "Condition_C": "When a person practices austerity through the mind.",
+            "Relation_R": "Satisfaction, simplicity, gravity, self-control, and inner purification constitute mental austerity.",
+            "Effect_E": "The person's mental disposition becomes disciplined and purified.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_17_016"
+            ],
+            "Supporting_Text": "TEXT 16: And satisfaction, simplicity, gravity, self-control and purification of one’s existence are the austerities of the mind.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_020",
+            "Chapter": 17,
+            "Candidate_Law": "The threefold austerity performed with transcendental faith, without expectation of material benefits, and for the Supreme is characteristic of the mode of goodness.",
+            "Condition_C": "When bodily, verbal, and mental austerities are performed with transcendental faith and without material motivation, for the sake of the Supreme.",
+            "Relation_R": "Such integrated and selfless austerity expresses the mode of goodness.",
+            "Effect_E": "The austerity is classified as sattvic and spiritually oriented.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_17_017"
+            ],
+            "Supporting_Text": "TEXT 17: This threefold austerity, performed with transcendental faith by men not expecting material benefits but engaged only for the sake of the Supreme, is called austerity in goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_021",
+            "Chapter": 17,
+            "Candidate_Law": "Penance performed out of pride and for respect, honor, or worship is characteristic of the mode of passion.",
+            "Condition_C": "When a person performs penance to obtain recognition, honor, or prestige.",
+            "Relation_R": "The desire for social recognition and personal status determines the character of the penance.",
+            "Effect_E": "The penance is classified as rajasic.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_17_018"
+            ],
+            "Supporting_Text": "TEXT 18: Penance performed out of pride and for the sake of gaining respect, honor and worship is said to be in the mode of passion. It is neither stable nor permanent.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_022",
+            "Chapter": 17,
+            "Candidate_Law": "Penance motivated by pride and the desire for recognition is unstable and impermanent.",
+            "Condition_C": "When penance is undertaken for respect, honor, or worship.",
+            "Relation_R": "Its dependence on external recognition makes the practice unstable and temporary.",
+            "Effect_E": "The penance does not maintain enduring spiritual value.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_17_018"
+            ],
+            "Supporting_Text": "TEXT 18: Penance performed out of pride and for the sake of gaining respect, honor and worship is said to be in the mode of passion. It is neither stable nor permanent.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_023",
+            "Chapter": 17,
+            "Candidate_Law": "Penance performed through foolish self-torture or with the intention of harming others is characteristic of the mode of ignorance.",
+            "Condition_C": "When penance is undertaken through foolishness, self-torture, or an intention to injure others.",
+            "Relation_R": "Such harmful motivation and conduct express the mode of ignorance.",
+            "Effect_E": "The penance is classified as tamasic and destructive.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_17_019"
+            ],
+            "Supporting_Text": "TEXT 19: Penance performed out of foolishness, with self-torture or to destroy or injure others, is said to be in the mode of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_024",
+            "Chapter": 17,
+            "Candidate_Law": "Charity given as a duty, without expectation of return, at the proper time and place, and to a worthy recipient is characteristic of the mode of goodness.",
+            "Condition_C": "When a person gives charity as a duty, without seeking return, and with due regard for time, place, and recipient.",
+            "Relation_R": "Such responsible and selfless giving expresses the mode of goodness.",
+            "Effect_E": "The charity is classified as sattvic.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_17_020"
+            ],
+            "Supporting_Text": "TEXT 20: Charity given out of duty, without expectation of return, at the proper time and place, and to a worthy person is considered to be in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_025",
+            "Chapter": 17,
+            "Candidate_Law": "Charity given with expectation of return, desire for fruitive results, or reluctance is characteristic of the mode of passion.",
+            "Condition_C": "When a person gives charity expecting compensation or results, or gives grudgingly.",
+            "Relation_R": "Self-interest or reluctance determines the character of the charitable act.",
+            "Effect_E": "The charity is classified as rajasic.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_17_021"
+            ],
+            "Supporting_Text": "TEXT 21: But charity performed with the expectation of some return, or with a desire for fruitive results, or in a grudging mood is said to be charity in the mode of passion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_026",
+            "Chapter": 17,
+            "Candidate_Law": "Charity given at an impure place or improper time, to an unworthy recipient, or without proper attention and respect is characteristic of the mode of ignorance.",
+            "Condition_C": "When charity is given without regard for appropriate time, place, recipient, attention, or respect.",
+            "Relation_R": "The absence of these considerations characterizes the act as tamasic.",
+            "Effect_E": "The charity is classified as ignorant in nature.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_17_022"
+            ],
+            "Supporting_Text": "TEXT 22: And charity performed at an impure place, at an improper time, to unworthy persons, or without proper attention and respect is said to be in the mode of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_027",
+            "Chapter": 17,
+            "Candidate_Law": "The symbolic expressions oṁ, tat, and sat have been used since the beginning of creation to indicate the Supreme Absolute Truth.",
+            "Condition_C": "When the symbolic expressions used in Vedic and devotional practices are considered.",
+            "Relation_R": "Oṁ, tat, and sat are identified as three designations of the Supreme Absolute Truth.",
+            "Effect_E": "The three expressions acquire a shared theological reference to the Absolute Truth.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_17_023"
+            ],
+            "Supporting_Text": "TEXT 23: From the beginning of creation, the three words oṁ tat sat were used to indicate the Supreme Absolute Truth. These three symbolic representations were used by brāhmaṇas while chanting the hymns of the Vedas and during sacrifices for the satisfaction of the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_028",
+            "Chapter": 17,
+            "Candidate_Law": "Brāhmaṇas use the expressions oṁ, tat, and sat while chanting Vedic hymns and performing sacrifices for the satisfaction of the Supreme.",
+            "Condition_C": "When Vedic hymns are chanted and sacrifices are performed for the Supreme.",
+            "Relation_R": "The three symbolic expressions are used in these practices as designations of the Absolute Truth.",
+            "Effect_E": "Vedic recitation and sacrificial performance are oriented toward the Supreme.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_17_023"
+            ],
+            "Supporting_Text": "TEXT 23: From the beginning of creation, the three words oṁ tat sat were used to indicate the Supreme Absolute Truth. These three symbolic representations were used by brāhmaṇas while chanting the hymns of the Vedas and during sacrifices for the satisfaction of the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_029",
+            "Chapter": 17,
+            "Candidate_Law": "Transcendentalists begin scripturally regulated sacrifice, charity, and penance with oṁ to attain the Supreme.",
+            "Condition_C": "When transcendentalists undertake sacrifice, charity, or penance according to scriptural regulations.",
+            "Relation_R": "The expression oṁ is used at the beginning of these activities as an invocation directed toward the Supreme.",
+            "Effect_E": "The activities are initiated with a spiritual orientation toward the Supreme.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_17_024"
+            ],
+            "Supporting_Text": "TEXT 24: Therefore, transcendentalists undertaking performances of sacrifice, charity and penance in accordance with scriptural regulations begin always with oṁ, to attain the Supreme.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_030",
+            "Chapter": 17,
+            "Candidate_Law": "Sacrifice, penance, and charity performed with the word tat and without desire for fruitive results are directed toward freedom from material entanglement.",
+            "Condition_C": "When a person performs sacrifice, penance, and charity without seeking material rewards and with the word tat.",
+            "Relation_R": "Such activities are oriented toward the Supreme and toward release from material attachment.",
+            "Effect_E": "The practitioner seeks freedom from material entanglement.",
+            "Relation_Nature": "Teleological",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_17_025"
+            ],
+            "Supporting_Text": "TEXT 25: Without desiring fruitive results, one should perform various kinds of sacrifice, penance and charity with the word tat. The purpose of such transcendental activities is to get free from material entanglement.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_031",
+            "Chapter": 17,
+            "Candidate_Law": "The word sat indicates the Absolute Truth as the objective of devotional sacrifice.",
+            "Condition_C": "When the meaning of sat in devotional sacrificial practice is considered.",
+            "Relation_R": "The word sat designates the Absolute Truth, which is the objective of devotional sacrifice.",
+            "Effect_E": "The ultimate object of devotional sacrifice is identified as the Absolute Truth.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 26-27",
+            "Supporting_Verse_IDs": [
+                "BG_17_026",
+                "BG_17_027"
+            ],
+            "Supporting_Text": "TEXTS 26-27: The Absolute Truth is the objective of devotional sacrifice, and it is indicated by the word sat. The performer of such sacrifice is also called sat, as are all works of sacrifice, penance and charity which, true to the absolute nature, are performed to please the Supreme Person, O son of Pṛthā.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_032",
+            "Chapter": 17,
+            "Candidate_Law": "The performer of sacrifice directed toward the Absolute Truth is also designated as sat.",
+            "Condition_C": "When a person performs sacrifice with the purpose of pleasing the Supreme Person.",
+            "Relation_R": "The performer of such sacrifice is identified with the designation sat.",
+            "Effect_E": "The performer's spiritual orientation is associated with the Absolute Truth.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 26-27",
+            "Supporting_Verse_IDs": [
+                "BG_17_026",
+                "BG_17_027"
+            ],
+            "Supporting_Text": "TEXTS 26-27: The Absolute Truth is the objective of devotional sacrifice, and it is indicated by the word sat. The performer of such sacrifice is also called sat, as are all works of sacrifice, penance and charity which, true to the absolute nature, are performed to please the Supreme Person, O son of Pṛthā.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_033",
+            "Chapter": 17,
+            "Candidate_Law": "Sacrificial, charitable, and austerity-related works performed to please the Supreme Person are designated as sat when they conform to the absolute nature.",
+            "Condition_C": "When sacrifice, charity, or penance is performed to please the Supreme Person and is consistent with the absolute nature.",
+            "Relation_R": "Such spiritually oriented works are designated as sat.",
+            "Effect_E": "The works are characterized as having an enduring connection with the Absolute Truth.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 26-27",
+            "Supporting_Verse_IDs": [
+                "BG_17_026",
+                "BG_17_027"
+            ],
+            "Supporting_Text": "TEXTS 26-27: The Absolute Truth is the objective of devotional sacrifice, and it is indicated by the word sat. The performer of such sacrifice is also called sat, as are all works of sacrifice, penance and charity which, true to the absolute nature, are performed to please the Supreme Person, O son of Pṛthā.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_034",
+            "Chapter": 17,
+            "Candidate_Law": "Actions performed as sacrifice, charity, or penance without faith in the Supreme are impermanent and designated as asat.",
+            "Condition_C": "When sacrifice, charity, or penance is performed without faith in the Supreme.",
+            "Relation_R": "The absence of faith renders these activities impermanent and classifies them as asat.",
+            "Effect_E": "The activities lack enduring spiritual validity.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_17_028"
+            ],
+            "Supporting_Text": "TEXT 28: Anything done as sacrifice, charity or penance without faith in the Supreme, O son of Pṛthā, is impermanent. It is called asat and is useless both in this life and the next.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH17_035",
+            "Chapter": 17,
+            "Candidate_Law": "Actions performed without faith in the Supreme are useless both in this life and in the next.",
+            "Condition_C": "When a person performs sacrifice, charity, or penance without faith in the Supreme.",
+            "Relation_R": "Such faithless activities do not yield the intended benefit in either life.",
+            "Effect_E": "The activities fail to produce meaningful spiritual benefit across the present and future existence.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_17_028"
+            ],
+            "Supporting_Text": "TEXT 28: Anything done as sacrifice, charity or penance without faith in the Supreme, O son of Pṛthā, is impermanent. It is called asat and is useless both in this life and the next.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH17_08"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH17_01",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Conditioning of Faith by the Three Modes of Material Nature",
+            "Description": "Faith develops according to the modes of material nature acquired by the embodied living entity. A person's faith reflects the conditioned disposition of that entity and provides an indication of the mode influencing its existence.",
+            "Constituent_FGLs": [
+                "FGL_CH17_001",
+                "FGL_CH17_002",
+                "FGL_CH17_003"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_17_002",
+                "BG_17_003"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: According to the modes of nature acquired by the embodied soul, one’s faith can be of three kinds – in goodness, in passion or in ignorance. Now hear about this.\nTEXT 3: O son of Bharata, according to one’s existence under the various modes of nature, one evolves a particular kind of faith. The living being is said to be of a particular faith according to the modes he has acquired."
+        },
+        {
+            "CPL_ID": "CPL_CH17_02",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Mode-Dependent Worship and the Character of Spiritual Discipline",
+            "Description": "Worship practices differ according to the three modes: goodness is associated with worship of demigods, passion with worship of demons, and ignorance with worship of ghosts and spirits. Severe austerities contrary to scripture and motivated by ego, lust, or attachment, particularly when they cause harm, express demoniac disposition.",
+            "Constituent_FGLs": [
+                "FGL_CH17_004",
+                "FGL_CH17_005",
+                "FGL_CH17_006",
+                "FGL_CH17_007"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_17_004",
+                "BG_17_005",
+                "BG_17_006"
+            ],
+            "Supporting_Text": "TEXT 4: Men in the mode of goodness worship the demigods; those in the mode of passion worship the demons; and those in the mode of ignorance worship ghosts and spirits.\nTEXTS 5-6: Those who undergo severe austerities and penances not recommended in the scriptures, performing them out of pride and egoism, who are impelled by lust and attachment, who are foolish and who torture the material elements of the body as well as the Supersoul dwelling within, are to be known as demons."
+        },
+        {
+            "CPL_ID": "CPL_CH17_03",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Threefold Classification and Consequences of Food",
+            "Description": "Preferences for food reflect the three modes of material nature. Sattvic food supports longevity, purification, health, and satisfaction; rajasic food produces distress and disease; and tamasic food is characterized by staleness, decomposition, putridity, and impurity.",
+            "Constituent_FGLs": [
+                "FGL_CH17_008",
+                "FGL_CH17_009",
+                "FGL_CH17_010",
+                "FGL_CH17_011",
+                "FGL_CH17_012",
+                "FGL_CH17_013"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_17_007",
+                "BG_17_008",
+                "BG_17_009",
+                "BG_17_010"
+            ],
+            "Supporting_Text": "TEXT 7: Even the food each person prefers is of three kinds, according to the three modes of material nature. The same is true of sacrifices, austerities and charity. Now hear of the distinctions between them.\nTEXT 8: Foods dear to those in the mode of goodness increase the duration of life, purify one’s existence and give strength, health, happiness and satisfaction. Such foods are juicy, fatty, wholesome, and pleasing to the heart.\nTEXT 9: Foods that are too bitter, too sour, salty, hot, pungent, dry and burning are dear to those in the mode of passion. Such foods cause distress, misery and disease.\nTEXT 10: Food prepared more than three hours before being eaten, food that is tasteless, decomposed and putrid, and food consisting of remnants and untouchable things is dear to those in the mode of darkness."
+        },
+        {
+            "CPL_ID": "CPL_CH17_04",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Threefold Classification of Sacrificial Practice",
+            "Description": "Sacrifice is classified according to its motivation and conformity with scriptural requirements. Duty-oriented sacrifice performed without expectation of reward is sattvic; sacrifice motivated by material benefit or pride is rajasic; and sacrifice lacking scriptural requirements and faith is tamasic.",
+            "Constituent_FGLs": [
+                "FGL_CH17_014",
+                "FGL_CH17_015",
+                "FGL_CH17_016"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_17_011",
+                "BG_17_012",
+                "BG_17_013"
+            ],
+            "Supporting_Text": "TEXT 11: Of sacrifices, the sacrifice performed according to the directions of scripture, as a matter of duty, by those who desire no reward, is of the nature of goodness.\nTEXT 12: But the sacrifice performed for some material benefit, or for the sake of pride, O chief of the Bhāratas, you should know to be in the mode of passion.\nTEXT 13: Any sacrifice performed without regard for the directions of scripture, without distribution of prasādam [spiritual food], without chanting of Vedic hymns and remunerations to the priests, and without faith is considered to be in the mode of ignorance."
+        },
+        {
+            "CPL_ID": "CPL_CH17_05",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Threefold Austerity and the Role of Motivation",
+            "Description": "Austerity encompasses bodily, verbal, and mental discipline. When performed with transcendental faith, without material expectation, and for the Supreme, it is sattvic; when motivated by prestige it is rajasic and impermanent; and when involving foolish self-torture or harm to others it is tamasic.",
+            "Constituent_FGLs": [
+                "FGL_CH17_017",
+                "FGL_CH17_018",
+                "FGL_CH17_019",
+                "FGL_CH17_020",
+                "FGL_CH17_021",
+                "FGL_CH17_022",
+                "FGL_CH17_023"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_17_014",
+                "BG_17_015",
+                "BG_17_016",
+                "BG_17_017",
+                "BG_17_018",
+                "BG_17_019"
+            ],
+            "Supporting_Text": "TEXT 14: Austerity of the body consists in worship of the Supreme Lord, the brāhmaṇas, the spiritual master, and superiors like the father and mother, and in cleanliness, simplicity, celibacy and nonviolence.\nTEXT 15: Austerity of speech consists in speaking words that are truthful, pleasing, beneficial, and not agitating to others, and also in regularly reciting Vedic literature.\nTEXT 16: And satisfaction, simplicity, gravity, self-control and purification of one’s existence are the austerities of the mind.\nTEXT 17: This threefold austerity, performed with transcendental faith by men not expecting material benefits but engaged only for the sake of the Supreme, is called austerity in goodness.\nTEXT 18: Penance performed out of pride and for the sake of gaining respect, honor and worship is said to be in the mode of passion. It is neither stable nor permanent.\nTEXT 19: Penance performed out of foolishness, with self-torture or to destroy or injure others, is said to be in the mode of ignorance."
+        },
+        {
+            "CPL_ID": "CPL_CH17_06",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Threefold Classification of Charity",
+            "Description": "Charity is classified according to motivation, time, place, recipient, and manner of giving. Selfless and properly directed charity is sattvic; charity motivated by return or reluctance is rajasic; and charity given without appropriate consideration or respect is tamasic.",
+            "Constituent_FGLs": [
+                "FGL_CH17_024",
+                "FGL_CH17_025",
+                "FGL_CH17_026"
+            ],
+            "Constituent_Count": 3,
+            "Supporting_Verse_IDs": [
+                "BG_17_020",
+                "BG_17_021",
+                "BG_17_022"
+            ],
+            "Supporting_Text": "TEXT 20: Charity given out of duty, without expectation of return, at the proper time and place, and to a worthy person is considered to be in the mode of goodness.\nTEXT 21: But charity performed with the expectation of some return, or with a desire for fruitive results, or in a grudging mood is said to be charity in the mode of passion.\nTEXT 22: And charity performed at an impure place, at an improper time, to unworthy persons, or without proper attention and respect is said to be in the mode of ignorance."
+        },
+        {
+            "CPL_ID": "CPL_CH17_07",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Spiritual Significance of Oṁ, Tat, and Sat in Transcendental Action",
+            "Description": "Oṁ, tat, and sat designate the Supreme Absolute Truth and provide a spiritual orientation for Vedic recitation, sacrifice, charity, and penance. Oṁ marks the commencement of scripturally regulated practices; tat directs action beyond fruitive motivation; and sat identifies the Absolute Truth, the performer, and works oriented toward pleasing the Supreme Person.",
+            "Constituent_FGLs": [
+                "FGL_CH17_027",
+                "FGL_CH17_028",
+                "FGL_CH17_029",
+                "FGL_CH17_030",
+                "FGL_CH17_031",
+                "FGL_CH17_032",
+                "FGL_CH17_033"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_17_023",
+                "BG_17_024",
+                "BG_17_025",
+                "BG_17_026",
+                "BG_17_027"
+            ],
+            "Supporting_Text": "TEXT 23: From the beginning of creation, the three words oṁ tat sat were used to indicate the Supreme Absolute Truth. These three symbolic representations were used by brāhmaṇas while chanting the hymns of the Vedas and during sacrifices for the satisfaction of the Supreme.\nTEXT 24: Therefore, transcendentalists undertaking performances of sacrifice, charity and penance in accordance with scriptural regulations begin always with oṁ, to attain the Supreme.\nTEXT 25: Without desiring fruitive results, one should perform various kinds of sacrifice, penance and charity with the word tat. The purpose of such transcendental activities is to get free from material entanglement.\nTEXTS 26-27: The Absolute Truth is the objective of devotional sacrifice, and it is indicated by the word sat. The performer of such sacrifice is also called sat, as are all works of sacrifice, penance and charity which, true to the absolute nature, are performed to please the Supreme Person, O son of Pṛthā."
+        },
+        {
+            "CPL_ID": "CPL_CH17_08",
+            "Chapter": 17,
+            "Canonical_Philosophical_Law": "Spiritual Impermanence of Actions Performed without Faith",
+            "Description": "Actions undertaken as sacrifice, charity, or penance without faith in the Supreme are designated as asat, are impermanent, and fail to provide meaningful benefit in this life or the next.",
+            "Constituent_FGLs": [
+                "FGL_CH17_034",
+                "FGL_CH17_035"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_17_028"
+            ],
+            "Supporting_Text": "TEXT 28: Anything done as sacrifice, charity or penance without faith in the Supreme, O son of Pṛthā, is impermanent. It is called asat and is useless both in this life and the next."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH17_001",
+            "CPL_ID": "CPL_CH17_01"
+        },
+        {
+            "FGL_ID": "FGL_CH17_002",
+            "CPL_ID": "CPL_CH17_01"
+        },
+        {
+            "FGL_ID": "FGL_CH17_003",
+            "CPL_ID": "CPL_CH17_01"
+        },
+        {
+            "FGL_ID": "FGL_CH17_004",
+            "CPL_ID": "CPL_CH17_02"
+        },
+        {
+            "FGL_ID": "FGL_CH17_005",
+            "CPL_ID": "CPL_CH17_02"
+        },
+        {
+            "FGL_ID": "FGL_CH17_006",
+            "CPL_ID": "CPL_CH17_02"
+        },
+        {
+            "FGL_ID": "FGL_CH17_007",
+            "CPL_ID": "CPL_CH17_02"
+        },
+        {
+            "FGL_ID": "FGL_CH17_008",
+            "CPL_ID": "CPL_CH17_03"
+        },
+        {
+            "FGL_ID": "FGL_CH17_009",
+            "CPL_ID": "CPL_CH17_03"
+        },
+        {
+            "FGL_ID": "FGL_CH17_010",
+            "CPL_ID": "CPL_CH17_03"
+        },
+        {
+            "FGL_ID": "FGL_CH17_011",
+            "CPL_ID": "CPL_CH17_03"
+        },
+        {
+            "FGL_ID": "FGL_CH17_012",
+            "CPL_ID": "CPL_CH17_03"
+        },
+        {
+            "FGL_ID": "FGL_CH17_013",
+            "CPL_ID": "CPL_CH17_03"
+        },
+        {
+            "FGL_ID": "FGL_CH17_014",
+            "CPL_ID": "CPL_CH17_04"
+        },
+        {
+            "FGL_ID": "FGL_CH17_015",
+            "CPL_ID": "CPL_CH17_04"
+        },
+        {
+            "FGL_ID": "FGL_CH17_016",
+            "CPL_ID": "CPL_CH17_04"
+        },
+        {
+            "FGL_ID": "FGL_CH17_017",
+            "CPL_ID": "CPL_CH17_05"
+        },
+        {
+            "FGL_ID": "FGL_CH17_018",
+            "CPL_ID": "CPL_CH17_05"
+        },
+        {
+            "FGL_ID": "FGL_CH17_019",
+            "CPL_ID": "CPL_CH17_05"
+        },
+        {
+            "FGL_ID": "FGL_CH17_020",
+            "CPL_ID": "CPL_CH17_05"
+        },
+        {
+            "FGL_ID": "FGL_CH17_021",
+            "CPL_ID": "CPL_CH17_05"
+        },
+        {
+            "FGL_ID": "FGL_CH17_022",
+            "CPL_ID": "CPL_CH17_05"
+        },
+        {
+            "FGL_ID": "FGL_CH17_023",
+            "CPL_ID": "CPL_CH17_05"
+        },
+        {
+            "FGL_ID": "FGL_CH17_024",
+            "CPL_ID": "CPL_CH17_06"
+        },
+        {
+            "FGL_ID": "FGL_CH17_025",
+            "CPL_ID": "CPL_CH17_06"
+        },
+        {
+            "FGL_ID": "FGL_CH17_026",
+            "CPL_ID": "CPL_CH17_06"
+        },
+        {
+            "FGL_ID": "FGL_CH17_027",
+            "CPL_ID": "CPL_CH17_07"
+        },
+        {
+            "FGL_ID": "FGL_CH17_028",
+            "CPL_ID": "CPL_CH17_07"
+        },
+        {
+            "FGL_ID": "FGL_CH17_029",
+            "CPL_ID": "CPL_CH17_07"
+        },
+        {
+            "FGL_ID": "FGL_CH17_030",
+            "CPL_ID": "CPL_CH17_07"
+        },
+        {
+            "FGL_ID": "FGL_CH17_031",
+            "CPL_ID": "CPL_CH17_07"
+        },
+        {
+            "FGL_ID": "FGL_CH17_032",
+            "CPL_ID": "CPL_CH17_07"
+        },
+        {
+            "FGL_ID": "FGL_CH17_033",
+            "CPL_ID": "CPL_CH17_07"
+        },
+        {
+            "FGL_ID": "FGL_CH17_034",
+            "CPL_ID": "CPL_CH17_08"
+        },
+        {
+            "FGL_ID": "FGL_CH17_035",
+            "CPL_ID": "CPL_CH17_08"
+        }
+    ]
+}

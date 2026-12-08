@@ -1,0 +1,2342 @@
+{
+    "Dataset": "GitaLawCorpus",
+    "Chapter": 18,
+    "Statistics": {
+        "Total_FGLs": 86,
+        "Total_CPLs": 14,
+        "Total_Mappings": 86,
+        "FGLs_with_Multiple_CPLs": 0,
+        "Singleton_CPLs": 1,
+        "Duplicate_Mappings_Removed": 0,
+        "Unmapped_FGLs": 0,
+        "Empty_CPLs": 0,
+        "FGL_Verse_Associations": 96,
+        "CPL_Verse_Associations": 77,
+        "Distinct_Supporting_Verses": 77
+    },
+    "Fine_Grained_Laws": [
+        {
+            "FGL_ID": "FGL_CH18_001",
+            "Chapter": 18,
+            "Candidate_Law": "Sannyāsa is the renunciation of activities motivated by material desire.",
+            "Condition_C": "When a person adopts the renounced order of life.",
+            "Relation_R": "Giving up activities based on material desire constitutes sannyāsa.",
+            "Effect_E": "The person's engagement in materially motivated activity is renounced.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_18_002"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: The giving up of activities that are based on material desire is what great learned men call the renounced order of life [sannyāsa]. And giving up the results of all activities is what the wise call renunciation [tyāga].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_002",
+            "Chapter": 18,
+            "Candidate_Law": "Tyāga is the renunciation of the fruits of all activities.",
+            "Condition_C": "When a person practices renunciation while continuing to perform activities.",
+            "Relation_R": "Giving up the results of activities constitutes tyāga.",
+            "Effect_E": "The person relinquishes attachment to the outcomes of action.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 2",
+            "Supporting_Verse_IDs": [
+                "BG_18_002"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: The giving up of activities that are based on material desire is what great learned men call the renounced order of life [sannyāsa]. And giving up the results of all activities is what the wise call renunciation [tyāga].",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_003",
+            "Chapter": 18,
+            "Candidate_Law": "Scholarly and scriptural traditions contain differing views about whether fruitive activities should be abandoned and whether sacrifice, charity, and penance should continue.",
+            "Condition_C": "When the principles governing renunciation are considered.",
+            "Relation_R": "Some learned persons regard fruitive activities as faulty and recommend their abandonment, whereas other sages maintain that sacrifice, charity, and penance should not be abandoned.",
+            "Effect_E": "The question of renunciation requires discrimination between activities that should be relinquished and those that should continue.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 3",
+            "Supporting_Verse_IDs": [
+                "BG_18_003"
+            ],
+            "Supporting_Text": "TEXT 3: Some learned men declare that all kinds of fruitive activities should be given up as faulty, yet other sages maintain that acts of sacrifice, charity and penance should never be abandoned.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_004",
+            "Chapter": 18,
+            "Candidate_Law": "Renunciation is classified into three kinds according to the modes of material nature.",
+            "Condition_C": "When renunciation is evaluated according to its underlying motivation and character.",
+            "Relation_R": "Renunciation is differentiated into three forms corresponding to goodness, passion, and ignorance.",
+            "Effect_E": "The nature of renunciation can be assessed through the three modes.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 4",
+            "Supporting_Verse_IDs": [
+                "BG_18_004"
+            ],
+            "Supporting_Text": "TEXT 4: O best of the Bhāratas, now hear My judgment about renunciation. O tiger among men, renunciation is declared in the scriptures to be of three kinds.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_005",
+            "Chapter": 18,
+            "Candidate_Law": "Sacrifice, charity, and penance should not be abandoned because these practices contribute to purification.",
+            "Condition_C": "When a person considers whether sacrifice, charity, and penance should be given up.",
+            "Relation_R": "These activities are prescribed to be continued because they purify even great souls.",
+            "Effect_E": "The practitioner retains spiritually purifying forms of activity.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 5",
+            "Supporting_Verse_IDs": [
+                "BG_18_005"
+            ],
+            "Supporting_Text": "TEXT 5: Acts of sacrifice, charity and penance are not to be given up; they must be performed. Indeed, sacrifice, charity and penance purify even the great souls.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_006",
+            "Chapter": 18,
+            "Candidate_Law": "Sacrifice, charity, and penance should be performed without attachment and without expectation of results.",
+            "Condition_C": "When a person undertakes sacrifice, charity, or penance.",
+            "Relation_R": "These activities should be performed as duties rather than as means of obtaining personal rewards.",
+            "Effect_E": "The person's religious activities become detached from material expectations.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 6",
+            "Supporting_Verse_IDs": [
+                "BG_18_006"
+            ],
+            "Supporting_Text": "TEXT 6: All these activities should be performed without attachment or any expectation of result. They should be performed as a matter of duty, O son of Pṛthā. That is My final opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_007",
+            "Chapter": 18,
+            "Candidate_Law": "Renouncing prescribed duties because of illusion is renunciation in the mode of ignorance.",
+            "Condition_C": "When a person abandons prescribed duties under the influence of delusion.",
+            "Relation_R": "Such abandonment is classified as tāmasic renunciation.",
+            "Effect_E": "The person's renunciation becomes an expression of ignorance rather than genuine spiritual detachment.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 7",
+            "Supporting_Verse_IDs": [
+                "BG_18_007"
+            ],
+            "Supporting_Text": "TEXT 7: Prescribed duties should never be renounced. If one gives up his prescribed duties because of illusion, such renunciation is said to be in the mode of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_008",
+            "Chapter": 18,
+            "Candidate_Law": "Renouncing prescribed duties because they are troublesome or cause bodily discomfort is renunciation in the mode of passion.",
+            "Condition_C": "When a person abandons prescribed duties out of fear of physical discomfort or because the duties appear burdensome.",
+            "Relation_R": "Such renunciation is classified as rājasika renunciation.",
+            "Effect_E": "The abandonment does not lead to the elevation associated with genuine renunciation.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 8",
+            "Supporting_Verse_IDs": [
+                "BG_18_008"
+            ],
+            "Supporting_Text": "TEXT 8: Anyone who gives up prescribed duties as troublesome or out of fear of bodily discomfort is said to have renounced in the mode of passion. Such action never leads to the elevation of renunciation.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_009",
+            "Chapter": 18,
+            "Candidate_Law": "Performing prescribed duty because it ought to be done, while relinquishing material association and attachment to its fruits, constitutes renunciation in the mode of goodness.",
+            "Condition_C": "When a person performs prescribed duty solely from a sense of obligation and gives up material attachment and expectation of results.",
+            "Relation_R": "Such duty-oriented and detached performance is classified as sāttvika renunciation.",
+            "Effect_E": "The person's renunciation becomes spiritually constructive.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 9",
+            "Supporting_Verse_IDs": [
+                "BG_18_009"
+            ],
+            "Supporting_Text": "TEXT 9: O Arjuna, when one performs his prescribed duty only because it ought to be done, and renounces all material association and all attachment to the fruit, his renunciation is said to be in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_010",
+            "Chapter": 18,
+            "Candidate_Law": "A person established in the mode of goodness neither hates inauspicious work nor becomes attached to auspicious work.",
+            "Condition_C": "When an intelligent person is established in sāttvika renunciation.",
+            "Relation_R": "The person maintains equanimity toward both inauspicious and auspicious work.",
+            "Effect_E": "The person remains free from doubt and emotional attachment concerning action.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 10",
+            "Supporting_Verse_IDs": [
+                "BG_18_010"
+            ],
+            "Supporting_Text": "TEXT 10: The intelligent renouncer situated in the mode of goodness, neither hateful of inauspicious work nor attached to auspicious work, has no doubts about work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_01"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_011",
+            "Chapter": 18,
+            "Candidate_Law": "An embodied living being cannot completely abandon all activities.",
+            "Condition_C": "When the condition of embodied existence is considered.",
+            "Relation_R": "Embodiment necessarily involves continued activity.",
+            "Effect_E": "Complete cessation of all activity is not possible for an embodied being.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_18_011"
+            ],
+            "Supporting_Text": "TEXT 11: It is indeed impossible for an embodied being to give up all activities. But he who renounces the fruits of action is called one who has truly renounced.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_012",
+            "Chapter": 18,
+            "Candidate_Law": "Renunciation of the fruits of action constitutes genuine renunciation for an embodied person.",
+            "Condition_C": "When an embodied person continues to act but relinquishes attachment to results.",
+            "Relation_R": "Renouncing the fruits of action is identified as true renunciation.",
+            "Effect_E": "The person becomes a genuine renouncer despite continuing to perform activities.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 11",
+            "Supporting_Verse_IDs": [
+                "BG_18_011"
+            ],
+            "Supporting_Text": "TEXT 11: It is indeed impossible for an embodied being to give up all activities. But he who renounces the fruits of action is called one who has truly renounced.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_013",
+            "Chapter": 18,
+            "Candidate_Law": "Non-renounced persons experience three kinds of fruits of action after death: desirable, undesirable, and mixed.",
+            "Condition_C": "When a person performs actions without adopting genuine renunciation.",
+            "Relation_R": "The results of such actions accrue after death in desirable, undesirable, or mixed forms.",
+            "Effect_E": "The person remains subject to the consequences of action beyond the present life.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_18_012"
+            ],
+            "Supporting_Text": "TEXT 12: For one who is not renounced, the threefold fruits of action – desirable, undesirable and mixed – accrue after death. But those who are in the renounced order of life have no such result to suffer or enjoy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_014",
+            "Chapter": 18,
+            "Candidate_Law": "Persons established in renunciation are not subject to the threefold fruits of action.",
+            "Condition_C": "When a person has genuinely renounced the fruits of action.",
+            "Relation_R": "The renounced person is not bound to experience the desirable, undesirable, or mixed results that accrue to the non-renounced.",
+            "Effect_E": "The person becomes free from the corresponding post-mortem consequences of action.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 12",
+            "Supporting_Verse_IDs": [
+                "BG_18_012"
+            ],
+            "Supporting_Text": "TEXT 12: For one who is not renounced, the threefold fruits of action – desirable, undesirable and mixed – accrue after death. But those who are in the renounced order of life have no such result to suffer or enjoy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_02"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_015",
+            "Chapter": 18,
+            "Candidate_Law": "Five factors contribute to the accomplishment of every action.",
+            "Condition_C": "When the causes underlying the performance of action are examined.",
+            "Relation_R": "The body, performer, senses, varieties of endeavor, and Supersoul constitute the five factors of action.",
+            "Effect_E": "The accomplishment of action is understood as dependent on multiple contributing factors.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 13-14",
+            "Supporting_Verse_IDs": [
+                "BG_18_013",
+                "BG_18_014"
+            ],
+            "Supporting_Text": "TEXT 13: O mighty-armed Arjuna, according to the Vedānta there are five causes for the accomplishment of all action. Now learn of these from Me.\nTEXT 14: The place of action [the body], the performer, the various senses, the many different kinds of endeavor, and ultimately the Supersoul – these are the five factors of action.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_016",
+            "Chapter": 18,
+            "Candidate_Law": "Actions performed through the body, mind, or speech, whether right or wrong, arise through the five factors of action.",
+            "Condition_C": "When a person performs an action through bodily, mental, or verbal means.",
+            "Relation_R": "The five factors collectively contribute to the accomplishment of both proper and improper actions.",
+            "Effect_E": "The causal structure of human action extends beyond the isolated individual.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 15",
+            "Supporting_Verse_IDs": [
+                "BG_18_015"
+            ],
+            "Supporting_Text": "TEXT 15: Whatever right or wrong action a man performs by body, mind or speech is caused by these five factors.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_017",
+            "Chapter": 18,
+            "Candidate_Law": "A person who considers the self to be the sole doer without recognizing the five factors of action lacks true understanding.",
+            "Condition_C": "When a person attributes an action exclusively to the individual self.",
+            "Relation_R": "Failure to consider the five contributing factors produces an incomplete understanding of agency.",
+            "Effect_E": "The person becomes mistaken about the actual nature of action and its causes.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 16",
+            "Supporting_Verse_IDs": [
+                "BG_18_016"
+            ],
+            "Supporting_Text": "TEXT 16: Therefore one who thinks himself the only doer, not considering the five factors, is certainly not very intelligent and cannot see things as they are.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_018",
+            "Chapter": 18,
+            "Candidate_Law": "Absence of false ego and freedom from entangled intelligence enable a person to act without becoming bound by the action.",
+            "Condition_C": "When a person is free from false ego and possesses intelligence that is not materially entangled.",
+            "Relation_R": "The absence of egoistic identification changes the relationship between the performer and the action.",
+            "Effect_E": "The person is not bound by the action, even when performing an externally severe act.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 17",
+            "Supporting_Verse_IDs": [
+                "BG_18_017"
+            ],
+            "Supporting_Text": "TEXT 17: One who is not motivated by false ego, whose intelligence is not entangled, though he kills men in this world, does not kill. Nor is he bound by his actions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_019",
+            "Chapter": 18,
+            "Candidate_Law": "Knowledge, the object of knowledge, and the knower are the three factors that motivate action.",
+            "Condition_C": "When the motivational structure of action is analyzed.",
+            "Relation_R": "Knowledge, its object, and the knower constitute the three motivating factors.",
+            "Effect_E": "The cognitive basis of action becomes identifiable.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_18_018"
+            ],
+            "Supporting_Text": "TEXT 18: Knowledge, the object of knowledge, and the knower are the three factors that motivate action; the senses, the work and the doer are the three constituents of action.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_020",
+            "Chapter": 18,
+            "Candidate_Law": "The senses, the work, and the doer are the three constituents of action.",
+            "Condition_C": "When the execution structure of action is analyzed.",
+            "Relation_R": "The senses, the activity performed, and the performer constitute the three components of action.",
+            "Effect_E": "The operational structure of action becomes identifiable.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 18",
+            "Supporting_Verse_IDs": [
+                "BG_18_018"
+            ],
+            "Supporting_Text": "TEXT 18: Knowledge, the object of knowledge, and the knower are the three factors that motivate action; the senses, the work and the doer are the three constituents of action.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_03"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_021",
+            "Chapter": 18,
+            "Candidate_Law": "Knowledge, action, and the performer each have three forms according to the modes of material nature.",
+            "Condition_C": "When knowledge, activity, and agency are examined through the three modes.",
+            "Relation_R": "Goodness, passion, and ignorance produce three corresponding classifications of knowledge, action, and performer.",
+            "Effect_E": "These three dimensions of human conduct can be analyzed according to their modal character.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 19",
+            "Supporting_Verse_IDs": [
+                "BG_18_019"
+            ],
+            "Supporting_Text": "TEXT 19: According to the three different modes of material nature, there are three kinds of knowledge, action and performer of action. Now hear of them from Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_022",
+            "Chapter": 18,
+            "Candidate_Law": "Knowledge that perceives one undivided spiritual nature in all living entities despite their diverse forms is knowledge in the mode of goodness.",
+            "Condition_C": "When a person perceives the same spiritual nature in living entities with different bodily forms.",
+            "Relation_R": "Such knowledge recognizes underlying spiritual unity amid apparent material diversity.",
+            "Effect_E": "The person's understanding becomes universal and grounded in spiritual unity.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 20",
+            "Supporting_Verse_IDs": [
+                "BG_18_020"
+            ],
+            "Supporting_Text": "TEXT 20: That knowledge by which one undivided spiritual nature is seen in all living entities, though they are divided into innumerable forms, you should understand to be in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_023",
+            "Chapter": 18,
+            "Candidate_Law": "Knowledge that perceives living entities as fundamentally different in their different bodies is knowledge in the mode of passion.",
+            "Condition_C": "When a person understands living entities primarily through their distinct bodily forms and differences.",
+            "Relation_R": "Such knowledge emphasizes differentiation among embodied beings.",
+            "Effect_E": "The person's understanding remains centered on material distinctions.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 21",
+            "Supporting_Verse_IDs": [
+                "BG_18_021"
+            ],
+            "Supporting_Text": "TEXT 21: That knowledge by which one sees that in every different body there is a different type of living entity you should understand to be in the mode of passion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_024",
+            "Chapter": 18,
+            "Candidate_Law": "Knowledge that attaches to one limited activity as the whole of reality without understanding the truth is knowledge in the mode of ignorance.",
+            "Condition_C": "When a person becomes attached to a narrow form of work and lacks understanding of its wider truth.",
+            "Relation_R": "Such restricted and insignificant understanding is classified as tāmasic knowledge.",
+            "Effect_E": "The person's knowledge remains fragmented, narrow, and deluded.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 22",
+            "Supporting_Verse_IDs": [
+                "BG_18_022"
+            ],
+            "Supporting_Text": "TEXT 22: And that knowledge by which one is attached to one kind of work as the all in all, without knowledge of the truth, and which is very meager, is said to be in the mode of darkness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_025",
+            "Chapter": 18,
+            "Candidate_Law": "Action performed according to regulation, without attachment, attraction, hatred, or desire for results, is action in the mode of goodness.",
+            "Condition_C": "When a person performs regulated action without personal attachment or expectation of fruitive results.",
+            "Relation_R": "Such disciplined and detached activity is classified as sāttvika action.",
+            "Effect_E": "The person's action remains ethically and spiritually regulated.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 23",
+            "Supporting_Verse_IDs": [
+                "BG_18_023"
+            ],
+            "Supporting_Text": "TEXT 23: That action which is regulated and which is performed without attachment, without love or hatred, and without desire for fruitive results is said to be in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_026",
+            "Chapter": 18,
+            "Candidate_Law": "Action performed with great effort to satisfy personal desires and motivated by false ego is action in the mode of passion.",
+            "Condition_C": "When a person performs action through intense effort for personal gratification and under false ego.",
+            "Relation_R": "Self-centered desire and egoistic motivation characterize rājasika action.",
+            "Effect_E": "The person's activity becomes driven by personal ambition and gratification.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 24",
+            "Supporting_Verse_IDs": [
+                "BG_18_024"
+            ],
+            "Supporting_Text": "TEXT 24: But action performed with great effort by one seeking to gratify his desires, and enacted from a sense of false ego, is called action in the mode of passion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_027",
+            "Chapter": 18,
+            "Candidate_Law": "Action performed in illusion, against scriptural injunctions, and without concern for bondage or harm to others is action in the mode of ignorance.",
+            "Condition_C": "When a person acts under delusion and disregards scriptural guidance, future consequences, and the suffering caused to others.",
+            "Relation_R": "Such irresponsible and harmful activity is classified as tāmasic action.",
+            "Effect_E": "The action becomes a source of danger, harm, and potential bondage.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 25",
+            "Supporting_Verse_IDs": [
+                "BG_18_025"
+            ],
+            "Supporting_Text": "TEXT 25: That action performed in illusion, in disregard of scriptural injunctions, and without concern for future bondage or for violence or distress caused to others is said to be in the mode of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_028",
+            "Chapter": 18,
+            "Candidate_Law": "A worker who performs duty without attachment to material modes or false ego, with determination and enthusiasm, and with equanimity toward success and failure is a worker in the mode of goodness.",
+            "Condition_C": "When a person performs duty with determination and enthusiasm while remaining free from false ego and attachment to success or failure.",
+            "Relation_R": "Such a disciplined and equanimous performer is classified as a sāttvika worker.",
+            "Effect_E": "The person's work becomes steady and detached from fluctuations of outcome.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 26",
+            "Supporting_Verse_IDs": [
+                "BG_18_026"
+            ],
+            "Supporting_Text": "TEXT 26: One who performs his duty without association with the modes of material nature, without false ego, with great determination and enthusiasm, and without wavering in success or failure is said to be a worker in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_029",
+            "Chapter": 18,
+            "Candidate_Law": "A worker attached to work and its fruits, greedy, envious, impure, and affected by joy and sorrow is a worker in the mode of passion.",
+            "Condition_C": "When a person performs work with attachment to results and is governed by greed, envy, impurity, and emotional fluctuation.",
+            "Relation_R": "These characteristics define a rājasika performer.",
+            "Effect_E": "The person's work and mental condition become dependent on material rewards and changing circumstances.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 27",
+            "Supporting_Verse_IDs": [
+                "BG_18_027"
+            ],
+            "Supporting_Text": "TEXT 27: The worker who is attached to work and the fruits of work, desiring to enjoy those fruits, and who is greedy, always envious, impure, and moved by joy and sorrow, is said to be in the mode of passion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_030",
+            "Chapter": 18,
+            "Candidate_Law": "A worker who acts against scriptural injunctions and is materialistic, obstinate, deceitful, insulting, lazy, morose, and procrastinating is a worker in the mode of ignorance.",
+            "Condition_C": "When a person's work is characterized by disregard for scripture and by the listed destructive dispositions.",
+            "Relation_R": "These qualities define a tāmasika performer.",
+            "Effect_E": "The person's conduct becomes irresponsible, obstructive, and spiritually degraded.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 28",
+            "Supporting_Verse_IDs": [
+                "BG_18_028"
+            ],
+            "Supporting_Text": "TEXT 28: The worker who is always engaged in work against the injunctions of the scripture, who is materialistic, obstinate, cheating and expert in insulting others, and who is lazy, always morose and procrastinating is said to be a worker in the mode of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_04"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_031",
+            "Chapter": 18,
+            "Candidate_Law": "Understanding is classified into three kinds according to the modes of material nature.",
+            "Condition_C": "When the capacity to distinguish and interpret duty, consequences, and reality is considered.",
+            "Relation_R": "The modes of goodness, passion, and ignorance produce three kinds of understanding.",
+            "Effect_E": "The quality of a person's discernment can be evaluated through the three modes.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 29",
+            "Supporting_Verse_IDs": [
+                "BG_18_029"
+            ],
+            "Supporting_Text": "TEXT 29: O winner of wealth, now please listen as I tell you in detail of the different kinds of understanding and determination, according to the three modes of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_032",
+            "Chapter": 18,
+            "Candidate_Law": "Understanding that distinguishes duty from non-duty, fear from fearlessness, and bondage from liberation is understanding in the mode of goodness.",
+            "Condition_C": "When a person accurately discriminates between appropriate and inappropriate action, danger and safety, and bondage and liberation.",
+            "Relation_R": "Such discriminative understanding is classified as sāttvika intelligence.",
+            "Effect_E": "The person becomes capable of sound moral and spiritual judgment.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 30",
+            "Supporting_Verse_IDs": [
+                "BG_18_030"
+            ],
+            "Supporting_Text": "TEXT 30: O son of Pṛthā, that understanding by which one knows what ought to be done and what ought not to be done, what is to be feared and what is not to be feared, what is binding and what is liberating, is in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_033",
+            "Chapter": 18,
+            "Candidate_Law": "Understanding that cannot distinguish religion from irreligion or proper action from improper action is understanding in the mode of passion.",
+            "Condition_C": "When a person's discernment is unable to distinguish religious from irreligious conduct and appropriate from inappropriate action.",
+            "Relation_R": "Such impaired discrimination is classified as rājasika understanding.",
+            "Effect_E": "The person's moral judgment becomes unreliable.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 31",
+            "Supporting_Verse_IDs": [
+                "BG_18_031"
+            ],
+            "Supporting_Text": "TEXT 31: O son of Pṛthā, that understanding which cannot distinguish between religion and irreligion, between action that should be done and action that should not be done, is in the mode of passion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_034",
+            "Chapter": 18,
+            "Candidate_Law": "Understanding that mistakes irreligion for religion and religion for irreligion under the influence of illusion is understanding in the mode of ignorance.",
+            "Condition_C": "When a person is governed by illusion and reverses the distinction between religious and irreligious conduct.",
+            "Relation_R": "Such inverted and misguided understanding is classified as tāmasika intelligence.",
+            "Effect_E": "The person persistently follows an erroneous course of action.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 32",
+            "Supporting_Verse_IDs": [
+                "BG_18_032"
+            ],
+            "Supporting_Text": "TEXT 32: That understanding which considers irreligion to be religion and religion to be irreligion, under the spell of illusion and darkness, and strives always in the wrong direction, O Pārtha, is in the mode of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_035",
+            "Chapter": 18,
+            "Candidate_Law": "Determination that remains unbreakable through yoga practice and controls the activities of mind, life, and senses is determination in the mode of goodness.",
+            "Condition_C": "When a person sustains steadfast determination through disciplined yoga practice.",
+            "Relation_R": "Such determination regulates the mind, vital functions, and senses without wavering.",
+            "Effect_E": "The person develops stable inner control and spiritual discipline.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 33",
+            "Supporting_Verse_IDs": [
+                "BG_18_033"
+            ],
+            "Supporting_Text": "TEXT 33: O son of Pṛthā, that determination which is unbreakable, which is sustained with steadfastness by yoga practice, and which thus controls the activities of the mind, life and senses is determination in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_036",
+            "Chapter": 18,
+            "Candidate_Law": "Determination that remains attached to fruitive results in religion, economic development, and sense gratification is determination in the mode of passion.",
+            "Condition_C": "When a person persistently pursues material results through religious, economic, or sensory activities.",
+            "Relation_R": "Such attachment to fruitive objectives characterizes rājasika determination.",
+            "Effect_E": "The person's resolve remains directed toward material achievement and enjoyment.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 34",
+            "Supporting_Verse_IDs": [
+                "BG_18_034"
+            ],
+            "Supporting_Text": "TEXT 34: But that determination by which one holds fast to fruitive results in religion, economic development and sense gratification is of the nature of passion, O Arjuna.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_037",
+            "Chapter": 18,
+            "Candidate_Law": "Determination that sustains dreaming, fear, lamentation, moroseness, and illusion is determination in the mode of ignorance.",
+            "Condition_C": "When a person's resolve remains confined to delusive and debilitating mental conditions.",
+            "Relation_R": "Such unintelligent persistence is classified as tāmasika determination.",
+            "Effect_E": "The person's determination fails to support constructive or spiritual progress.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 35",
+            "Supporting_Verse_IDs": [
+                "BG_18_035"
+            ],
+            "Supporting_Text": "TEXT 35: And that determination which cannot go beyond dreaming, fearfulness, lamentation, moroseness and illusion – such unintelligent determination, O son of Pṛthā, is in the mode of darkness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_038",
+            "Chapter": 18,
+            "Candidate_Law": "Happiness experienced by the conditioned soul is classified into three kinds according to the modes of material nature.",
+            "Condition_C": "When the nature and consequences of experienced happiness are examined.",
+            "Relation_R": "Goodness, passion, and ignorance give rise to three distinct kinds of happiness.",
+            "Effect_E": "The quality of happiness can be understood through its relationship with the modes.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 36",
+            "Supporting_Verse_IDs": [
+                "BG_18_036"
+            ],
+            "Supporting_Text": "TEXT 36: O best of the Bhāratas, now please hear from Me about the three kinds of happiness by which the conditioned soul enjoys, and by which he sometimes comes to the end of all distress.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_039",
+            "Chapter": 18,
+            "Candidate_Law": "Happiness that initially resembles poison but ultimately resembles nectar and awakens self-realization is happiness in the mode of goodness.",
+            "Condition_C": "When a person undergoes an initially difficult experience that ultimately awakens self-realization.",
+            "Relation_R": "The eventual spiritual benefit transforms the initial difficulty into enduring happiness.",
+            "Effect_E": "The person attains happiness associated with self-realization.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 37",
+            "Supporting_Verse_IDs": [
+                "BG_18_037"
+            ],
+            "Supporting_Text": "TEXT 37: That which in the beginning may be just like poison but at the end is just like nectar and which awakens one to self-realization is said to be happiness in the mode of goodness.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_040",
+            "Chapter": 18,
+            "Candidate_Law": "Happiness derived from contact between the senses and their objects is happiness in the mode of passion.",
+            "Condition_C": "When a person experiences pleasure through sensory contact with material objects.",
+            "Relation_R": "Sensory contact produces happiness that initially appears like nectar but ultimately becomes like poison.",
+            "Effect_E": "The person experiences temporary pleasure followed by adverse consequences.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 38",
+            "Supporting_Verse_IDs": [
+                "BG_18_038"
+            ],
+            "Supporting_Text": "TEXT 38: That happiness which is derived from contact of the senses with their objects and which appears like nectar at first but poison at the end is said to be of the nature of passion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_041",
+            "Chapter": 18,
+            "Candidate_Law": "Happiness arising from sleep, laziness, and illusion, and remaining opposed to self-realization, is happiness in the mode of ignorance.",
+            "Condition_C": "When a person's pleasure arises from sleep, inactivity, and delusion.",
+            "Relation_R": "Such pleasure produces continuing ignorance rather than awakening to self-realization.",
+            "Effect_E": "The person remains deluded and spiritually unawakened.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 39",
+            "Supporting_Verse_IDs": [
+                "BG_18_039"
+            ],
+            "Supporting_Text": "TEXT 39: And that happiness which is blind to self-realization, which is delusion from beginning to end and which arises from sleep, laziness and illusion is said to be of the nature of ignorance.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_05"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_042",
+            "Chapter": 18,
+            "Candidate_Law": "No being in the material worlds, including higher planetary systems, is free from the three modes born of material nature.",
+            "Condition_C": "When the condition of beings throughout material existence is considered.",
+            "Relation_R": "All beings within the material domain remain subject to the three modes.",
+            "Effect_E": "Material existence is characterized by universal conditioning through the modes.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 40",
+            "Supporting_Verse_IDs": [
+                "BG_18_040"
+            ],
+            "Supporting_Text": "TEXT 40: There is no being existing, either here or among the demigods in the higher planetary systems, which is freed from these three modes born of material nature.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_043",
+            "Chapter": 18,
+            "Candidate_Law": "The four social and occupational classes are distinguished by qualities arising from their respective natures under the material modes.",
+            "Condition_C": "When social and occupational differentiation is considered in relation to individual nature.",
+            "Relation_R": "The qualities arising from conditioned nature distinguish brāhmaṇas, kṣatriyas, vaiśyas, and śūdras.",
+            "Effect_E": "Social and occupational roles are differentiated according to qualities of nature.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 41",
+            "Supporting_Verse_IDs": [
+                "BG_18_041"
+            ],
+            "Supporting_Text": "TEXT 41: Brāhmaṇas, kṣatriyas, vaiśyas and śūdras are distinguished by the qualities born of their own natures in accordance with the material modes, O chastiser of the enemy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_044",
+            "Chapter": 18,
+            "Candidate_Law": "Peacefulness, self-control, austerity, purity, tolerance, honesty, knowledge, wisdom, and religiousness are the natural qualities of brāhmaṇas.",
+            "Condition_C": "When a person performs work according to the qualities associated with the brāhmaṇa disposition.",
+            "Relation_R": "These intellectual, ethical, and spiritual qualities characterize brāhmaṇa work.",
+            "Effect_E": "The person's occupational conduct expresses the qualities associated with the brāhmaṇa disposition.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 42",
+            "Supporting_Verse_IDs": [
+                "BG_18_042"
+            ],
+            "Supporting_Text": "TEXT 42: Peacefulness, self-control, austerity, purity, tolerance, honesty, knowledge, wisdom and religiousness – these are the natural qualities by which the brāhmaṇas work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_045",
+            "Chapter": 18,
+            "Candidate_Law": "Heroism, power, determination, resourcefulness, courage in battle, generosity, and leadership are the natural qualities of kṣatriyas.",
+            "Condition_C": "When a person performs work according to the qualities associated with the kṣatriya disposition.",
+            "Relation_R": "These qualities characterize the work and responsibilities of kṣatriyas.",
+            "Effect_E": "The person's occupational conduct expresses the kṣatriya disposition.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 43",
+            "Supporting_Verse_IDs": [
+                "BG_18_043"
+            ],
+            "Supporting_Text": "TEXT 43: Heroism, power, determination, resourcefulness, courage in battle, generosity and leadership are the natural qualities of work for the kṣatriyas.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_046",
+            "Chapter": 18,
+            "Candidate_Law": "Farming, cow protection, and business constitute the natural work of vaiśyas, while labor and service constitute the natural work of śūdras.",
+            "Condition_C": "When occupational duties are considered according to the dispositions described for vaiśyas and śūdras.",
+            "Relation_R": "Farming, cow protection, and commerce are associated with vaiśya work, whereas labor and service are associated with śūdra work.",
+            "Effect_E": "The occupational functions of these two classes are distinguished.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 44",
+            "Supporting_Verse_IDs": [
+                "BG_18_044"
+            ],
+            "Supporting_Text": "TEXT 44: Farming, cow protection and business are the natural work for the vaiśyas, and for the śūdras there are labor and service to others.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_06"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_047",
+            "Chapter": 18,
+            "Candidate_Law": "A person can attain perfection by following work suited to that person's own qualities.",
+            "Condition_C": "When a person performs work in accordance with their natural qualities.",
+            "Relation_R": "Such work provides a path through which the person can attain perfection.",
+            "Effect_E": "The person can progress toward perfection through the performance of appropriate work.",
+            "Relation_Nature": "Teleological",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 45",
+            "Supporting_Verse_IDs": [
+                "BG_18_045"
+            ],
+            "Supporting_Text": "TEXT 45: By following his qualities of work, every man can become perfect. Now please hear from Me how this can be done.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_048",
+            "Chapter": 18,
+            "Candidate_Law": "Performing one's own work as worship of the all-pervading Lord, the source of all beings, leads to perfection.",
+            "Condition_C": "When a person performs their own work with the intention of worshiping the Lord.",
+            "Relation_R": "Work becomes a means of worship when directed toward the all-pervading source of all beings.",
+            "Effect_E": "The person attains perfection through the spiritualization of occupational activity.",
+            "Relation_Nature": "Teleological",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 46",
+            "Supporting_Verse_IDs": [
+                "BG_18_046"
+            ],
+            "Supporting_Text": "TEXT 46: By worship of the Lord, who is the source of all beings and who is all-pervading, a man can attain perfection through performing his own work.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_049",
+            "Chapter": 18,
+            "Candidate_Law": "Performing one's own occupation imperfectly is preferable to performing another person's occupation perfectly.",
+            "Condition_C": "When a person must choose between work suited to their own nature and work belonging to another's nature.",
+            "Relation_R": "One's own occupation is preferable even when performed imperfectly.",
+            "Effect_E": "The person should remain oriented toward work appropriate to their own nature.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 47",
+            "Supporting_Verse_IDs": [
+                "BG_18_047"
+            ],
+            "Supporting_Text": "TEXT 47: It is better to engage in one’s own occupation, even though one may perform it imperfectly, than to accept another’s occupation and perform it perfectly. Duties prescribed according to one’s nature are never affected by sinful reactions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_050",
+            "Chapter": 18,
+            "Candidate_Law": "Duties prescribed according to one's own nature are not affected by sinful reactions.",
+            "Condition_C": "When a person performs duties prescribed according to their own nature.",
+            "Relation_R": "Such duties are distinguished from the sinful consequences associated with inappropriate occupational action.",
+            "Effect_E": "The person can perform nature-based duties without incurring the stated sinful reaction.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 47",
+            "Supporting_Verse_IDs": [
+                "BG_18_047"
+            ],
+            "Supporting_Text": "TEXT 47: It is better to engage in one’s own occupation, even though one may perform it imperfectly, than to accept another’s occupation and perform it perfectly. Duties prescribed according to one’s nature are never affected by sinful reactions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_051",
+            "Chapter": 18,
+            "Candidate_Law": "Every undertaking is accompanied by some imperfection, just as fire is covered by smoke.",
+            "Condition_C": "When the nature of action and practical endeavor is considered.",
+            "Relation_R": "Some fault or imperfection accompanies every undertaking.",
+            "Effect_E": "The presence of imperfection is recognized as an inherent feature of action.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 48",
+            "Supporting_Verse_IDs": [
+                "BG_18_048"
+            ],
+            "Supporting_Text": "TEXT 48: Every endeavor is covered by some fault, just as fire is covered by smoke. Therefore one should not give up the work born of his nature, O son of Kuntī, even if such work is full of fault.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_052",
+            "Chapter": 18,
+            "Candidate_Law": "A person should not abandon work arising from their own nature merely because it contains imperfections.",
+            "Condition_C": "When a person's natural work is accompanied by some fault.",
+            "Relation_R": "The unavoidable presence of imperfection is not sufficient reason to abandon one's nature-based duty.",
+            "Effect_E": "The person continues appropriate work despite its limitations.",
+            "Relation_Nature": "Normative",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 48",
+            "Supporting_Verse_IDs": [
+                "BG_18_048"
+            ],
+            "Supporting_Text": "TEXT 48: Every endeavor is covered by some fault, just as fire is covered by smoke. Therefore one should not give up the work born of his nature, O son of Kuntī, even if such work is full of fault.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_053",
+            "Chapter": 18,
+            "Candidate_Law": "Self-control, nonattachment, and disregard for material enjoyment enable the attainment of the highest freedom from the reactions of action through renunciation.",
+            "Condition_C": "When a person practices renunciation with self-control and detachment from material enjoyment.",
+            "Relation_R": "Such disciplined renunciation enables freedom from the reactions of action.",
+            "Effect_E": "The person approaches the highest perfection of freedom from karmic reaction.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 49",
+            "Supporting_Verse_IDs": [
+                "BG_18_049"
+            ],
+            "Supporting_Text": "TEXT 49: One who is self-controlled and unattached and who disregards all material enjoyments can obtain, by practice of renunciation, the highest perfect stage of freedom from reaction.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_07"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_054",
+            "Chapter": 18,
+            "Candidate_Law": "Attainment of the perfection associated with renunciation provides the basis for progressing toward the supreme perfection of Brahman.",
+            "Condition_C": "When a person has achieved the perfection of renunciation.",
+            "Relation_R": "This attained perfection serves as the basis for reaching the supreme stage of Brahman and highest knowledge.",
+            "Effect_E": "The person progresses toward Brahman realization.",
+            "Relation_Nature": "Teleological",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 50",
+            "Supporting_Verse_IDs": [
+                "BG_18_050"
+            ],
+            "Supporting_Text": "TEXT 50: O son of Kuntī, learn from Me how one who has achieved this perfection can attain to the supreme perfectional stage, Brahman, the stage of highest knowledge, by acting in the way I shall now summarize.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_055",
+            "Chapter": 18,
+            "Candidate_Law": "Purified intelligence and determined control of the mind are conditions for attaining self-realization.",
+            "Condition_C": "When a person seeks the position of self-realization.",
+            "Relation_R": "Purification of intelligence and determined mental control form part of the required spiritual discipline.",
+            "Effect_E": "The person becomes prepared for self-realization.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 51-53",
+            "Supporting_Verse_IDs": [
+                "BG_18_051",
+                "BG_18_052",
+                "BG_18_053"
+            ],
+            "Supporting_Text": "TEXTS 51-53: Being purified by his intelligence and controlling the mind with determination, giving up the objects of sense gratification, being freed from attachment and hatred, one who lives in a secluded place, who eats little, who controls his body, mind and power of speech, who is always in trance and who is detached, free from false ego, false strength, false pride, lust, anger, and acceptance of material things, free from false proprietorship, and peaceful – such a person is certainly elevated to the position of self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_056",
+            "Chapter": 18,
+            "Candidate_Law": "Renunciation of sense objects, attachment, and hatred contributes to spiritual elevation.",
+            "Condition_C": "When a person seeks self-realization through disciplined renunciation.",
+            "Relation_R": "Giving up sense-oriented attachment and hatred reduces material entanglement.",
+            "Effect_E": "The person progresses toward self-realization.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 51-53",
+            "Supporting_Verse_IDs": [
+                "BG_18_051",
+                "BG_18_052",
+                "BG_18_053"
+            ],
+            "Supporting_Text": "TEXTS 51-53: Being purified by his intelligence and controlling the mind with determination, giving up the objects of sense gratification, being freed from attachment and hatred, one who lives in a secluded place, who eats little, who controls his body, mind and power of speech, who is always in trance and who is detached, free from false ego, false strength, false pride, lust, anger, and acceptance of material things, free from false proprietorship, and peaceful – such a person is certainly elevated to the position of self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_057",
+            "Chapter": 18,
+            "Candidate_Law": "Seclusion, moderation in eating, and control of body, mind, and speech form part of the discipline leading to self-realization.",
+            "Condition_C": "When a person undertakes the disciplined practices described for attaining spiritual perfection.",
+            "Relation_R": "Seclusion, moderate eating, and regulation of bodily, mental, and verbal activity support spiritual discipline.",
+            "Effect_E": "The person develops conditions conducive to self-realization.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 51-53",
+            "Supporting_Verse_IDs": [
+                "BG_18_051",
+                "BG_18_052",
+                "BG_18_053"
+            ],
+            "Supporting_Text": "TEXTS 51-53: Being purified by his intelligence and controlling the mind with determination, giving up the objects of sense gratification, being freed from attachment and hatred, one who lives in a secluded place, who eats little, who controls his body, mind and power of speech, who is always in trance and who is detached, free from false ego, false strength, false pride, lust, anger, and acceptance of material things, free from false proprietorship, and peaceful – such a person is certainly elevated to the position of self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_058",
+            "Chapter": 18,
+            "Candidate_Law": "Continuous absorption in trance and freedom from false ego, pride, lust, anger, and possessiveness contribute to self-realization.",
+            "Condition_C": "When a person cultivates sustained spiritual absorption and relinquishes egoistic and materialistic dispositions.",
+            "Relation_R": "Such discipline and detachment support elevation to the position of self-realization.",
+            "Effect_E": "The person becomes spiritually elevated.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXTS 51-53",
+            "Supporting_Verse_IDs": [
+                "BG_18_051",
+                "BG_18_052",
+                "BG_18_053"
+            ],
+            "Supporting_Text": "TEXTS 51-53: Being purified by his intelligence and controlling the mind with determination, giving up the objects of sense gratification, being freed from attachment and hatred, one who lives in a secluded place, who eats little, who controls his body, mind and power of speech, who is always in trance and who is detached, free from false ego, false strength, false pride, lust, anger, and acceptance of material things, free from false proprietorship, and peaceful – such a person is certainly elevated to the position of self-realization.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_059",
+            "Chapter": 18,
+            "Candidate_Law": "A person situated in the realized state of Brahman becomes fully joyful and free from lamentation and desire.",
+            "Condition_C": "When a person becomes transcendentally situated and realizes the Supreme Brahman.",
+            "Relation_R": "Brahman realization is associated with spiritual joy and freedom from lamentation and material desire.",
+            "Effect_E": "The person attains a state of inner fulfillment and freedom from material longing.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 54",
+            "Supporting_Verse_IDs": [
+                "BG_18_054"
+            ],
+            "Supporting_Text": "TEXT 54: One who is thus transcendentally situated at once realizes the Supreme Brahman and becomes fully joyful. He never laments or desires to have anything. He is equally disposed toward every living entity. In that state he attains pure devotional service unto Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_060",
+            "Chapter": 18,
+            "Candidate_Law": "A person situated in Brahman realization becomes equally disposed toward all living entities.",
+            "Condition_C": "When a person attains the realized state of Brahman.",
+            "Relation_R": "Spiritual realization produces an impartial disposition toward all living beings.",
+            "Effect_E": "The person's outlook becomes characterized by universal equanimity.",
+            "Relation_Nature": "Causal",
+            "Domain": "Ethical",
+            "Supporting_Verse_Reference": "TEXT 54",
+            "Supporting_Verse_IDs": [
+                "BG_18_054"
+            ],
+            "Supporting_Text": "TEXT 54: One who is thus transcendentally situated at once realizes the Supreme Brahman and becomes fully joyful. He never laments or desires to have anything. He is equally disposed toward every living entity. In that state he attains pure devotional service unto Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_061",
+            "Chapter": 18,
+            "Candidate_Law": "One who attains the realized state of Brahman enters into pure devotional service to the Supreme Lord.",
+            "Condition_C": "When a person becomes transcendentally situated and realizes Brahman.",
+            "Relation_R": "The realized state culminates in pure devotional service to the Lord.",
+            "Effect_E": "The person attains pure devotional engagement.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 54",
+            "Supporting_Verse_IDs": [
+                "BG_18_054"
+            ],
+            "Supporting_Text": "TEXT 54: One who is thus transcendentally situated at once realizes the Supreme Brahman and becomes fully joyful. He never laments or desires to have anything. He is equally disposed toward every living entity. In that state he attains pure devotional service unto Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_08"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_062",
+            "Chapter": 18,
+            "Candidate_Law": "The Supreme Personality of Godhead can be understood as He is only through devotional service.",
+            "Condition_C": "When a person seeks to know the Supreme Lord in His true identity.",
+            "Relation_R": "Devotional service is the means through which the Lord's true nature can be understood.",
+            "Effect_E": "The person gains genuine knowledge of the Supreme Personality of Godhead.",
+            "Relation_Nature": "Epistemic",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 55",
+            "Supporting_Verse_IDs": [
+                "BG_18_055"
+            ],
+            "Supporting_Text": "TEXT 55: One can understand Me as I am, as the Supreme Personality of Godhead, only by devotional service. And when one is in full consciousness of Me by such devotion, he can enter into the kingdom of God.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_063",
+            "Chapter": 18,
+            "Candidate_Law": "Full consciousness of the Supreme Lord through devotion enables entry into the kingdom of God.",
+            "Condition_C": "When a person knows the Lord through devotional service and remains fully conscious of Him.",
+            "Relation_R": "Such devotional consciousness enables entry into the Lord's kingdom.",
+            "Effect_E": "The devotee attains the divine destination.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 55",
+            "Supporting_Verse_IDs": [
+                "BG_18_055"
+            ],
+            "Supporting_Text": "TEXT 55: One can understand Me as I am, as the Supreme Personality of Godhead, only by devotional service. And when one is in full consciousness of Me by such devotion, he can enter into the kingdom of God.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_064",
+            "Chapter": 18,
+            "Candidate_Law": "A pure devotee engaged in diverse activities under the protection of the Lord reaches the eternal and imperishable abode by divine grace.",
+            "Condition_C": "When a pure devotee remains engaged in activities while taking shelter of the Lord.",
+            "Relation_R": "The Lord's protection and grace enable the devotee to attain the eternal abode.",
+            "Effect_E": "The devotee reaches the imperishable spiritual destination.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 56",
+            "Supporting_Verse_IDs": [
+                "BG_18_056"
+            ],
+            "Supporting_Text": "TEXT 56: Though engaged in all kinds of activities, My pure devotee, under My protection, reaches the eternal and imperishable abode by My grace.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_065",
+            "Chapter": 18,
+            "Candidate_Law": "A person should perform all activities under the protection of the Supreme Lord and remain fully conscious of Him.",
+            "Condition_C": "When a person engages in any form of activity as a practitioner of devotional service.",
+            "Relation_R": "Dependence on the Lord and consciousness of Him should guide all activities.",
+            "Effect_E": "The person's work becomes integrated with devotional service.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 57",
+            "Supporting_Verse_IDs": [
+                "BG_18_057"
+            ],
+            "Supporting_Text": "TEXT 57: In all activities just depend upon Me and work always under My protection. In such devotional service, be fully conscious of Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_066",
+            "Chapter": 18,
+            "Candidate_Law": "Consciousness of the Supreme Lord enables a person to overcome the obstacles of conditioned existence through divine grace.",
+            "Condition_C": "When a person acts in full consciousness of the Lord.",
+            "Relation_R": "The Lord's grace enables the devotee to overcome obstacles arising from conditioned life.",
+            "Effect_E": "The person progresses beyond the difficulties of material conditioning.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 58",
+            "Supporting_Verse_IDs": [
+                "BG_18_058"
+            ],
+            "Supporting_Text": "TEXT 58: If you become conscious of Me, you will pass over all the obstacles of conditioned life by My grace. If, however, you do not work in such consciousness but act through false ego, not hearing Me, you will be lost.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_067",
+            "Chapter": 18,
+            "Candidate_Law": "Acting through false ego without following the Lord's instruction leads to spiritual failure.",
+            "Condition_C": "When a person refuses to act in consciousness of the Lord and instead acts under false ego.",
+            "Relation_R": "Such ego-driven refusal results in loss and failure.",
+            "Effect_E": "The person becomes spiritually endangered.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 58",
+            "Supporting_Verse_IDs": [
+                "BG_18_058"
+            ],
+            "Supporting_Text": "TEXT 58: If you become conscious of Me, you will pass over all the obstacles of conditioned life by My grace. If, however, you do not work in such consciousness but act through false ego, not hearing Me, you will be lost.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_068",
+            "Chapter": 18,
+            "Candidate_Law": "An individual cannot permanently avoid work that is compelled by their own nature.",
+            "Condition_C": "When a person refuses to perform an action that is required by their inherent nature.",
+            "Relation_R": "The person's nature ultimately compels engagement in the corresponding activity.",
+            "Effect_E": "The person is drawn back toward action arising from their own disposition.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXTS 59-60",
+            "Supporting_Verse_IDs": [
+                "BG_18_059",
+                "BG_18_060"
+            ],
+            "Supporting_Text": "TEXT 59: If you do not act according to My direction and do not fight, then you will be falsely directed. By your nature, you will have to be engaged in warfare.\nTEXT 60: Under illusion you are now declining to act according to My direction. But, compelled by the work born of your own nature, you will act all the same, O son of Kuntī.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_09"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_069",
+            "Chapter": 18,
+            "Candidate_Law": "The Supreme Lord is situated in the heart of every living entity and directs the wanderings of all beings.",
+            "Condition_C": "When the relationship between the Supreme Lord and embodied living entities is considered.",
+            "Relation_R": "The indwelling Lord directs the movement and course of living entities situated within material nature.",
+            "Effect_E": "The Lord's universal role as inner director is established.",
+            "Relation_Nature": "Causal",
+            "Domain": "Metaphysical",
+            "Supporting_Verse_Reference": "TEXT 61",
+            "Supporting_Verse_IDs": [
+                "BG_18_061"
+            ],
+            "Supporting_Text": "TEXT 61: The Supreme Lord is situated in everyone’s heart, O Arjuna, and is directing the wanderings of all living entities, who are seated as on a machine, made of the material energy.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_070",
+            "Chapter": 18,
+            "Candidate_Law": "Surrender to the Supreme Lord enables attainment of transcendental peace and the supreme eternal abode through divine grace.",
+            "Condition_C": "When a person surrenders completely to the indwelling Supreme Lord.",
+            "Relation_R": "The Lord's grace leads the surrendered person toward transcendental peace and the eternal abode.",
+            "Effect_E": "The person attains spiritual peace and the supreme destination.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 62",
+            "Supporting_Verse_IDs": [
+                "BG_18_062"
+            ],
+            "Supporting_Text": "TEXT 62: O scion of Bharata, surrender unto Him utterly. By His grace you will attain transcendental peace and the supreme and eternal abode.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_071",
+            "Chapter": 18,
+            "Candidate_Law": "A person should deliberate fully upon the confidential knowledge received before deciding how to act.",
+            "Condition_C": "When a person has received the Lord's confidential instruction.",
+            "Relation_R": "The person is invited to reflect carefully and then exercise the choice of action.",
+            "Effect_E": "The decision is made after deliberate consideration rather than without reflection.",
+            "Relation_Nature": "Normative",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 63",
+            "Supporting_Verse_IDs": [
+                "BG_18_063"
+            ],
+            "Supporting_Text": "TEXT 63: Thus I have explained to you knowledge still more confidential. Deliberate on this fully, and then do what you wish to do.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_072",
+            "Chapter": 18,
+            "Candidate_Law": "The Supreme Lord gives His most confidential instruction to the devotee out of affection and for the devotee's benefit.",
+            "Condition_C": "When the Lord addresses a devotee who is dear to Him.",
+            "Relation_R": "The Lord communicates the most confidential knowledge as an expression of affection and concern for the devotee's welfare.",
+            "Effect_E": "The devotee receives the Lord's highest personal instruction.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 64",
+            "Supporting_Verse_IDs": [
+                "BG_18_064"
+            ],
+            "Supporting_Text": "TEXT 64: Because you are My very dear friend, I am speaking to you My supreme instruction, the most confidential knowledge of all. Hear this from Me, for it is for your benefit.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_073",
+            "Chapter": 18,
+            "Candidate_Law": "Constant remembrance of the Lord, devotion, worship, and offering homage lead the devotee to attain the Lord.",
+            "Condition_C": "When a person continually thinks of the Lord, becomes His devotee, worships Him, and offers homage.",
+            "Relation_R": "These devotional practices establish a direct path toward the Lord.",
+            "Effect_E": "The devotee attains the Lord without fail according to the divine assurance.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 65",
+            "Supporting_Verse_IDs": [
+                "BG_18_065"
+            ],
+            "Supporting_Text": "TEXT 65: Always think of Me, become My devotee, worship Me and offer your homage unto Me. Thus you will come to Me without fail. I promise you this because you are My very dear friend.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_074",
+            "Chapter": 18,
+            "Candidate_Law": "Complete surrender to the Supreme Lord brings deliverance from sinful reactions and removes fear.",
+            "Condition_C": "When a person abandons all varieties of religious paths and surrenders completely to the Lord.",
+            "Relation_R": "The Lord promises to deliver the surrendered person from all sinful reactions.",
+            "Effect_E": "The person receives divine protection and freedom from fear.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 66",
+            "Supporting_Verse_IDs": [
+                "BG_18_066"
+            ],
+            "Supporting_Text": "TEXT 66: Abandon all varieties of religion and just surrender unto Me. I shall deliver you from all sinful reactions. Do not fear.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_10"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_075",
+            "Chapter": 18,
+            "Candidate_Law": "The most confidential spiritual knowledge should not be explained to those who lack austerity, devotion, devotional engagement, or freedom from envy toward the Lord.",
+            "Condition_C": "When a person considers transmitting the confidential teaching of the Supreme Lord.",
+            "Relation_R": "The teaching is restricted from those who lack the stated spiritual qualifications.",
+            "Effect_E": "Transmission of the confidential knowledge is limited to suitably qualified recipients.",
+            "Relation_Nature": "Normative",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 67",
+            "Supporting_Verse_IDs": [
+                "BG_18_067"
+            ],
+            "Supporting_Text": "TEXT 67: This confidential knowledge may never be explained to those who are not austere, or devoted, or engaged in devotional service, nor to one who is envious of Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_076",
+            "Chapter": 18,
+            "Candidate_Law": "Explaining the supreme confidential teaching to devotees leads to pure devotional service and eventual attainment of the Lord.",
+            "Condition_C": "When a person explains the supreme confidential teaching to devotees.",
+            "Relation_R": "Such instruction supports pure devotional service and culminates in return to the Lord.",
+            "Effect_E": "The teacher attains the Lord at the end of life.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 68",
+            "Supporting_Verse_IDs": [
+                "BG_18_068"
+            ],
+            "Supporting_Text": "TEXT 68: For one who explains this supreme secret to the devotees, pure devotional service is guaranteed, and at the end he will come back to Me.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_077",
+            "Chapter": 18,
+            "Candidate_Law": "A person who explains the confidential teaching of the Lord is especially dear to Him.",
+            "Condition_C": "When a person shares the supreme confidential teaching with devotees.",
+            "Relation_R": "The Lord regards such a teacher as exceptionally dear.",
+            "Effect_E": "The teacher receives a uniquely honored relationship with the Lord.",
+            "Relation_Nature": "Descriptive",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 69",
+            "Supporting_Verse_IDs": [
+                "BG_18_069"
+            ],
+            "Supporting_Text": "TEXT 69: There is no servant in this world more dear to Me than he, nor will there ever be one more dear.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_078",
+            "Chapter": 18,
+            "Candidate_Law": "Studying the sacred conversation between the Lord and Arjuna constitutes worship of the Lord through intelligence.",
+            "Condition_C": "When a person studies the sacred dialogue between the Lord and Arjuna.",
+            "Relation_R": "The act of studying the conversation is regarded as intellectual worship of the Lord.",
+            "Effect_E": "The learner engages in a form of worship through study and understanding.",
+            "Relation_Nature": "Definitional",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 70",
+            "Supporting_Verse_IDs": [
+                "BG_18_070"
+            ],
+            "Supporting_Text": "TEXT 70: And I declare that he who studies this sacred conversation of ours worships Me by his intelligence.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_079",
+            "Chapter": 18,
+            "Candidate_Law": "Listening to the sacred conversation with faith and without envy frees a person from sinful reactions and leads to auspicious destinations.",
+            "Condition_C": "When a person listens to the sacred dialogue with faith and without envy.",
+            "Relation_R": "Such faithful and non-envious hearing produces purification and auspicious consequences.",
+            "Effect_E": "The listener becomes free from sinful reactions and attains auspicious planets.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 71",
+            "Supporting_Verse_IDs": [
+                "BG_18_071"
+            ],
+            "Supporting_Text": "TEXT 71: And one who listens with faith and without envy becomes free from sinful reactions and attains to the auspicious planets where the pious dwell.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_11"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_080",
+            "Chapter": 18,
+            "Candidate_Law": "Attentive hearing of the Lord's instruction can dispel ignorance and illusion.",
+            "Condition_C": "When a person listens attentively to the Lord's teaching.",
+            "Relation_R": "The Lord's instruction is presented as capable of removing ignorance and illusion.",
+            "Effect_E": "The listener's spiritual understanding becomes clarified.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 72",
+            "Supporting_Verse_IDs": [
+                "BG_18_072"
+            ],
+            "Supporting_Text": "TEXT 72: O son of Pṛthā, O conqueror of wealth, have you heard this with an attentive mind? And are your ignorance and illusions now dispelled?",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_081",
+            "Chapter": 18,
+            "Candidate_Law": "Arjuna's illusion is dispelled and his memory restored through the Lord's mercy, enabling him to become firm, free from doubt, and ready to act according to instruction.",
+            "Condition_C": "When Arjuna receives the Lord's teaching and mercy.",
+            "Relation_R": "The instruction and divine mercy remove his confusion and restore his understanding.",
+            "Effect_E": "Arjuna becomes resolved and prepared to act according to the Lord's direction.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 73",
+            "Supporting_Verse_IDs": [
+                "BG_18_073"
+            ],
+            "Supporting_Text": "TEXT 73: Arjuna said: My dear Kṛṣṇa, O infallible one, my illusion is now gone. I have regained my memory by Your mercy. I am now firm and free from doubt and am prepared to act according to Your instructions.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_12"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_082",
+            "Chapter": 18,
+            "Candidate_Law": "Hearing the wondrous dialogue between Krishna and Arjuna produces astonishment and intense emotional response in the listener.",
+            "Condition_C": "When a listener hears the sacred conversation between Krishna and Arjuna.",
+            "Relation_R": "The extraordinary character of the dialogue evokes wonder and a powerful emotional response.",
+            "Effect_E": "The listener experiences amazement and spiritual excitement.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 74",
+            "Supporting_Verse_IDs": [
+                "BG_18_074"
+            ],
+            "Supporting_Text": "TEXT 74: Sañjaya said: Thus have I heard the conversation of two great souls, Kṛṣṇa and Arjuna. And so wonderful is that message that my hair is standing on end.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_083",
+            "Chapter": 18,
+            "Candidate_Law": "The mercy of Vyāsa enables Sañjaya to hear the confidential conversation between Krishna and Arjuna.",
+            "Condition_C": "When Sañjaya receives the grace of Vyāsa.",
+            "Relation_R": "Vyāsa's mercy provides access to the confidential dialogue spoken by Krishna to Arjuna.",
+            "Effect_E": "Sañjaya becomes able to hear the sacred conversation directly.",
+            "Relation_Nature": "Causal",
+            "Domain": "Spiritual",
+            "Supporting_Verse_Reference": "TEXT 75",
+            "Supporting_Verse_IDs": [
+                "BG_18_075"
+            ],
+            "Supporting_Text": "TEXT 75: By the mercy of Vyāsa, I have heard these most confidential talks directly from the master of all mysticism, Kṛṣṇa, who was speaking personally to Arjuna.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_084",
+            "Chapter": 18,
+            "Candidate_Law": "Repeated recollection of the sacred dialogue between Krishna and Arjuna gives Sañjaya continuing joy.",
+            "Condition_C": "When Sañjaya repeatedly remembers the wondrous and sacred conversation.",
+            "Relation_R": "Recollection of the dialogue produces renewed pleasure and delight.",
+            "Effect_E": "Sañjaya experiences continuing joy.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 76",
+            "Supporting_Verse_IDs": [
+                "BG_18_076"
+            ],
+            "Supporting_Text": "TEXT 76: O King, as I repeatedly recall this wondrous and holy dialogue between Kṛṣṇa and Arjuna, I take pleasure, being thrilled at every moment.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_085",
+            "Chapter": 18,
+            "Candidate_Law": "Remembering the wonderful form of Lord Krishna repeatedly produces wonder and joy.",
+            "Condition_C": "When a person remembers the extraordinary form of Lord Krishna.",
+            "Relation_R": "Such recollection evokes increasing astonishment and delight.",
+            "Effect_E": "The person experiences repeated wonder and happiness.",
+            "Relation_Nature": "Causal",
+            "Domain": "Psychological",
+            "Supporting_Verse_Reference": "TEXT 77",
+            "Supporting_Verse_IDs": [
+                "BG_18_077"
+            ],
+            "Supporting_Text": "TEXT 77: O King, as I remember the wonderful form of Lord Kṛṣṇa, I am struck with wonder more and more, and I rejoice again and again.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_13"
+            ]
+        },
+        {
+            "FGL_ID": "FGL_CH18_086",
+            "Chapter": 18,
+            "Candidate_Law": "Where Krishna and Arjuna are present together, opulence, victory, extraordinary power, and morality are assured.",
+            "Condition_C": "When Krishna, the master of mysticism, and Arjuna, the supreme archer, are united.",
+            "Relation_R": "Their presence together is associated with opulence, victory, extraordinary power, and morality.",
+            "Effect_E": "The situation is characterized by success, strength, prosperity, and righteousness.",
+            "Relation_Nature": "Conditional",
+            "Domain": "Social",
+            "Supporting_Verse_Reference": "TEXT 78",
+            "Supporting_Verse_IDs": [
+                "BG_18_078"
+            ],
+            "Supporting_Text": "TEXT 78: Wherever there is Kṛṣṇa, the master of all mystics, and wherever there is Arjuna, the supreme archer, there will also certainly be opulence, victory, extraordinary power, and morality. That is my opinion.",
+            "Speaker": "Lord Krishna",
+            "Parent_CPLs": [
+                "CPL_CH18_14"
+            ]
+        }
+    ],
+    "Canonical_Philosophical_Laws": [
+        {
+            "CPL_ID": "CPL_CH18_01",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Threefold Nature and Principle of Renunciation",
+            "Description": "Renunciation has distinct meanings and forms: sannyāsa relinquishes materially motivated activities, while tyāga relinquishes the fruits of action. Genuine renunciation preserves purifying duties such as sacrifice, charity, and penance, and is characterized by duty-oriented action without material attachment or expectation of results. Its three forms differ according to whether duties are abandoned through illusion, fear of discomfort, or detached understanding.",
+            "Constituent_FGLs": [
+                "FGL_CH18_001",
+                "FGL_CH18_002",
+                "FGL_CH18_003",
+                "FGL_CH18_004",
+                "FGL_CH18_005",
+                "FGL_CH18_006",
+                "FGL_CH18_007",
+                "FGL_CH18_008",
+                "FGL_CH18_009",
+                "FGL_CH18_010"
+            ],
+            "Constituent_Count": 10,
+            "Supporting_Verse_IDs": [
+                "BG_18_002",
+                "BG_18_003",
+                "BG_18_004",
+                "BG_18_005",
+                "BG_18_006",
+                "BG_18_007",
+                "BG_18_008",
+                "BG_18_009",
+                "BG_18_010"
+            ],
+            "Supporting_Text": "TEXT 2: The Supreme Personality of Godhead said: The giving up of activities that are based on material desire is what great learned men call the renounced order of life [sannyāsa]. And giving up the results of all activities is what the wise call renunciation [tyāga].\nTEXT 3: Some learned men declare that all kinds of fruitive activities should be given up as faulty, yet other sages maintain that acts of sacrifice, charity and penance should never be abandoned.\nTEXT 4: O best of the Bhāratas, now hear My judgment about renunciation. O tiger among men, renunciation is declared in the scriptures to be of three kinds.\nTEXT 5: Acts of sacrifice, charity and penance are not to be given up; they must be performed. Indeed, sacrifice, charity and penance purify even the great souls.\nTEXT 6: All these activities should be performed without attachment or any expectation of result. They should be performed as a matter of duty, O son of Pṛthā. That is My final opinion.\nTEXT 7: Prescribed duties should never be renounced. If one gives up his prescribed duties because of illusion, such renunciation is said to be in the mode of ignorance.\nTEXT 8: Anyone who gives up prescribed duties as troublesome or out of fear of bodily discomfort is said to have renounced in the mode of passion. Such action never leads to the elevation of renunciation.\nTEXT 9: O Arjuna, when one performs his prescribed duty only because it ought to be done, and renounces all material association and all attachment to the fruit, his renunciation is said to be in the mode of goodness.\nTEXT 10: The intelligent renouncer situated in the mode of goodness, neither hateful of inauspicious work nor attached to auspicious work, has no doubts about work."
+        },
+        {
+            "CPL_ID": "CPL_CH18_02",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of True Renunciation and Freedom from the Fruits of Action",
+            "Description": "Complete cessation of activity is impossible for an embodied being; genuine renunciation therefore consists in relinquishing the fruits of action. Non-renounced persons remain subject to desirable, undesirable, and mixed results, whereas those established in renunciation are free from these threefold consequences.",
+            "Constituent_FGLs": [
+                "FGL_CH18_011",
+                "FGL_CH18_012",
+                "FGL_CH18_013",
+                "FGL_CH18_014"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_18_011",
+                "BG_18_012"
+            ],
+            "Supporting_Text": "TEXT 11: It is indeed impossible for an embodied being to give up all activities. But he who renounces the fruits of action is called one who has truly renounced.\nTEXT 12: For one who is not renounced, the threefold fruits of action – desirable, undesirable and mixed – accrue after death. But those who are in the renounced order of life have no such result to suffer or enjoy."
+        },
+        {
+            "CPL_ID": "CPL_CH18_03",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Multiple Causal Factors and Non-Egoistic Understanding of Action",
+            "Description": "Every action arises through five contributing factors: the body, performer, senses, varieties of endeavor, and Supersoul. Knowledge, its object, and the knower motivate action, while the senses, work, and doer constitute its operational components. Treating the individual self as the sole cause of action therefore reflects incomplete understanding; freedom from false ego changes the relationship between action and bondage.",
+            "Constituent_FGLs": [
+                "FGL_CH18_015",
+                "FGL_CH18_016",
+                "FGL_CH18_017",
+                "FGL_CH18_018",
+                "FGL_CH18_019",
+                "FGL_CH18_020"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_18_013",
+                "BG_18_014",
+                "BG_18_015",
+                "BG_18_016",
+                "BG_18_017",
+                "BG_18_018"
+            ],
+            "Supporting_Text": "TEXT 13: O mighty-armed Arjuna, according to the Vedānta there are five causes for the accomplishment of all action. Now learn of these from Me.\nTEXT 14: The place of action [the body], the performer, the various senses, the many different kinds of endeavor, and ultimately the Supersoul – these are the five factors of action.\nTEXT 15: Whatever right or wrong action a man performs by body, mind or speech is caused by these five factors.\nTEXT 16: Therefore one who thinks himself the only doer, not considering the five factors, is certainly not very intelligent and cannot see things as they are.\nTEXT 17: One who is not motivated by false ego, whose intelligence is not entangled, though he kills men in this world, does not kill. Nor is he bound by his actions.\nTEXT 18: Knowledge, the object of knowledge, and the knower are the three factors that motivate action; the senses, the work and the doer are the three constituents of action."
+        },
+        {
+            "CPL_ID": "CPL_CH18_04",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Threefold Classification of Knowledge, Action, and the Performer",
+            "Description": "Knowledge, action, and the performer are each conditioned by the three modes. Goodness expresses spiritual unity, regulated and detached action, and disciplined performance; passion emphasizes material differentiation, desire, ego, and attachment to results; ignorance produces narrow or deluded knowledge, irresponsible and harmful action, and obstructive or negligent conduct.",
+            "Constituent_FGLs": [
+                "FGL_CH18_021",
+                "FGL_CH18_022",
+                "FGL_CH18_023",
+                "FGL_CH18_024",
+                "FGL_CH18_025",
+                "FGL_CH18_026",
+                "FGL_CH18_027",
+                "FGL_CH18_028",
+                "FGL_CH18_029",
+                "FGL_CH18_030"
+            ],
+            "Constituent_Count": 10,
+            "Supporting_Verse_IDs": [
+                "BG_18_019",
+                "BG_18_020",
+                "BG_18_021",
+                "BG_18_022",
+                "BG_18_023",
+                "BG_18_024",
+                "BG_18_025",
+                "BG_18_026",
+                "BG_18_027",
+                "BG_18_028"
+            ],
+            "Supporting_Text": "TEXT 19: According to the three different modes of material nature, there are three kinds of knowledge, action and performer of action. Now hear of them from Me.\nTEXT 20: That knowledge by which one undivided spiritual nature is seen in all living entities, though they are divided into innumerable forms, you should understand to be in the mode of goodness.\nTEXT 21: That knowledge by which one sees that in every different body there is a different type of living entity you should understand to be in the mode of passion.\nTEXT 22: And that knowledge by which one is attached to one kind of work as the all in all, without knowledge of the truth, and which is very meager, is said to be in the mode of darkness.\nTEXT 23: That action which is regulated and which is performed without attachment, without love or hatred, and without desire for fruitive results is said to be in the mode of goodness.\nTEXT 24: But action performed with great effort by one seeking to gratify his desires, and enacted from a sense of false ego, is called action in the mode of passion.\nTEXT 25: That action performed in illusion, in disregard of scriptural injunctions, and without concern for future bondage or for violence or distress caused to others is said to be in the mode of ignorance.\nTEXT 26: One who performs his duty without association with the modes of material nature, without false ego, with great determination and enthusiasm, and without wavering in success or failure is said to be a worker in the mode of goodness.\nTEXT 27: The worker who is attached to work and the fruits of work, desiring to enjoy those fruits, and who is greedy, always envious, impure, and moved by joy and sorrow, is said to be in the mode of passion.\nTEXT 28: The worker who is always engaged in work against the injunctions of the scripture, who is materialistic, obstinate, cheating and expert in insulting others, and who is lazy, always morose and procrastinating is said to be a worker in the mode of ignorance."
+        },
+        {
+            "CPL_ID": "CPL_CH18_05",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Threefold Classification of Understanding, Determination, and Happiness",
+            "Description": "Understanding, determination, and happiness assume three forms according to the modes of nature. Goodness enables sound discrimination, steadfast self-regulation, and happiness culminating in self-realization; passion produces impaired discrimination, attachment to material results, and temporary sensory pleasure; ignorance reverses moral understanding, sustains delusive mental states, and produces happiness rooted in sleep, laziness, and illusion.",
+            "Constituent_FGLs": [
+                "FGL_CH18_031",
+                "FGL_CH18_032",
+                "FGL_CH18_033",
+                "FGL_CH18_034",
+                "FGL_CH18_035",
+                "FGL_CH18_036",
+                "FGL_CH18_037",
+                "FGL_CH18_038",
+                "FGL_CH18_039",
+                "FGL_CH18_040",
+                "FGL_CH18_041"
+            ],
+            "Constituent_Count": 11,
+            "Supporting_Verse_IDs": [
+                "BG_18_029",
+                "BG_18_030",
+                "BG_18_031",
+                "BG_18_032",
+                "BG_18_033",
+                "BG_18_034",
+                "BG_18_035",
+                "BG_18_036",
+                "BG_18_037",
+                "BG_18_038",
+                "BG_18_039"
+            ],
+            "Supporting_Text": "TEXT 29: O winner of wealth, now please listen as I tell you in detail of the different kinds of understanding and determination, according to the three modes of material nature.\nTEXT 30: O son of Pṛthā, that understanding by which one knows what ought to be done and what ought not to be done, what is to be feared and what is not to be feared, what is binding and what is liberating, is in the mode of goodness.\nTEXT 31: O son of Pṛthā, that understanding which cannot distinguish between religion and irreligion, between action that should be done and action that should not be done, is in the mode of passion.\nTEXT 32: That understanding which considers irreligion to be religion and religion to be irreligion, under the spell of illusion and darkness, and strives always in the wrong direction, O Pārtha, is in the mode of ignorance.\nTEXT 33: O son of Pṛthā, that determination which is unbreakable, which is sustained with steadfastness by yoga practice, and which thus controls the activities of the mind, life and senses is determination in the mode of goodness.\nTEXT 34: But that determination by which one holds fast to fruitive results in religion, economic development and sense gratification is of the nature of passion, O Arjuna.\nTEXT 35: And that determination which cannot go beyond dreaming, fearfulness, lamentation, moroseness and illusion – such unintelligent determination, O son of Pṛthā, is in the mode of darkness.\nTEXT 36: O best of the Bhāratas, now please hear from Me about the three kinds of happiness by which the conditioned soul enjoys, and by which he sometimes comes to the end of all distress.\nTEXT 37: That which in the beginning may be just like poison but at the end is just like nectar and which awakens one to self-realization is said to be happiness in the mode of goodness.\nTEXT 38: That happiness which is derived from contact of the senses with their objects and which appears like nectar at first but poison at the end is said to be of the nature of passion.\nTEXT 39: And that happiness which is blind to self-realization, which is delusion from beginning to end and which arises from sleep, laziness and illusion is said to be of the nature of ignorance."
+        },
+        {
+            "CPL_ID": "CPL_CH18_06",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Modal Conditioning and Nature-Based Occupational Differentiation",
+            "Description": "All beings within material existence remain subject to the three modes. The four occupational classes are distinguished by qualities arising from their respective natures: intellectual and spiritual qualities characterize brāhmaṇas, leadership and courage characterize kṣatriyas, agriculture and commerce characterize vaiśyas, and labor and service characterize śūdras.",
+            "Constituent_FGLs": [
+                "FGL_CH18_042",
+                "FGL_CH18_043",
+                "FGL_CH18_044",
+                "FGL_CH18_045",
+                "FGL_CH18_046"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_18_040",
+                "BG_18_041",
+                "BG_18_042",
+                "BG_18_043",
+                "BG_18_044"
+            ],
+            "Supporting_Text": "TEXT 40: There is no being existing, either here or among the demigods in the higher planetary systems, which is freed from these three modes born of material nature.\nTEXT 41: Brāhmaṇas, kṣatriyas, vaiśyas and śūdras are distinguished by the qualities born of their own natures in accordance with the material modes, O chastiser of the enemy.\nTEXT 42: Peacefulness, self-control, austerity, purity, tolerance, honesty, knowledge, wisdom and religiousness – these are the natural qualities by which the brāhmaṇas work.\nTEXT 43: Heroism, power, determination, resourcefulness, courage in battle, generosity and leadership are the natural qualities of work for the kṣatriyas.\nTEXT 44: Farming, cow protection and business are the natural work for the vaiśyas, and for the śūdras there are labor and service to others."
+        },
+        {
+            "CPL_ID": "CPL_CH18_07",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Perfection through Nature-Based Duty and Worship of the Supreme",
+            "Description": "An individual can attain perfection by performing work suited to their own qualities and offering that work as worship to the all-pervading Lord. One's own occupation is preferable even when imperfectly performed, because every endeavor contains some fault. Therefore, natural duties should not be abandoned merely because of their imperfections. Self-control and detachment from material enjoyment further enable freedom from the reactions of action.",
+            "Constituent_FGLs": [
+                "FGL_CH18_047",
+                "FGL_CH18_048",
+                "FGL_CH18_049",
+                "FGL_CH18_050",
+                "FGL_CH18_051",
+                "FGL_CH18_052",
+                "FGL_CH18_053"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_18_045",
+                "BG_18_046",
+                "BG_18_047",
+                "BG_18_048",
+                "BG_18_049"
+            ],
+            "Supporting_Text": "TEXT 45: By following his qualities of work, every man can become perfect. Now please hear from Me how this can be done.\nTEXT 46: By worship of the Lord, who is the source of all beings and who is all-pervading, a man can attain perfection through performing his own work.\nTEXT 47: It is better to engage in one’s own occupation, even though one may perform it imperfectly, than to accept another’s occupation and perform it perfectly. Duties prescribed according to one’s nature are never affected by sinful reactions.\nTEXT 48: Every endeavor is covered by some fault, just as fire is covered by smoke. Therefore one should not give up the work born of his nature, O son of Kuntī, even if such work is full of fault.\nTEXT 49: One who is self-controlled and unattached and who disregards all material enjoyments can obtain, by practice of renunciation, the highest perfect stage of freedom from reaction."
+        },
+        {
+            "CPL_ID": "CPL_CH18_08",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Progression from Renunciation to Brahman Realization and Pure Devotion",
+            "Description": "The perfection of renunciation provides a basis for attaining Brahman realization. Purified intelligence, mental discipline, detachment from sense objects, control of body, mind and speech, moderation, and freedom from egoistic dispositions support self-realization. Realization of Brahman is accompanied by joy, freedom from material desire and lamentation, and equal disposition toward all living entities, culminating in pure devotional service.",
+            "Constituent_FGLs": [
+                "FGL_CH18_054",
+                "FGL_CH18_055",
+                "FGL_CH18_056",
+                "FGL_CH18_057",
+                "FGL_CH18_058",
+                "FGL_CH18_059",
+                "FGL_CH18_060",
+                "FGL_CH18_061"
+            ],
+            "Constituent_Count": 8,
+            "Supporting_Verse_IDs": [
+                "BG_18_050",
+                "BG_18_051",
+                "BG_18_052",
+                "BG_18_053",
+                "BG_18_054"
+            ],
+            "Supporting_Text": "TEXT 50: O son of Kuntī, learn from Me how one who has achieved this perfection can attain to the supreme perfectional stage, Brahman, the stage of highest knowledge, by acting in the way I shall now summarize.\nTEXTS 51-53: Being purified by his intelligence and controlling the mind with determination, giving up the objects of sense gratification, being freed from attachment and hatred, one who lives in a secluded place, who eats little, who controls his body, mind and power of speech, who is always in trance and who is detached, free from false ego, false strength, false pride, lust, anger, and acceptance of material things, free from false proprietorship, and peaceful – such a person is certainly elevated to the position of self-realization.\nTEXT 54: One who is thus transcendentally situated at once realizes the Supreme Brahman and becomes fully joyful. He never laments or desires to have anything. He is equally disposed toward every living entity. In that state he attains pure devotional service unto Me."
+        },
+        {
+            "CPL_ID": "CPL_CH18_09",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Knowledge of the Supreme Person and Devotional Engagement in Action",
+            "Description": "The Supreme Personality of Godhead can be understood in His true nature only through devotional service. Full consciousness of the Lord, continued work under His protection, and reliance on His grace enable the devotee to overcome conditioned existence and attain the eternal abode.",
+            "Constituent_FGLs": [
+                "FGL_CH18_062",
+                "FGL_CH18_063",
+                "FGL_CH18_064",
+                "FGL_CH18_065",
+                "FGL_CH18_066",
+                "FGL_CH18_067",
+                "FGL_CH18_068"
+            ],
+            "Constituent_Count": 7,
+            "Supporting_Verse_IDs": [
+                "BG_18_055",
+                "BG_18_056",
+                "BG_18_057",
+                "BG_18_058",
+                "BG_18_059",
+                "BG_18_060"
+            ],
+            "Supporting_Text": "TEXT 55: One can understand Me as I am, as the Supreme Personality of Godhead, only by devotional service. And when one is in full consciousness of Me by such devotion, he can enter into the kingdom of God.\nTEXT 56: Though engaged in all kinds of activities, My pure devotee, under My protection, reaches the eternal and imperishable abode by My grace.\nTEXT 57: In all activities just depend upon Me and work always under My protection. In such devotional service, be fully conscious of Me.\nTEXT 58: If you become conscious of Me, you will pass over all the obstacles of conditioned life by My grace. If, however, you do not work in such consciousness but act through false ego, not hearing Me, you will be lost.\nTEXT 59: If you do not act according to My direction and do not fight, then you will be falsely directed. By your nature, you will have to be engaged in warfare.\nTEXT 60: Under illusion you are now declining to act according to My direction. But, compelled by the work born of your own nature, you will act all the same, O son of Kuntī."
+        },
+        {
+            "CPL_ID": "CPL_CH18_10",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of the Indwelling Supreme Lord, Surrender, and Divine Instruction",
+            "Description": "The Supreme Lord dwells in the hearts of living entities and directs their movements. Complete surrender to Him leads through divine grace to transcendental peace and the eternal abode. The recipient of confidential instruction is expected to deliberate upon it, while the Lord's most confidential teaching is communicated as an expression of divine affection and concern.",
+            "Constituent_FGLs": [
+                "FGL_CH18_069",
+                "FGL_CH18_070",
+                "FGL_CH18_071",
+                "FGL_CH18_072",
+                "FGL_CH18_073",
+                "FGL_CH18_074"
+            ],
+            "Constituent_Count": 6,
+            "Supporting_Verse_IDs": [
+                "BG_18_061",
+                "BG_18_062",
+                "BG_18_063",
+                "BG_18_064",
+                "BG_18_065",
+                "BG_18_066"
+            ],
+            "Supporting_Text": "TEXT 61: The Supreme Lord is situated in everyone’s heart, O Arjuna, and is directing the wanderings of all living entities, who are seated as on a machine, made of the material energy.\nTEXT 62: O scion of Bharata, surrender unto Him utterly. By His grace you will attain transcendental peace and the supreme and eternal abode.\nTEXT 63: Thus I have explained to you knowledge still more confidential. Deliberate on this fully, and then do what you wish to do.\nTEXT 64: Because you are My very dear friend, I am speaking to you My supreme instruction, the most confidential knowledge of all. Hear this from Me, for it is for your benefit.\nTEXT 65: Always think of Me, become My devotee, worship Me and offer your homage unto Me. Thus you will come to Me without fail. I promise you this because you are My very dear friend.\nTEXT 66: Abandon all varieties of religion and just surrender unto Me. I shall deliver you from all sinful reactions. Do not fear."
+        },
+        {
+            "CPL_ID": "CPL_CH18_11",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Transmission and Reception of the Confidential Teaching",
+            "Description": "Confidential spiritual knowledge should be communicated to appropriately qualified recipients. Explaining it to devotees supports pure devotional service and pleases the Lord, while studying the sacred dialogue constitutes intellectual worship and hearing it with faith and without envy leads to purification and auspicious results.",
+            "Constituent_FGLs": [
+                "FGL_CH18_075",
+                "FGL_CH18_076",
+                "FGL_CH18_077",
+                "FGL_CH18_078",
+                "FGL_CH18_079"
+            ],
+            "Constituent_Count": 5,
+            "Supporting_Verse_IDs": [
+                "BG_18_067",
+                "BG_18_068",
+                "BG_18_069",
+                "BG_18_070",
+                "BG_18_071"
+            ],
+            "Supporting_Text": "TEXT 67: This confidential knowledge may never be explained to those who are not austere, or devoted, or engaged in devotional service, nor to one who is envious of Me.\nTEXT 68: For one who explains this supreme secret to the devotees, pure devotional service is guaranteed, and at the end he will come back to Me.\nTEXT 69: There is no servant in this world more dear to Me than he, nor will there ever be one more dear.\nTEXT 70: And I declare that he who studies this sacred conversation of ours worships Me by his intelligence.\nTEXT 71: And one who listens with faith and without envy becomes free from sinful reactions and attains to the auspicious planets where the pious dwell."
+        },
+        {
+            "CPL_ID": "CPL_CH18_12",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Dispelling of Ignorance through Divine Instruction and Mercy",
+            "Description": "The Lord's instruction can dispel ignorance and illusion. Through divine mercy and attentive reception of the teaching, confusion is removed, understanding is restored, and the individual becomes firm and prepared to act according to the instruction.",
+            "Constituent_FGLs": [
+                "FGL_CH18_080",
+                "FGL_CH18_081"
+            ],
+            "Constituent_Count": 2,
+            "Supporting_Verse_IDs": [
+                "BG_18_072",
+                "BG_18_073"
+            ],
+            "Supporting_Text": "TEXT 72: O son of Pṛthā, O conqueror of wealth, have you heard this with an attentive mind? And are your ignorance and illusions now dispelled?\nTEXT 73: Arjuna said: My dear Kṛṣṇa, O infallible one, my illusion is now gone. I have regained my memory by Your mercy. I am now firm and free from doubt and am prepared to act according to Your instructions."
+        },
+        {
+            "CPL_ID": "CPL_CH18_13",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Spiritual Wonder and Joy through Hearing and Recollection of the Sacred Dialogue",
+            "Description": "Hearing and repeatedly remembering the sacred conversation between Krishna and Arjuna produces wonder, emotional elevation, and continuing joy. The mercy of Vyāsa provides access to this confidential dialogue, while recollection of Krishna's extraordinary form renews astonishment and delight.",
+            "Constituent_FGLs": [
+                "FGL_CH18_082",
+                "FGL_CH18_083",
+                "FGL_CH18_084",
+                "FGL_CH18_085"
+            ],
+            "Constituent_Count": 4,
+            "Supporting_Verse_IDs": [
+                "BG_18_074",
+                "BG_18_075",
+                "BG_18_076",
+                "BG_18_077"
+            ],
+            "Supporting_Text": "TEXT 74: Sañjaya said: Thus have I heard the conversation of two great souls, Kṛṣṇa and Arjuna. And so wonderful is that message that my hair is standing on end.\nTEXT 75: By the mercy of Vyāsa, I have heard these most confidential talks directly from the master of all mysticism, Kṛṣṇa, who was speaking personally to Arjuna.\nTEXT 76: O King, as I repeatedly recall this wondrous and holy dialogue between Kṛṣṇa and Arjuna, I take pleasure, being thrilled at every moment.\nTEXT 77: O King, as I remember the wonderful form of Lord Kṛṣṇa, I am struck with wonder more and more, and I rejoice again and again."
+        },
+        {
+            "CPL_ID": "CPL_CH18_14",
+            "Chapter": 18,
+            "Canonical_Philosophical_Law": "Law of Conjunction of Krishna and Arjuna as the Assurance of Victory and Righteousness",
+            "Description": "The presence of Krishna, the master of mysticism, together with Arjuna, the supreme archer, is associated with opulence, victory, extraordinary power, and morality.",
+            "Constituent_FGLs": [
+                "FGL_CH18_086"
+            ],
+            "Constituent_Count": 1,
+            "Supporting_Verse_IDs": [
+                "BG_18_078"
+            ],
+            "Supporting_Text": "TEXT 78: Wherever there is Kṛṣṇa, the master of all mystics, and wherever there is Arjuna, the supreme archer, there will also certainly be opulence, victory, extraordinary power, and morality. That is my opinion."
+        }
+    ],
+    "FGL_CPL_Mapping": [
+        {
+            "FGL_ID": "FGL_CH18_001",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_002",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_003",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_004",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_005",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_006",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_007",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_008",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_009",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_010",
+            "CPL_ID": "CPL_CH18_01"
+        },
+        {
+            "FGL_ID": "FGL_CH18_011",
+            "CPL_ID": "CPL_CH18_02"
+        },
+        {
+            "FGL_ID": "FGL_CH18_012",
+            "CPL_ID": "CPL_CH18_02"
+        },
+        {
+            "FGL_ID": "FGL_CH18_013",
+            "CPL_ID": "CPL_CH18_02"
+        },
+        {
+            "FGL_ID": "FGL_CH18_014",
+            "CPL_ID": "CPL_CH18_02"
+        },
+        {
+            "FGL_ID": "FGL_CH18_015",
+            "CPL_ID": "CPL_CH18_03"
+        },
+        {
+            "FGL_ID": "FGL_CH18_016",
+            "CPL_ID": "CPL_CH18_03"
+        },
+        {
+            "FGL_ID": "FGL_CH18_017",
+            "CPL_ID": "CPL_CH18_03"
+        },
+        {
+            "FGL_ID": "FGL_CH18_018",
+            "CPL_ID": "CPL_CH18_03"
+        },
+        {
+            "FGL_ID": "FGL_CH18_019",
+            "CPL_ID": "CPL_CH18_03"
+        },
+        {
+            "FGL_ID": "FGL_CH18_020",
+            "CPL_ID": "CPL_CH18_03"
+        },
+        {
+            "FGL_ID": "FGL_CH18_021",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_022",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_023",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_024",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_025",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_026",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_027",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_028",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_029",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_030",
+            "CPL_ID": "CPL_CH18_04"
+        },
+        {
+            "FGL_ID": "FGL_CH18_031",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_032",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_033",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_034",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_035",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_036",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_037",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_038",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_039",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_040",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_041",
+            "CPL_ID": "CPL_CH18_05"
+        },
+        {
+            "FGL_ID": "FGL_CH18_042",
+            "CPL_ID": "CPL_CH18_06"
+        },
+        {
+            "FGL_ID": "FGL_CH18_043",
+            "CPL_ID": "CPL_CH18_06"
+        },
+        {
+            "FGL_ID": "FGL_CH18_044",
+            "CPL_ID": "CPL_CH18_06"
+        },
+        {
+            "FGL_ID": "FGL_CH18_045",
+            "CPL_ID": "CPL_CH18_06"
+        },
+        {
+            "FGL_ID": "FGL_CH18_046",
+            "CPL_ID": "CPL_CH18_06"
+        },
+        {
+            "FGL_ID": "FGL_CH18_047",
+            "CPL_ID": "CPL_CH18_07"
+        },
+        {
+            "FGL_ID": "FGL_CH18_048",
+            "CPL_ID": "CPL_CH18_07"
+        },
+        {
+            "FGL_ID": "FGL_CH18_049",
+            "CPL_ID": "CPL_CH18_07"
+        },
+        {
+            "FGL_ID": "FGL_CH18_050",
+            "CPL_ID": "CPL_CH18_07"
+        },
+        {
+            "FGL_ID": "FGL_CH18_051",
+            "CPL_ID": "CPL_CH18_07"
+        },
+        {
+            "FGL_ID": "FGL_CH18_052",
+            "CPL_ID": "CPL_CH18_07"
+        },
+        {
+            "FGL_ID": "FGL_CH18_053",
+            "CPL_ID": "CPL_CH18_07"
+        },
+        {
+            "FGL_ID": "FGL_CH18_054",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_055",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_056",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_057",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_058",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_059",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_060",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_061",
+            "CPL_ID": "CPL_CH18_08"
+        },
+        {
+            "FGL_ID": "FGL_CH18_062",
+            "CPL_ID": "CPL_CH18_09"
+        },
+        {
+            "FGL_ID": "FGL_CH18_063",
+            "CPL_ID": "CPL_CH18_09"
+        },
+        {
+            "FGL_ID": "FGL_CH18_064",
+            "CPL_ID": "CPL_CH18_09"
+        },
+        {
+            "FGL_ID": "FGL_CH18_065",
+            "CPL_ID": "CPL_CH18_09"
+        },
+        {
+            "FGL_ID": "FGL_CH18_066",
+            "CPL_ID": "CPL_CH18_09"
+        },
+        {
+            "FGL_ID": "FGL_CH18_067",
+            "CPL_ID": "CPL_CH18_09"
+        },
+        {
+            "FGL_ID": "FGL_CH18_068",
+            "CPL_ID": "CPL_CH18_09"
+        },
+        {
+            "FGL_ID": "FGL_CH18_069",
+            "CPL_ID": "CPL_CH18_10"
+        },
+        {
+            "FGL_ID": "FGL_CH18_070",
+            "CPL_ID": "CPL_CH18_10"
+        },
+        {
+            "FGL_ID": "FGL_CH18_071",
+            "CPL_ID": "CPL_CH18_10"
+        },
+        {
+            "FGL_ID": "FGL_CH18_072",
+            "CPL_ID": "CPL_CH18_10"
+        },
+        {
+            "FGL_ID": "FGL_CH18_073",
+            "CPL_ID": "CPL_CH18_10"
+        },
+        {
+            "FGL_ID": "FGL_CH18_074",
+            "CPL_ID": "CPL_CH18_10"
+        },
+        {
+            "FGL_ID": "FGL_CH18_075",
+            "CPL_ID": "CPL_CH18_11"
+        },
+        {
+            "FGL_ID": "FGL_CH18_076",
+            "CPL_ID": "CPL_CH18_11"
+        },
+        {
+            "FGL_ID": "FGL_CH18_077",
+            "CPL_ID": "CPL_CH18_11"
+        },
+        {
+            "FGL_ID": "FGL_CH18_078",
+            "CPL_ID": "CPL_CH18_11"
+        },
+        {
+            "FGL_ID": "FGL_CH18_079",
+            "CPL_ID": "CPL_CH18_11"
+        },
+        {
+            "FGL_ID": "FGL_CH18_080",
+            "CPL_ID": "CPL_CH18_12"
+        },
+        {
+            "FGL_ID": "FGL_CH18_081",
+            "CPL_ID": "CPL_CH18_12"
+        },
+        {
+            "FGL_ID": "FGL_CH18_082",
+            "CPL_ID": "CPL_CH18_13"
+        },
+        {
+            "FGL_ID": "FGL_CH18_083",
+            "CPL_ID": "CPL_CH18_13"
+        },
+        {
+            "FGL_ID": "FGL_CH18_084",
+            "CPL_ID": "CPL_CH18_13"
+        },
+        {
+            "FGL_ID": "FGL_CH18_085",
+            "CPL_ID": "CPL_CH18_13"
+        },
+        {
+            "FGL_ID": "FGL_CH18_086",
+            "CPL_ID": "CPL_CH18_14"
+        }
+    ]
+}
