@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
-title: "GitaLawCorpus"
+title: "GitaLawCorpus: From Verses to Laws through Hierarchical Philosophical Knowledge Discovery in the Bhagavad Gita"
 version: 1.0.1
 date-released: 2026-12-08
 type: dataset
@@ -8,6 +8,7 @@ authors:
   - family-names: "Paul"
     given-names: "Apurba"
     orcid: "https://orcid.org/0009-0007-4780-7783"
+    affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management, Kolkata, India"
 license: CC-BY-4.0
 repository-code: "https://github.com/ApurbaPaul-NLP/GitaLawCorpus"
 abstract: "A corpus of 858 fine-grained and 200 canonical philosophical laws from the Bhagavad Gita, with 866 hierarchical associations and CRE-based annotations."
@@ -22,4 +23,4 @@ keywords:
   - Semantic Analysis
   - Sentence-BERT
   - Semantic Networks
-  - computational linguistics
+  - Computational Linguistics
