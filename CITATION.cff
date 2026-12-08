@@ -4,11 +4,7 @@ title: "GitaLawCorpus: From Verses to Laws through Hierarchical Philosophical Kn
 version: 1.0.1
 date-released: 2026-12-08
 type: dataset
-authors:
-  - family-names: "Paul"
-    given-names: "Apurba"
-    orcid: "https://orcid.org/0009-0007-4780-7783"
-    affiliation: "Department of Computer Science and Engineering, Institute of Engineering and Management, Kolkata, India"
+
 authors:
   - family-names: "Paul"
     given-names: "Apurba"
